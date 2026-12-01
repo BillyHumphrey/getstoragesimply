@@ -23,8 +23,8 @@ We also do not treat a generic marketing block as a fact about a specific addres
 
 We will not dress this up as a guarantee of savings. Plenty of comparison sites earn little or nothing, and advertised storage rates change constantly. Our job is to leave you better prepared to ask a manager a precise question, not to tell you that a unit is “cheap.”
 
-We will not hide affiliate relationships. Planned partners are SpareFoot (through FlexOffers), Neighbor, and U-Haul. Those links are placeholders until the programs are approved. See the [affiliate disclosure](/disclosure/).
+We will not hide affiliate relationships. This site may earn commissions from storage marketplaces if you follow a marked affiliate link. No affiliate links are live today. See the [affiliate disclosure](/disclosure/).
 
 ## Contact
 
-This is an early version of the site. If you manage a facility we have listed and a public fact has changed, we want the record to be right. Check back on this page for a contact method as the site gets a public home.
+If you manage a facility we have listed and a public fact has changed, we want the record to be right. Email us at [{{ site.email }}](mailto:{{ site.email }}) or use the [contact page](/contact/). We reply within a few days.

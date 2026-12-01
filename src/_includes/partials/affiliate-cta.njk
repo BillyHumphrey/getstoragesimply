@@ -1,10 +1,11 @@
-{# AFFILIATE_PLACEHOLDER block.
-   All hrefs come from src/_data/affiliates.json and are hash placeholders
-   until a real, approved tracking URL is pasted in. Do not invent links. #}
+{# Affiliate CTA. Hidden until affiliates.showCta is true.
+   Turn it back on after real, approved tracking URLs are in affiliates.json
+   and affiliates.live is set to true. Do not invent links. #}
+{% if affiliates.showCta %}
 <aside class="affiliate-box" aria-labelledby="affiliate-heading">
   <h2 id="affiliate-heading">Compare options</h2>
   <p>
-    When affiliate programs are approved, links here may earn {{ site.name }} a commission if you rent through them.
+    Links here may earn {{ site.name }} a commission if you rent through them.
     That does not change the research on this page. See our
     <a href="/disclosure/">affiliate disclosure</a>.
   </p>
@@ -32,3 +33,4 @@
     {% endfor %}
   </ul>
 </aside>
+{% endif %}

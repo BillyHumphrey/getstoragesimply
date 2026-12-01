@@ -1,5 +1,6 @@
 {
   "live": false,
+  "showCta": false,
   "notice": "Affiliate links are not live yet. The slots below are placeholders only. Do not invent tracking URLs.",
   "programs": [
     {
@@ -19,15 +20,6 @@
       "href": "#affiliate-placeholder-neighbor",
       "label": "See peer-to-peer space on Neighbor",
       "note": "AFFILIATE_PLACEHOLDER: Neighbor. Replace href with the approved tracking URL when the program is approved. Do not invent a tracking link."
-    },
-    {
-      "id": "uhaul",
-      "name": "U-Haul",
-      "network": "U-Haul affiliate program",
-      "status": "placeholder",
-      "href": "#affiliate-placeholder-uhaul",
-      "label": "View U-Haul storage",
-      "note": "AFFILIATE_PLACEHOLDER: U-Haul. Replace href with the approved tracking URL when the program is approved. Do not invent a tracking link."
     }
   ]
 }
