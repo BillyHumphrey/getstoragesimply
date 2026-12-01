@@ -8,6 +8,9 @@ updated: 2026-11-18
 city: Lawrenceville
 state: GA
 topic: climate-controlled
+tableCaption: Climate-controlled storage facilities in or near Lawrenceville, Georgia.
+schemaAbout: Climate-controlled self-storage in Lawrenceville, Georgia
+schemaListName: Climate-controlled storage facilities in Lawrenceville, GA
 facilities:
   - name: Space Shop Self Storage
     operator: space-shop

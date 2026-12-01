@@ -33,25 +33,23 @@ description: A plain-spoken guide to self-storage in Atlanta and Gwinnett County
 
 <section class="section" aria-labelledby="featured-heading">
   <div class="section-head">
-    <h2 id="featured-heading">Latest guide</h2>
-    <p>We are starting with Lawrenceville and will add a nearby city or a tighter neighborhood page next.</p>
+    <h2 id="featured-heading">Latest guides</h2>
+    <p>New guides are added one at a time, each checked and dated. <a href="/guides/">See every guide</a>.</p>
   </div>
+  {%- for guide in collections.guides | head(3) %}
   <article class="featured-guide">
     <div>
-      <p class="meta-line">Updated November 18, 2026 · America/New_York</p>
-      <h3><a href="/guides/climate-controlled-storage-lawrenceville-ga/">Climate-controlled storage in Lawrenceville, GA</a></h3>
-      <p>
-        A dated look at which Lawrenceville facilities advertise climate-controlled units,
-        what operators say about rate locks and price increases, and the questions worth asking
-        before you sign — especially in a Georgia summer.
-      </p>
-      <a class="btn" href="/guides/climate-controlled-storage-lawrenceville-ga/">Open the guide</a>
+      <p class="meta-line">Updated {{ guide.data.updated | dateLong }} · America/New_York</p>
+      <h3><a href="{{ guide.url }}">{{ guide.data.title }}</a></h3>
+      <p>{{ guide.data.dek }}</p>
+      <a class="btn" href="{{ guide.url }}">Open the guide</a>
     </div>
     <div class="card">
-      <h3>What you will find</h3>
-      <p>Sixteen facilities in or near Lawrenceville, operator policy notes, a short explainer on humidity, and a checklist for intro rates. No guessed prices.</p>
+      <h3>{{ guide.data.kicker or "Local guide" }}</h3>
+      <p>{{ guide.data.cardNote or "A dated record with sources. No guessed prices." }}</p>
     </div>
   </article>
+  {%- endfor %}
 </section>
 
 <section class="section" aria-labelledby="topics-heading">

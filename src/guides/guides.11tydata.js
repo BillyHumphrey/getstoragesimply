@@ -28,35 +28,36 @@ export default {
           address: {
             "@type": "PostalAddress",
             streetAddress: f.street,
-            addressLocality: "Lawrenceville",
-            addressRegion: "GA",
+            addressLocality: f.city || data.city,
+            addressRegion: f.state || data.state || "GA",
             postalCode: f.postal,
             addressCountry: "US",
           },
         },
       }));
-      return {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Article",
-            headline: data.title,
-            description: data.description,
-            datePublished: checked,
-            dateModified: checked,
-            author: { "@type": "Person", name: data.site.author },
-            publisher: { "@type": "Organization", name: data.site.name },
-            mainEntityOfPage: url,
-            about: "Climate-controlled self-storage in Lawrenceville, Georgia",
-          },
-          {
-            "@type": "ItemList",
-            name: "Climate-controlled storage facilities in Lawrenceville, GA",
-            numberOfItems: facilities.length,
-            itemListElement: itemList,
-          },
-        ],
-      };
+      const place = [data.city, data.state].filter(Boolean).join(", ");
+      const graph = [
+        {
+          "@type": "Article",
+          headline: data.title,
+          description: data.description,
+          datePublished: dateOnly(data.published) || checked,
+          dateModified: checked,
+          author: { "@type": "Person", name: data.site.author },
+          publisher: { "@type": "Organization", name: data.site.name },
+          mainEntityOfPage: url,
+          about: data.schemaAbout || (place ? `Self-storage in ${place}` : "Self-storage in Atlanta and Gwinnett County, Georgia"),
+        },
+      ];
+      if (facilities.length) {
+        graph.push({
+          "@type": "ItemList",
+          name: data.schemaListName || `Self-storage facilities in ${place}`,
+          numberOfItems: facilities.length,
+          itemListElement: itemList,
+        });
+      }
+      return { "@context": "https://schema.org", "@graph": graph };
     },
   },
 };

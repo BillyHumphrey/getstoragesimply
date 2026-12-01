@@ -1,0 +1,17 @@
+---
+layout: layouts/page.njk
+permalink: /guides/
+title: All guides
+kicker: Guides
+dek: Every Get Storage Simply guide, newest first. Each one is dated and lists its sources.
+description: Every Get Storage Simply guide to self-storage in Atlanta and Gwinnett County, newest first, each with dated facts and sources.
+---
+<ul class="guide-list">
+{%- for guide in collections.guides %}
+  <li>
+    <h2><a href="{{ guide.url }}">{{ guide.data.title }}</a></h2>
+    <p class="meta-line">{{ guide.data.kicker }} · Updated {{ guide.data.updated | dateLong }} · America/New_York</p>
+    <p>{{ guide.data.dek }}</p>
+  </li>
+{%- endfor %}
+</ul>

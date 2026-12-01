@@ -57,6 +57,8 @@ export default function (eleventyConfig) {
     }
   });
 
+  eleventyConfig.addFilter("head", (arr, n) => (Array.isArray(arr) ? arr.slice(0, n) : arr));
+
   eleventyConfig.addFilter("stringify", (value) => JSON.stringify(value));
 
   eleventyConfig.addFilter("operator", (key, operators) => {

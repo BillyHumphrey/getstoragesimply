@@ -1,0 +1,8 @@
+{
+  "approval_required": true,
+  "max_open_drafts": 3,
+  "base_branch": "main",
+  "draft_branch_prefix": "draft/",
+  "site_url": "https://getstoragesimply.com",
+  "notes": "approval_required=true: each night's page goes on draft/<slug> and is NOT merged. Billy approves in chat, then scripts/approve.sh <slug> merges it to main and publishes. Set to false (after the first week, with Billy's OK) and the nightly run merges its own page after the checks pass. See PUBLISHING.md."
+}

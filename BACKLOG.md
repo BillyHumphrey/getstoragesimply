@@ -33,4 +33,8 @@ Priority order for the next 30 guides. The first published page is *Climate-cont
 29. **Peer-to-peer and residential storage in Gwinnett (Neighbor and similar).** How these listings differ from a climate-controlled facility, and what to inspect before you sign.
 30. **Climate-controlled storage in East Atlanta / Kirkwood.** Starts the in-town Atlanta neighborhood series after the Gwinnett core is in place.
 
-When a page is published, move it out of this list and into a short “Published” section at the bottom of this file, with the date and URL.
+Item numbers are stable IDs. Never renumber. Status is a trailing marker on the item line (`_[status: in-review · draft/<slug> · YYYY-MM-DD]_`), written by `node scripts/backlog.mjs`. When a page is published, `scripts/approve.sh` moves its item out of this list and into the “Published” section below, with the date and URL. See `PUBLISHING.md`.
+
+## Published
+
+- 2026-11-18 — [Climate-controlled storage in Lawrenceville, GA](https://getstoragesimply.com/guides/climate-controlled-storage-lawrenceville-ga/) (first page, not in the numbered list)

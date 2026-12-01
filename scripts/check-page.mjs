@@ -1,0 +1,180 @@
+#!/usr/bin/env node
+// Quality checklist for one guide. Run AFTER `npm run build`.
+//   node scripts/check-page.mjs <slug> [--no-network]
+// <slug> is the URL slug (/guides/<slug>/); new guides are named src/guides/<slug>.md.
+// Exit 0 = no errors (warnings may remain). Exit 1 = at least one error.
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const slug = process.argv[2];
+const offline = process.argv.includes("--no-network");
+if (!slug) {
+  console.error("usage: check-page.mjs <slug> [--no-network]");
+  process.exit(1);
+}
+
+const errors = [];
+const warns = [];
+const err = (m) => errors.push(m);
+const warn = (m) => warns.push(m);
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+const MONTH = "(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)";
+const DATE_RE = new RegExp(`${MONTH}\\.? \\d{1,2}, 20\\d\\d|20\\d\\d-\\d\\d-\\d\\d`, "i");
+
+// Find the guide: src/guides/<slug>.md, or any guide whose permalink is /guides/<slug>/.
+const guidesDir = path.join(root, "src/guides");
+const mdFile =
+  fs.existsSync(path.join(guidesDir, `${slug}.md`))
+    ? `${slug}.md`
+    : fs.readdirSync(guidesDir).find((f) => f.endsWith(".md") && matter(fs.readFileSync(path.join(guidesDir, f), "utf8")).data.permalink === `/guides/${slug}/`);
+if (!mdFile) {
+  console.error(`FAIL: no guide found for slug "${slug}" in src/guides`);
+  process.exit(1);
+}
+const mdPath = path.join(guidesDir, mdFile);
+const raw = fs.readFileSync(mdPath, "utf8");
+const { data: fm, content: body } = matter(raw);
+
+// 1. Front matter
+for (const k of ["permalink", "title", "kicker", "dek", "description", "updated", "city", "state", "topic"]) {
+  if (fm[k] === undefined || fm[k] === "") err(`front matter: missing "${k}"`);
+}
+const updated = fm.updated instanceof Date ? fm.updated.toISOString().slice(0, 10) : String(fm.updated || "");
+if (!/^\d{4}-\d{2}-\d{2}$/.test(updated)) err(`front matter: updated must be YYYY-MM-DD, got "${updated}"`);
+else if (updated > today) err(`front matter: updated ${updated} is in the future (today is ${today} ET)`);
+else if (updated !== today) warn(`front matter: updated is ${updated}, today is ${today}. Is that the date the facts were checked?`);
+if (fm.permalink !== `/guides/${slug}/`) err(`permalink must be /guides/${slug}/ (got ${fm.permalink})`);
+if (fm.description && fm.description.length > 320) warn(`description is ${fm.description.length} chars (aim for under 320)`);
+if (fm.layout) warn(`front matter sets layout "${fm.layout}". Guides normally inherit layouts/guide.njk`);
+
+// Uniqueness vs other guides
+for (const f of fs.readdirSync(path.join(root, "src/guides")).filter((f) => f.endsWith(".md") && f !== mdFile)) {
+  const other = matter(fs.readFileSync(path.join(root, "src/guides", f), "utf8")).data;
+  if (other.permalink === fm.permalink) err(`permalink duplicates ${f}`);
+  if (other.title === fm.title) err(`title duplicates ${f}`);
+}
+
+// 2. Built output
+const builtPath = path.join(root, "_site", "guides", slug, "index.html");
+if (!fs.existsSync(builtPath)) {
+  err(`build output missing: ${path.relative(root, builtPath)} (did you run npm run build?)`);
+  finish();
+}
+const html = fs.readFileSync(builtPath, "utf8");
+const bodyStart = html.indexOf('itemprop="articleBody"');
+const asideStart = html.indexOf("<aside", bodyStart);
+const prose = html.slice(bodyStart, asideStart > 0 ? asideStart : undefined).replace(/<!--[\s\S]*?-->/g, "");
+const proseText = prose.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ");
+
+// 3. Placeholders and unrendered template syntax
+const PH = /\b(TODO|TBD|FIXME|XXX|lorem ipsum|coming soon|insert here|placeholder)\b|\[\s*(insert|add|link|source)[^\]]*\]|\?\?\?|\{\{|\{%|\bundefined\b|\bNaN\b/i;
+for (const [label, text] of [["page body", proseText], ["front matter", JSON.stringify(fm)], ["markdown source", body.replace(/\{%[^%]*%\}/g, "")]]) {
+  const m = PH.exec(text);
+  if (m) err(`placeholder-like text in ${label}: "${m[0]}"`);
+}
+if (/\bhref="#"/.test(prose)) err('empty link href="#" in page body');
+
+// 4. Required page parts
+if (!/<h2[^>]*>\s*Sources\s*<\/h2>/i.test(prose)) err('no "## Sources" section');
+else {
+  const src = prose.slice(prose.search(/<h2[^>]*>\s*Sources\s*<\/h2>/i));
+  const liCount = (src.match(/<li>/g) || []).length;
+  const linked = (src.match(/<li>[\s\S]*?<\/li>/g) || []).filter((li) => /href="https?:/.test(li)).length;
+  if (liCount < 3) err(`Sources list has only ${liCount} items (need at least 3 real sources)`);
+  if (linked < liCount) err(`${liCount - linked} source item(s) have no link`);
+  if (!DATE_RE.test(src)) err('Sources section never states a date ("Sources were checked on <Month D, YYYY>")');
+}
+if (!/America\/New_York/.test(html)) err("byline timezone note missing (layouts/guide.njk should render it)");
+if (!/href="\/disclosure\/"/.test(html)) err("link to /disclosure/ missing (affiliate disclosure partial)");
+if (!/application\/ld\+json/.test(html)) err("structured data missing");
+if (!/<meta name="description" content="[^"]{40,}/.test(html)) err("meta description missing or too short");
+
+// 5. Prices: every dollar amount in the body must sit in a block that carries a date.
+const blocks = prose.split(/<\/(?:p|li|td|div|h\d)>/).map((b) => b.replace(/<[^>]+>/g, " ").trim()).filter(Boolean);
+const priced = blocks.filter((b) => /\$\s?\d/.test(b));
+for (const b of priced) {
+  if (!DATE_RE.test(b)) err(`price without an as-of date in the same paragraph: "${b.slice(0, 140)}…" (add the date and source, or remove it)`);
+}
+// Dollar amounts in front matter facility cells: warn so the writer double-checks each one.
+const fmStr = JSON.stringify(fm.facilities || []);
+const fmPrices = fmStr.match(/[^."]{0,60}\$\s?\d[^."]{0,60}/g) || [];
+for (const p of fmPrices) warn(`price in front matter (confirm it names its source and date): "…${p.trim()}…"`);
+if (priced.length || fmPrices.length) {
+  console.log(`info: ${priced.length} paragraph(s) and ${fmPrices.length} front-matter cell(s) mention dollar amounts. Verify each against its source.`);
+}
+// Claim words that need a source nearby
+for (const b of blocks) {
+  if (/\b(cheapest|best price|lowest price|always|never)\b/i.test(b) && !/href=|source/i.test(b)) {
+    warn(`strong claim word without nearby link: "${b.slice(0, 120)}…"`);
+  }
+}
+
+// 6. Discoverability
+const sitemap = fs.readFileSync(path.join(root, "_site/sitemap.xml"), "utf8");
+if (!sitemap.includes(`/guides/${slug}/`)) err("page is not in sitemap.xml");
+const index = fs.readFileSync(path.join(root, "_site/guides/index.html"), "utf8");
+if (!index.includes(`href="/guides/${slug}/"`)) err("page is not linked from the /guides/ index (the nav's Guides page)");
+const home = fs.readFileSync(path.join(root, "_site/index.html"), "utf8");
+if (!home.includes(`href="/guides/${slug}/"`)) warn("page is not among the latest guides on the homepage (fine if it is not one of the newest 3)");
+
+// 7. Links
+const links = [...new Set([...html.matchAll(/<a [^>]*href="([^"#][^"]*)"/g)].map((m) => m[1].replace(/&amp;/g, "&")))];
+const internal = links.filter((h) => h.startsWith("/") && !h.startsWith("//"));
+const external = links.filter((h) => /^https?:\/\//.test(h));
+for (const h of internal) {
+  const p = h.split(/[?#]/)[0];
+  const target = path.join(root, "_site", p);
+  const ok = fs.existsSync(target) && (fs.statSync(target).isFile() || fs.existsSync(path.join(target, "index.html")));
+  if (!ok) err(`broken internal link: ${h}`);
+}
+
+async function checkExternal(url) {
+  const headers = {
+    "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+    accept: "text/html,application/xhtml+xml,*/*;q=0.8",
+  };
+  for (const method of ["HEAD", "GET"]) {
+    try {
+      const res = await fetch(url, { method, headers, redirect: "follow", signal: AbortSignal.timeout(20000) });
+      if (res.status === 405 || res.status === 501) continue;
+      if (method === "HEAD" && res.status >= 400) continue; // retry with GET
+      return res.status;
+    } catch (e) {
+      if (method === "GET") return `network error (${e.cause?.code || e.name})`;
+    }
+  }
+  return "no response";
+}
+
+if (!offline) {
+  const queue = [...external];
+  const results = [];
+  await Promise.all(
+    Array.from({ length: 6 }, async () => {
+      while (queue.length) {
+        const u = queue.shift();
+        results.push([u, await checkExternal(u)]);
+      }
+    })
+  );
+  for (const [u, status] of results.sort()) {
+    if (typeof status === "number" && status < 400) continue;
+    if ([401, 403, 429, 999].includes(status)) warn(`link blocks automated checks (HTTP ${status}). Open it in the browser if you can, and say on the page that it was blocked to crawlers: ${u}`);
+    else err(`link does not resolve (${status}): ${u}`);
+  }
+  console.log(`info: checked ${external.length} external and ${internal.length} internal links`);
+} else {
+  warn(`external links NOT checked (--no-network): ${external.length} links`);
+}
+
+finish();
+
+function finish() {
+  for (const w of warns) console.log(`WARN  ${w}`);
+  for (const e of errors) console.log(`ERROR ${e}`);
+  console.log(errors.length ? `\nFAIL: ${errors.length} error(s), ${warns.length} warning(s)` : `\nPASS: 0 errors, ${warns.length} warning(s)`);
+  process.exit(errors.length ? 1 : 0);
+}

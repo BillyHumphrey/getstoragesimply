@@ -7,11 +7,19 @@ import puppeteer from "puppeteer-core";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const siteDir = path.join(root, "_site");
-const outDir = path.join(root, "screenshots");
+const outDir = argOut ? path.dirname(path.resolve(root, argOut)) : path.join(root, "screenshots");
 const port = 4173;
 const chrome =
   process.env.CHROME_PATH ||
-  "/usr/bin/google-chrome-stable";
+  ["/usr/bin/google-chrome-stable", "/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"].find((p) =>
+    fs.existsSync(p)
+  );
+
+// Usage:
+//   node scripts/screenshot.mjs                       -> homepage + Lawrenceville guide into screenshots/
+//   node scripts/screenshot.mjs <url-path> <outBase>  -> desktop + mobile PNGs of one page,
+//                                                        e.g. /guides/x/ previews/x  (writes previews/x.png, previews/x-mobile.png)
+const [argPath, argOut] = process.argv.slice(2);
 
 function contentType(file) {
   const ext = path.extname(file).toLowerCase();
@@ -59,7 +67,12 @@ const browser = await puppeteer.launch({
   args: ["--no-sandbox", "--disable-dev-shm-usage", "--font-render-hinting=none"],
 });
 
-const shots = [
+const shots = argPath
+  ? [
+      { path: argPath, file: path.basename(argOut) + ".png" },
+      { path: argPath, file: path.basename(argOut) + "-mobile.png", mobile: true },
+    ]
+  : [
   { path: "/", file: "homepage.png" },
   {
     path: "/guides/climate-controlled-storage-lawrenceville-ga/",
@@ -71,6 +84,11 @@ try {
   const page = await browser.newPage();
   await page.setViewport({ width: 1440, height: 900, deviceScaleFactor: 2 });
   for (const shot of shots) {
+    await page.setViewport(
+      shot.mobile
+        ? { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true }
+        : { width: 1440, height: 900, deviceScaleFactor: 2 }
+    );
     const url = `http://127.0.0.1:${port}${shot.path}`;
     await page.goto(url, { waitUntil: "networkidle0", timeout: 30000 });
     const dest = path.join(outDir, shot.file);

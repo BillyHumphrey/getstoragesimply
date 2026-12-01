@@ -30,6 +30,10 @@ npm run screenshot
 
 Screenshots are written to `screenshots/homepage.png` and `screenshots/lawrenceville-climate-controlled.png`.
 
+## Nightly publishing
+
+The nightly run, the approval step, and the quality checklist are in [`PUBLISHING.md`](PUBLISHING.md). Settings live in `publishing-config.json`.
+
 ## How to add a new page
 
 A typical night of work is one new guide. You do not need to touch the templates unless the new page needs a different layout.
@@ -58,7 +62,7 @@ A typical night of work is one new guide. You do not need to touch the templates
 
 6. Run `npm start` and read the page on a phone-width window before you consider it done.
 
-7. Add the new URL to the narrative on the home page if it should be featured. The sitemap picks up new guides automatically.
+7. Nothing else to wire up: the `/guides/` index, the homepage “Latest guides” block, and the sitemap are generated from the guide files.
 
 Static pages (About, disclosure, privacy) live at the top of `src/` as Markdown files with a `permalink`.
 
