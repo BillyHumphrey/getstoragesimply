@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer-core";
 
+const [argPath, argOut] = process.argv.slice(2);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const siteDir = path.join(root, "_site");
@@ -19,7 +20,7 @@ const chrome =
 //   node scripts/screenshot.mjs                       -> homepage + Lawrenceville guide into screenshots/
 //   node scripts/screenshot.mjs <url-path> <outBase>  -> desktop + mobile PNGs of one page,
 //                                                        e.g. /guides/x/ previews/x  (writes previews/x.png, previews/x-mobile.png)
-const [argPath, argOut] = process.argv.slice(2);
+
 
 function contentType(file) {
   const ext = path.extname(file).toLowerCase();
