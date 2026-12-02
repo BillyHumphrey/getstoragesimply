@@ -8,11 +8,12 @@ ogType: article
     <h1 itemprop="headline">{{ title }}</h1>
     {% if dek %}<p class="dek">{{ dek }}</p>{% endif %}
     <p class="byline">
+      Compiled by
       <span itemprop="author" itemscope itemtype="https://schema.org/Organization">
         <span itemprop="name">{{ site.author }}</span>
       </span>
       <span aria-hidden="true"> · </span>
-      Facts checked
+      We checked these facts
       <time itemprop="dateModified" datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time>
       <span class="byline-note">America/New_York</span>
     </p>
@@ -30,7 +31,7 @@ ogType: article
         {% for r in related %}
         <a href="{{ r.url }}"><strong>{{ r.title }}</strong><span>{{ r.line }}</span></a>
         {% endfor %}
-        <a href="/guides/"><strong>All guides</strong><span>Newest first, each dated.</span></a>
+        <a href="/guides/"><strong>All guides</strong><span>Everything we’ve published, newest first.</span></a>
       </div>
     </nav>
     {% endif %}

@@ -60,6 +60,63 @@ a:hover { color: var(--link-hover); }
   outline-offset: 2px;
 }
 
+
+/* External links: obvious, with a company logo when we have one. */
+a.is-ext {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.18em;
+}
+a.is-ext:hover { color: var(--accent-hover); }
+a.is-ext:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+a.is-ext::after {
+  content: "↗";
+  display: inline-block;
+  margin-left: 0.18em;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+.ext-logo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  vertical-align: -0.3em;
+  margin-right: 0.3em;
+  border-radius: 3px;
+  flex: none;
+}
+
+/* Keep muted/ink overrides from washing out operator and source links. */
+.src a.is-ext,
+.ledger-name.is-ext,
+.picker-name a.is-ext,
+.glance-table a.is-ext,
+.facility-table a.is-ext,
+.prose a.is-ext,
+.ledger-row.is-none .ledger-name.is-ext,
+.picker-row.is-none .picker-name a.is-ext {
+  color: var(--accent);
+  font-weight: 700;
+}
+.src a.is-ext:hover,
+.ledger-name.is-ext:hover,
+.picker-name a.is-ext:hover,
+.glance-table a.is-ext:hover,
+.facility-table a.is-ext:hover,
+.prose a.is-ext:hover {
+  color: var(--accent-hover);
+}
+
+
 .skip-link {
   position: absolute;
   left: 0.75rem;

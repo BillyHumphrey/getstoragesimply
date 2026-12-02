@@ -1,0 +1,11 @@
+{
+  "uhaul.com": { "file": "uhaul.com.png", "name": "U-Haul" },
+  "publicstorage.com": { "file": "publicstorage.com.svg", "name": "Public Storage" },
+  "cubesmart.com": { "file": "cubesmart.com.png", "name": "CubeSmart" },
+  "extraspace.com": { "file": "extraspace.com.png", "name": "Extra Space Storage" },
+  "spaceshopselfstorage.com": { "file": "spaceshopselfstorage.com.png", "name": "Space Shop Self Storage" },
+  "ministoragedepot.com": { "file": "ministoragedepot.com.png", "name": "Mini Storage Depot" },
+  "ftc.gov": { "file": "ftc.gov.png", "name": "Federal Trade Commission" },
+  "noaa.gov": { "file": "noaa.gov.png", "name": "NOAA" },
+  "wikipedia.org": { "file": "wikipedia.org.png", "name": "Wikipedia" }
+}

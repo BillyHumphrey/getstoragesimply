@@ -1,4 +1,5 @@
 import { DateTime } from "luxon";
+import { readFileSync } from "node:fs";
 
 const TZ = "America/New_York";
 
@@ -89,6 +90,81 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode("yearNow", () =>
     DateTime.now().setZone(TZ).toFormat("yyyy")
   );
+
+
+  // Mark links to other sites and attach a company logo when we have one
+  // for that domain (see src/_data/logos.json). Nightly pages pick this up
+  // automatically; do not hotlink favicons.
+  const logos = JSON.parse(
+    readFileSync(new URL("./src/_data/logos.json", import.meta.url), "utf8")
+  );
+  const SITE_HOSTS = new Set(["getstoragesimply.com", "www.getstoragesimply.com"]);
+
+  const escapeAttr = (value) =>
+    String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/"/g, "&quot;")
+      .replace(/</g, "&lt;");
+
+  const logoForHost = (host) => {
+    if (!host) return null;
+    const bare = host.replace(/^www\./, "");
+    if (logos[bare]) return logos[bare];
+    const parts = bare.split(".");
+    while (parts.length > 2) {
+      parts.shift();
+      const parent = parts.join(".");
+      if (logos[parent]) return logos[parent];
+    }
+    return null;
+  };
+
+  const enhanceExternalAnchors = (html) =>
+    html.replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi, (full, attrs, inner) => {
+      const hrefM = attrs.match(/\bhref\s*=\s*(["'])(.*?)\1/i);
+      if (!hrefM) return full;
+      const href = hrefM[2];
+      if (!/^https?:\/\//i.test(href)) return full;
+      let host = "";
+      try {
+        host = new URL(href).hostname;
+      } catch {
+        return full;
+      }
+      const bare = host.replace(/^www\./, "");
+      if (SITE_HOSTS.has(bare) || SITE_HOSTS.has(host)) return full;
+
+      let nextAttrs = attrs;
+      if (/\bclass\s*=/.test(nextAttrs)) {
+        nextAttrs = nextAttrs.replace(/\bclass\s*=\s*(["'])/i, "class=$1is-ext ");
+      } else {
+        nextAttrs += ' class="is-ext"';
+      }
+      if (!/\brel\s*=/.test(nextAttrs)) {
+        nextAttrs += ' rel="noopener noreferrer"';
+      }
+
+      let nextInner = inner;
+      if (!/class=["'][^"']*ext-logo/.test(inner)) {
+        const logo = logoForHost(host);
+        if (logo) {
+          nextInner =
+            `<img class="ext-logo" src="/assets/logos/${logo.file}" alt="${escapeAttr(logo.name)}" width="20" height="20">` +
+            inner;
+        }
+      }
+      return `<a${nextAttrs}>${nextInner}</a>`;
+    });
+
+  eleventyConfig.addTransform("externalLinks", (content, outputPath) => {
+    if (!outputPath || !outputPath.endsWith(".html") || typeof content !== "string") {
+      return content;
+    }
+    return content
+      .split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>)/i)
+      .map((part, i) => (i % 2 === 1 ? part : enhanceExternalAnchors(part)))
+      .join("");
+  });
 
   eleventyConfig.setServerPassthroughCopyBehavior("copy");
 

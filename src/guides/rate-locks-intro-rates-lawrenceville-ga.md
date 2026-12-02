@@ -338,6 +338,8 @@ glance:
 
 ## What this means for you
 
+<p>If we were renting around Lawrenceville, this is what we’d keep in mind.</p>
+
 <ul class="tips">
 <li><strong>Ask which price goes in the lease.</strong> The online price and the in-store price can differ for the same unit.</li>
 <li><strong>Compare the move-in total, not the promo.</strong> “First month free” covers rent only.</li>
@@ -347,7 +349,7 @@ glance:
 
 <section class="next-step" aria-labelledby="questions-heading">
 <h2 id="questions-heading">Questions to ask before you sign</h2>
-<p class="next-step-sub">Save this list. Get the answers in writing if your budget depends on them.</p>
+<p class="next-step-sub">If we were renting, we’d take this list to the office. Get the answers in writing if your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Is this the online, web-only or promo price?</strong> Ask which price the lease will show as monthly rent.</li>
 <li><strong>Does the online price expire?</strong> None of the pages we read said how long it lasts.</li>

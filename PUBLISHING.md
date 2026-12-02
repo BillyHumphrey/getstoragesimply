@@ -98,6 +98,16 @@ Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a go
 11. **Every number carries its own source.** Link the operator name to its own page (`src`), and write the check date near the data. Never use a directory site as the source of a policy.
 12. **Keep gaps visible.** "Not published" and "No lock found" rows stay in the list, dimmed. Do not hide them.
 13. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
+14. **Voice.** Write as Gwinnett neighbors helping neighbors, not as a brand or a reviewer. Use first person plural (“we”, “our neighbors”) and second person (“you”). Keep it warm, local, and short: “we checked so you don’t have to,” “if we were renting, we’d ask…,” and name Gwinnett and the city. Never slick. Never invent personal stories or claims like “we’ve rented here” or “we visited.” Never name the site’s owner, or mention a church, job, or other personal detail. Keep every sourced fact, number, date, and source untouched. Aim for the feel of a helpful local newsletter: short spoken sentences and a direct address to the reader. Do not copy wording from any other publication.
+
+#### Company logos and external links
+
+Every link to another site should be obvious: bold, underlined, in the accent color, with a small ↗ mark and a visible focus state. The `externalLinks` transform in `eleventy.config.js` adds the `is-ext` class and, when we have a logo for that domain, a 20px company icon.
+
+Logos live in `src/assets/logos/` and are mapped by domain in `src/_data/logos.json`. Lookups fall back from a subdomain (for example `help.publicstorage.com`) to the parent domain. Do not hotlink favicons.
+
+When a nightly page introduces a new operator, add a row to `logos.json` and save an official favicon or apple-touch-icon as `src/assets/logos/<domain>.png` (or `.svg`). You may download a copy with `https://www.google.com/s2/favicons?domain=X&sz=64`, but the file must be stored in the repo and referenced locally. Set the `name` field to the company name; it becomes the image’s alt text. Nightly pages then pick the logo up automatically on any link to that domain (the at-a-glance card, the picker, the facility table, source lists, and the homepage ledger).
+
 
 **Front matter** (all required unless marked optional):
 

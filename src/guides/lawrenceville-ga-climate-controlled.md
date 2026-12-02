@@ -8,7 +8,7 @@ updated: 2026-11-18
 city: Lawrenceville
 state: GA
 topic: climate-controlled
-cardNote: Which Lawrenceville facilities list climate control, and what to ask before you rent.
+cardNote: Which Lawrenceville facilities list climate control, and what we’d ask before renting.
 related:
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
 tableCaption: Climate-controlled storage facilities in or near Lawrenceville, Georgia.
@@ -274,9 +274,9 @@ facilities:
     noteLabel: Confirm on live site
 ---
 
-Lawrenceville has no shortage of self-storage. The more useful question is narrower: which facilities actually advertise climate-controlled units, and what do those companies say, in public, about how long your rate will last?
+If you’re renting around Lawrenceville, the useful question is narrower: which facilities advertise climate-controlled units, and what do those companies say, in public, about how long your rate will last?
 
-This page is a first record, checked on November 18, 2026 (America/New_York). It is not a complete inventory of every unit in Gwinnett County, and it is not a price list. Advertised storage rates move quickly and are often introductory. We would rather leave the dollar column blank than publish a number that is already stale.
+We checked this on November 18, 2026 (America/New_York). It isn’t every unit in Gwinnett, and it isn’t a price list. Rates move quickly and are often introductory. We’d rather leave the dollar column blank than hand you a number that’s already stale.
 
 {% include "partials/facility-table.njk" %}
 
@@ -304,7 +304,7 @@ It may be less important if you are storing tools, plastic bins, or yard equipme
 
 ## Questions to ask before you sign
 
-Introductory rates are common in this business. A reservation may lock today’s advertised price for move-in without locking that price for the life of the rental. Before you sign, these questions are worth asking out loud, and worth getting in writing if the answer matters to your budget.
+Introductory rates are common in this business. A reservation may lock today’s advertised price for move-in without locking that price for the life of the rental. If we were renting, we’d ask these out loud — and get the answers in writing if our budget depended on them.
 
 1. **Is the price I am being quoted a promotional or “web” rate?** If so, what is the ongoing rate once the promotion ends, and on what date does it end?
 2. **How soon can the rate increase after I move in?** Some operators can raise month-to-month rent after a 30-day notice. Others advertise a lock on base rent for a set period.
