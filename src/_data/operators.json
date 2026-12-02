@@ -1,55 +1,71 @@
 {
   "public-storage": {
     "name": "Public Storage",
-    "rateLock": "No publicly advertised post-move-in rate lock found as of November 18, 2026.",
+    "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026.",
     "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its website terms also say a reservation guarantees the advertised price, not the availability of a specific unit, and that pricing is subject to change.",
     "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign.",
     "sources": [
       {
         "title": "How does pricing work with Public Storage?",
         "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       },
       {
         "title": "Public Storage Terms & Conditions",
         "url": "https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Public Storage — 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
+        "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
   },
   "extra-space": {
     "name": "Extra Space Storage",
-    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental, and that prepaying up to six months is offered as a way to lock a rate for that prepaid period. Confirm the current wording with the facility; see the verification note on this page.",
-    "rateIncrease": "Leases are month-to-month. The same FAQ says rates are adjusted from time to time and often increase during peak summer moving season.",
+    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
+    "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. We did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55°F and 80°F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "We could not load Extra Space facility or FAQ pages directly on November 18, 2026, because the site blocked automated requests. Addresses and climate-control flags below come from Extra Space's public Lawrenceville climate-controlled directory as captured in search results that day. Re-open the live pages before you rent.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the 840 Scenic Hwy facility page that day. On November 18, 2026, the same pages were blocked to our crawler.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
         "url": "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/",
-        "accessed": "2026-11-18",
-        "note": "Cited from the official URL; the live page was blocked to our crawler."
+        "accessed": "2026-12-01"
       },
       {
         "title": "Climate-Controlled Storage in Lawrenceville, GA",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/",
-        "accessed": "2026-11-18",
-        "note": "Cited from the official directory; the live page was blocked to our crawler."
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Extra Space Storage at 840 Scenic Hwy, Lawrenceville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/",
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
   },
   "cubesmart": {
     "name": "CubeSmart",
-    "rateLock": "No publicly advertised post-move-in rate lock found as of November 18, 2026. CubeSmart's FAQ says storage prices can change daily based on supply and demand, and that a no-commitment reservation guarantees the prices shown on its website.",
+    "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026. CubeSmart's FAQ says storage prices can change daily based on supply and demand, and that a no-commitment reservation guarantees the prices shown on its website.",
     "rateIncrease": "Leases are month-to-month. CubeSmart's FAQ says the company sends notifications 30 days before any rates change, by mail or certified email.",
     "climateNote": "CubeSmart's FAQ says the company uses reasonable efforts to keep the building between 55°F and 80°F. 'Reasonable efforts' is not the same as a contractual guarantee.",
     "sources": [
       {
         "title": "CubeSmart Self Storage FAQs",
         "url": "https://www.cubesmart.com/about-us/frequently-asked-questions/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CubeSmart — 814 Buford Dr, Lawrenceville",
+        "url": "https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html",
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off."
   },
   "uhaul": {
     "name": "U-Haul",
@@ -60,44 +76,47 @@
       {
         "title": "U-Haul 1-Year Price Lock",
         "url": "https://www.uhaul.com/Storage/1-Year-Price-Lock/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       },
       {
         "title": "U-Haul Self-Storage FAQs",
         "url": "https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."
   },
   "space-shop": {
     "name": "Space Shop Self Storage",
-    "rateLock": "No publicly advertised rate lock found as of November 18, 2026.",
+    "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
     "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. We did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
     "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60°F in winter and 80°F in summer, and tells customers to check with the local facility for details.",
     "sources": [
       {
         "title": "Space Shop Lawrenceville location page",
         "url": "https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       },
       {
         "title": "Space Shop FAQs",
         "url": "https://www.spaceshopselfstorage.com/faqs/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. We found no published terms for how long those prices last."
   },
   "mini-storage-depot": {
     "name": "Mini Storage Depot",
-    "rateLock": "No publicly advertised rate lock found as of November 18, 2026.",
+    "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
     "rateIncrease": "The Lawrenceville location page advertises month-to-month rentals and states that introductory promotional pricing and specials are subject to change and availability, apply to new customers only, and do not apply to protection plans, administrative fees, or other fees. Refer to the rental agreement for details.",
     "climateNote": "The Lawrenceville location lists temperature-controlled storage among its facility features.",
     "sources": [
       {
         "title": "Mini Storage Depot – Lawrenceville (4025 Sugarloaf Parkway)",
         "url": "https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/",
-        "accessed": "2026-11-18"
+        "accessed": "2026-12-01"
       }
-    ]
+    ],
+    "promoNote": "The Lawrenceville page, opened December 1, 2026, advertised up to 50% off select units under its introductory promotional pricing terms."
   }
 }

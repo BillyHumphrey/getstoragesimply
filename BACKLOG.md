@@ -2,7 +2,7 @@
 
 Priority order for the next 30 guides. The first published page is *Climate-controlled storage in Lawrenceville, GA* and is not repeated here. Each item is sized as one night of research and writing.
 
-1. **Rate locks and intro rates in Lawrenceville, GA.** A companion to the climate-control page, focused on promotional vs. ongoing rent and what each operator’s lease language says.
+1. **Rate locks and intro rates in Lawrenceville, GA.** A companion to the climate-control page, focused on promotional vs. ongoing rent and what each operator’s lease language says. _[status: in-review · draft/rate-locks-intro-rates-lawrenceville-ga · 2026-12-01]_
 2. **Climate-controlled storage in Snellville, GA.** Next Gwinnett city, close to the Lawrenceville base.
 3. **Climate-controlled storage in Duluth, GA.**
 4. **Climate-controlled storage in Lilburn, GA.**
