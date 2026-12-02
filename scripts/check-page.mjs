@@ -112,6 +112,22 @@ for (const b of blocks) {
   }
 }
 
+// 5b. Scannability (see PUBLISHING.md "Page style"). Warnings only.
+{
+  const article = html.slice(html.indexOf("<article"), html.indexOf("</article>"));
+  const words = (h) => h.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ").split(/\s+/).filter(Boolean).length;
+  const visible = words(article.replace(/<details[\s\S]*?<\/details>/g, " "));
+  const total = words(article);
+  console.log(`info: ${visible} visible words (collapsed sections excluded), ${total} including collapsed sections. Budget: about 600-900 visible.`);
+  if (visible > 900) warn(`${visible} visible words is over the ~900 budget. Cut prose or move detail into <details>.`);
+  if (visible < 350) warn(`${visible} visible words is very thin. Is the answer and quick take enough to be useful?`);
+  if (!/class="answer-box"/.test(html)) warn("no answer box: add `answer:` and `quickTake:` to the front matter (answer first)");
+  if (!/class="glance"/.test(html)) warn("no at-a-glance comparison: add `glance:` to the front matter, or note why it does not fit");
+  if (!/<details/.test(article)) warn("no collapsible <details> sections: move long detail and sources into folds");
+  const longParas = (prose.match(/<p>[\s\S]*?<\/p>/g) || []).filter((p) => words(p) > 70);
+  if (longParas.length) warn(`${longParas.length} paragraph(s) over 70 words. Split them or turn them into bullets.`);
+}
+
 // 6. Discoverability
 const sitemap = fs.readFileSync(path.join(root, "_site/sitemap.xml"), "utf8");
 if (!sitemap.includes(`/guides/${slug}/`)) err("page is not in sitemap.xml");

@@ -1,0 +1,14 @@
+{# Answer-first block. Rendered by layouts/guide.njk when `answer` is in front matter.
+   answer: one sentence (~25 words). quickTake: 3-5 short bullets (HTML allowed). #}
+<section class="answer-box" aria-labelledby="answer-heading">
+  <p class="answer" id="answer-heading">{{ answer }}</p>
+  {% if quickTake %}
+  <div class="quick-take">
+    <h2 class="quick-take-title">Quick take</h2>
+    <ul>
+      {% for item in quickTake %}<li>{{ item | safe }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+</section>

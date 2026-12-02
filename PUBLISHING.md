@@ -79,7 +79,21 @@ Rules for facts:
 
 ### 3. Write the page
 
-Create `src/guides/<slug>.md`. Match the Lawrenceville guide (`src/guides/lawrenceville-ga-climate-controlled.md`). Open it and copy its structure.
+Create `src/guides/<slug>.md`. Copy the structure of `src/guides/rate-locks-intro-rates-lawrenceville-ga.md`, the reference for the scannable style. (The older climate-controlled guide predates the style rule below. Do not copy its long prose.)
+
+#### Page style (required: Billy asked for this on December 1, 2026)
+
+Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a good marketer: clear and easy to get to, never slick or pushy. Every guide must follow this:
+
+1. **Answer first.** `answer:` in front matter is one sentence (about 25 words) that gives the finding, for example "Only U-Haul locks your rate (12 months). The others can raise it after about 30 days' notice." It renders in a dark box above the fold.
+2. **Quick take.** `quickTake:` is 3 to 5 bullets, each one short and each backed by a fact lower on the page. HTML like `<strong>` is allowed.
+3. **At-a-glance comparison.** `glance:` is a short table by operator (or by facility or option) with 3 to 4 columns that answer the reader's real question. Each cell has `tone` (`good`, `warn`, `bad`, `none`), a `mark` (✓ ✗ ↓ $ ? =), short `text`, and an optional short `note`. Always give a mark and words, never color alone. Put an as-of date in any cell that has a dollar amount. The partial turns into stacked cards on phones. Use `src:` to link each row to its source page.
+4. **"What this means for you."** 3 to 5 one-line tips under the comparison.
+5. **Next step, not a sales pitch.** A `<section class="next-step">` with a checklist (`<ul class="checklist">`) such as "Questions to ask before you sign". 5 to 8 items, each one line. Do not use `<aside>` for it (the checker reads only up to the first `<aside>`).
+6. **Collapse the detail.** Put the facility table (`tableFold: true` in front matter), per-operator policy notes, "How we checked", and Sources inside `<details class="fold"><summary>…</summary><div class="fold-body">…</div></details>`. Write these blocks as raw HTML with no blank lines inside, so Markdown does not break them. Keep `## Sources` as a visible heading with the "Sources were checked on <Month D, YYYY>." line, then the numbered list inside a fold.
+7. **Word budget: about 600 to 900 visible words**, not counting collapsed sections. Short sentences, plain words, bullets over paragraphs, no paragraph over about 60 words. `check-page.mjs` prints the count and warns above 900.
+8. **Keep it honest.** Every fact stays sourced and dated. Keep "Unconfirmed", "Not found" and "Not published" labels, but keep them to a few words, with the longer explanation inside a fold. "None found" means you looked and did not see one.
+9. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
 
 **Front matter** (all required unless marked optional):
 
@@ -96,6 +110,21 @@ state: GA
 topic: climate-controlled           # or rate-locks, boat-rv, vehicle, explainer ...
 cardNote: Optional. One line for the homepage card.
 tableCaption: Optional. Replaces the default table caption.
+tableFold: true                     # collapse the facility table inside a <details> (recommended)
+answer: "One-sentence finding."     # required by the page style rule
+quickTake:                          # 3-5 short bullets (HTML allowed)
+  - "<strong>Label:</strong> short fact."
+glance:                             # at-a-glance comparison; see Page style
+  caption: "Who is compared, from their own pages. Checked <Month D, YYYY>."
+  rows:
+    - name: Operator
+      src: https://... (page that backs the row)
+      lock:   { tone: good, mark: "✓", text: "12 months", note: "Base rent only" }
+      notice: { tone: none, mark: "?", text: "Not published" }
+      gap:    { tone: warn, mark: "↓", text: "~40% lower online", note: "Buford Dr" }
+      fee:    { tone: good, mark: "✓", text: "None" }
+  footnote: Optional one line.
+  # columns: optional list of { key, label } to replace the default four (lock, notice, gap, fee).
 facilities:                         # omit for explainers with no facility table
   - name: ...
     operator: public-storage        # key in src/_data/operators.json
@@ -113,15 +142,13 @@ facilities:                         # omit for explainers with no facility table
 
 Do not set `layout`; the guide layout comes from `src/guides/guides.11tydata.js` (it adds the byline, the America/New_York note, the affiliate disclosure box, and structured data).
 
-**Body** (about 1,000 to 2,000 words, plain, specific, no hype):
-1. Opening paragraphs: what question the page answers. Then: "This page is a first record, checked on <Month D, YYYY> (America/New_York). It is not a complete inventory ... and it is not a price list."
-2. `{% include "partials/facility-table.njk" %}` for city pages.
-3. A `<div class="callout">` for any blocked or unconfirmed source, with a blank line after the opening tag and before the closing tag (as in the reference page).
-4. A section that answers the topic (for climate pages: when it matters, with NOAA figures cited; for rate-lock pages: what each lease or FAQ says).
-5. "Questions to ask before you sign" (numbered, specific to the topic).
-6. "Operator policies, in brief" (one bold-led paragraph per operator that appears).
-7. `## Sources`: a numbered list, every item a link, each stating what it was used for, ending the intro line with "Sources were checked on <Month D, YYYY>." Then the closing line "If a manager tells you something different from a policy page linked here, believe the lease in front of you, and we will update the record when we can verify the change."
-8. Link to related published guides with absolute-from-root paths (for example `/guides/climate-controlled-storage-lawrenceville-ga/`).
+**Body** (about 600 to 900 visible words, plain, specific, no hype). The layout renders the answer box and the glance table before the body. Then, in this order:
+1. `## What this means for you`: a `<ul class="tips">` of 3 to 5 one-liners.
+2. The "Questions to ask before you sign" `<section class="next-step">` with its checklist (see Page style).
+3. `## The details` with one line saying the facts come from the operators' own pages, checked <Month D, YYYY>. Then `{% include "partials/facility-table.njk" %}` for city pages (it collapses when `tableFold: true`), then one `<details class="fold">` per operator with 2 to 5 short bullets and links, then a "How we checked" fold for blocked or unconfirmed sources (say "blocked to crawlers" here if a link returned 403).
+4. `## Sources`: the line "Sources were checked on <Month D, YYYY>.", then a fold holding a numbered list, every item a link that says what it was used for. Optionally a closing "Related:" line with absolute-from-root links to other guides.
+
+Explainers with no facility table can skip `facilities` and `tableFold` but still need `answer`, `quickTake`, a visual (a `glance` table, or a short checklist or step list) and folds for detail.
 
 **Disclosure:** the guide layout renders the affiliate/disclosure box automatically. Do not hand-write affiliate language. Leave `affiliates.json` alone. If an operator's sources cannot be checked, say so on the page.
 
@@ -156,12 +183,13 @@ You check by reading (the script cannot):
 - Every number, policy, and "yes/no" in the table and prose traces to a source on the Sources list, opened that night or dated in `operators.json`.
 - Nothing is stated as fact that the source only implies. Unclear means "Unconfirmed".
 - Warnings: read each one. A blocked link needs a plain note on the page. A front-matter price needs its source and date.
-- Open `previews/<slug>-mobile.png`. Is the table readable? Any broken layout?
+- Open `previews/<slug>-mobile.png`. Are the answer box, quick take and comparison cards readable? Any broken layout or sideways scrolling?
+- The page follows the Page style rule: answer first, quick take, at-a-glance comparison, collapsed detail, about 600 to 900 visible words (the checker prints the count), no walls of text. If it warns, fix it before reporting.
 - The tone matches the reference page: plain, careful, no sales language.
 
 ### 6. Report to Billy (chat, short)
 
-With approval on, your final message must contain:
+With approval on, your final message must contain (keep it under about 120 words, show don't tell, same rule as the page):
 - The page title and what the slug/URL will be.
 - Three bullets: what it covers, the most useful finding, what could not be verified or was blocked.
 - Counts: facilities listed, sources cited, warnings left.

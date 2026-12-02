@@ -19,6 +19,8 @@ ogType: article
   </header>
 
   <div class="prose" itemprop="articleBody">
+    {% if answer %}{% include "partials/answer-box.njk" %}{% endif %}
+    {% if glance %}{% include "partials/glance.njk" %}{% endif %}
     {{ content | safe }}
   </div>
 

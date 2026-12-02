@@ -1,4 +1,7 @@
-<figure class="table-wrap" aria-labelledby="facility-table-caption">
+{% if tableFold %}<details class="fold fold-table">
+  <summary>All {{ facilities | length }} locations, side by side</summary>
+  <div class="fold-body">
+{% endif %}<figure class="table-wrap" aria-labelledby="facility-table-caption">
   <figcaption id="facility-table-caption" class="table-caption">
     {{ tableCaption or ("Self-storage facilities in or near " + city + ", Georgia.") }}
     Facts below were checked against public operator pages on {{ updated | dateLong }}.
@@ -23,16 +26,16 @@
             <a href="{{ f.url }}" rel="noopener noreferrer">{{ f.name }}</a>
             {% if f.noteLabel %}<span class="pill">{{ f.noteLabel }}</span>{% endif %}
           </th>
-          <td>{{ f.address }}</td>
-          <td>
+          <td data-label="Address">{{ f.address }}</td>
+          <td data-label="Climate-controlled units">
             <strong>{{ f.climate.label }}</strong>
             {% if f.climate.detail %}<p class="cell-note">{{ f.climate.detail }}</p>{% endif %}
           </td>
-          <td>
+          <td data-label="Rate-lock / increase policy">
             <strong>{{ f.ratePolicy.label }}</strong>
             {% if f.ratePolicy.detail %}<p class="cell-note">{{ f.ratePolicy.detail }}</p>{% endif %}
           </td>
-          <td>
+          <td data-label="Vehicle, boat, or RV">
             <strong>{{ f.vehicle.label }}</strong>
             {% if f.vehicle.detail %}<p class="cell-note">{{ f.vehicle.detail }}</p>{% endif %}
           </td>
@@ -42,3 +45,5 @@
     </table>
   </div>
 </figure>
+{% if tableFold %}  </div>
+</details>{% endif %}

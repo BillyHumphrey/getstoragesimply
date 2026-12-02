@@ -1,0 +1,35 @@
+{# At-a-glance comparison. Rendered by layouts/guide.njk when `glance` is in front matter.
+   glance.rows[]: name, src (url), lock, notice, gap, fee. Each cell: tone (good|warn|bad|none), mark, text, note.
+   Always pair a color with a mark and words so it never relies on color alone. #}
+{% set cols = glance.columns or [
+  { key: "lock", label: "Rate lock" },
+  { key: "notice", label: "Notice before a raise" },
+  { key: "gap", label: "Online vs in-store" },
+  { key: "fee", label: "Admin fee" }
+] %}
+<figure class="glance" aria-labelledby="glance-caption">
+  <figcaption id="glance-caption" class="glance-caption"><strong>At a glance.</strong> {{ glance.caption }}</figcaption>
+  <table class="glance-table">
+    <thead>
+      <tr>
+        <th scope="col">Operator</th>
+        {% for c in cols %}<th scope="col">{{ c.label }}</th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in glance.rows %}
+      <tr>
+        <th scope="row"><a href="{{ row.src }}" rel="noopener noreferrer">{{ row.name }}</a></th>
+        {% for c in cols %}{% set cell = row[c.key] %}
+        <td data-label="{{ c.label }}">
+          <span class="badge badge-{{ cell.tone }}"><span class="badge-mark" aria-hidden="true">{{ cell.mark }}</span> {{ cell.text }}</span>
+          {% if cell.note %}<span class="badge-note">{{ cell.note }}</span>{% endif %}
+        </td>
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% if glance.footnote %}<p class="glance-foot">{{ glance.footnote }}</p>{% endif %}
+</figure>

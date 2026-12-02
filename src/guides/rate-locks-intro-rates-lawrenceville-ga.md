@@ -2,13 +2,13 @@
 permalink: /guides/rate-locks-intro-rates-lawrenceville-ga/
 title: Rate locks and intro rates in Lawrenceville, GA
 kicker: Lawrenceville · Gwinnett County
-dek: What each Lawrenceville storage operator publicly says about introductory and online-only rates, how much notice it gives before rent goes up, and which ones actually lock your rate.
+dek: Which Lawrenceville storage companies lock your rent, how much warning you get before it rises, and where the online price beats the in-store one.
 description: A dated guide to introductory rates, online-only pricing, rate locks, and rent-increase notice at Lawrenceville, Georgia self-storage — covering Public Storage, U-Haul, CubeSmart, Extra Space, Space Shop, and Mini Storage Depot. Updated December 1, 2026.
 updated: 2026-12-01
 city: Lawrenceville
 state: GA
 topic: rate-locks
-cardNote: Only one Lawrenceville operator publishes a rate lock. Here is what the rest say.
+cardNote: Only one Lawrenceville operator locks your rent. See the side-by-side.
 tableCaption: Rate-lock and rent-increase policies at self-storage facilities in or near Lawrenceville, Georgia.
 schemaAbout: Self-storage rate locks and introductory rates in Lawrenceville, Georgia
 schemaListName: Self-storage facilities in Lawrenceville, GA, with published rate policies
@@ -268,96 +268,189 @@ facilities:
       label: Listed
       detail: The directory listing said vehicle storage is available.
     noteLabel: Directory listing only
+tableFold: true
+answer: "Only U-Haul locks your rate (12 months). The others can raise it after about 30 days’ notice, and three don’t publish any notice period."
+quickTake:
+  - "<strong>Rate lock:</strong> U-Haul only. 12 months, base rent only."
+  - "<strong>Notice before a raise:</strong> Public Storage and CubeSmart say 30 days. Extra Space, Space Shop and Mini Storage Depot publish none."
+  - "<strong>Online price:</strong> four operators show it below the in-store price. None said how long it lasts."
+  - "<strong>Promos cover rent only.</strong> Admin fees are extra at Public Storage, CubeSmart and Mini Storage Depot. So is insurance at the last two."
+glance:
+  caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
+  rows:
+    - name: U-Haul
+      src: https://www.uhaul.com/Storage/1-Year-Price-Lock/
+      lock: { tone: good, mark: "✓", text: "12 months", note: "Base rent only" }
+      notice: { tone: good, mark: "✓", text: "30 days", note: "After year one" }
+      gap: { tone: good, mark: "=", text: "Same price", note: "Online and in store" }
+      fee: { tone: good, mark: "✓", text: "None", note: "No deposit either" }
+    - name: Public Storage
+      src: https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases
+      lock: { tone: bad, mark: "✗", text: "None found" }
+      notice: { tone: good, mark: "✓", text: "30+ days", note: "Email or mail" }
+      gap: { tone: warn, mark: "↓", text: "Lower online", note: "4 of 5 locations" }
+      fee: { tone: warn, mark: "$", text: "$29 one-time", note: "As of Dec 1, 2026" }
+    - name: CubeSmart
+      src: https://www.cubesmart.com/about-us/frequently-asked-questions/
+      lock: { tone: bad, mark: "✗", text: "None found" }
+      notice: { tone: good, mark: "✓", text: "30 days", note: "Mail or certified email" }
+      gap: { tone: warn, mark: "↓", text: "~40% lower online", note: "Buford Dr" }
+      fee: { tone: warn, mark: "$", text: "Yes", note: "Amount not checked" }
+    - name: Extra Space
+      src: https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/
+      lock: { tone: bad, mark: "✗", text: "None", note: "Prepay up to 6 months" }
+      notice: { tone: none, mark: "?", text: "Not published" }
+      gap: { tone: warn, mark: "↓", text: "~40–43% lower online", note: "Scenic Hwy" }
+      fee: { tone: warn, mark: "$", text: "May apply", note: "Per its FAQ" }
+    - name: Space Shop
+      src: https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/
+      lock: { tone: bad, mark: "✗", text: "None found" }
+      notice: { tone: none, mark: "?", text: "Not published" }
+      gap: { tone: warn, mark: "↓", text: "~20% lower online", note: "Web rate vs “starting at”" }
+      fee: { tone: none, mark: "?", text: "Not found" }
+    - name: Mini Storage Depot
+      src: https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/
+      lock: { tone: bad, mark: "✗", text: "None found" }
+      notice: { tone: none, mark: "?", text: "Not published" }
+      gap: { tone: none, mark: "?", text: "Not stated", note: "Up to 50% off select units" }
+      fee: { tone: none, mark: "?", text: "Amount not listed", note: "Promo doesn’t cover it" }
+  footnote: "Not a price list. We compare how pricing works, not dollar amounts. “None found” means we looked and didn’t see one."
 ---
 
-The price on a storage website is usually not the price you will pay for as long as you rent. This page answers a narrower question for Lawrenceville: what does each operator say, in public, about introductory and online-only rates, how much warning you get before rent goes up, and whether anything is actually locked?
+## What this means for you
 
-This page is a first record, checked on December 1, 2026 (America/New_York). It is not a complete inventory of every storage facility in Gwinnett County, and it is not a price list. Advertised rents change daily and are often introductory, so we describe how each operator’s pricing is structured rather than quoting monthly rents. It is a companion to our [climate-controlled storage guide for Lawrenceville](/guides/climate-controlled-storage-lawrenceville-ga/), which covers the same facilities from the climate side.
+<ul class="tips">
+<li><strong>Ask which price goes in the lease.</strong> The online price and the in-store price can differ for the same unit.</li>
+<li><strong>Compare the move-in total, not the promo.</strong> “First month free” covers rent only.</li>
+<li><strong>With U-Haul, mark month 13.</strong> That is when your rent can first change. A free month with a truck rental counts toward the 12.</li>
+<li><strong>With the others, assume rent can change.</strong> Ask what your first raise would look like.</li>
+</ul>
+
+<section class="next-step" aria-labelledby="questions-heading">
+<h2 id="questions-heading">Questions to ask before you sign</h2>
+<p class="next-step-sub">Save this list. Get the answers in writing if your budget depends on them.</p>
+<ul class="checklist">
+<li><strong>Is this the online, web-only or promo price?</strong> Ask which price the lease will show as monthly rent.</li>
+<li><strong>Does the online price expire?</strong> None of the pages we read said how long it lasts.</li>
+<li><strong>When can my rent first go up?</strong> U-Haul: after month 12. Others: ask.</li>
+<li><strong>How will you tell me?</strong> Public Storage: email or mail. CubeSmart: mail or certified email. U-Haul: email and letter. Keep your contact info current.</li>
+<li><strong>What is my full move-in total?</strong> Include the admin fee and insurance.</li>
+<li><strong>If I prepay, what is locked?</strong> Extra Space offers up to 6 months. Ask what happens in month 7.</li>
+<li><strong>Is insurance required?</strong> CubeSmart: yes, your own policy works. U-Haul: proof required, but its plan isn’t.</li>
+</ul>
+</section>
+
+## The details
+
+Open any section. Every fact below comes from the operator’s own pages, checked December 1, 2026.
 
 {% include "partials/facility-table.njk" %}
 
-<div class="callout">
-
-**How we checked these pages.** On December 1, 2026, CubeSmart and Extra Space returned HTTP 403 (blocked) to a plain command-line request, then loaded through a standard web fetch. We read the CubeSmart FAQ and its 814 Buford Drive page, plus the Extra Space rate FAQ, its Lawrenceville climate-controlled directory, and its 840 Scenic Highway page. We did not open the individual pages for the other five Extra Space addresses, so those rows rely on the directory listing only. CubeSmart’s unit listings use a dagger (†) next to the online price; the footnote that explains it did not come through in what we could read, so we cannot tell you what conditions it sets. Public Storage, U-Haul, Space Shop, and Mini Storage Depot pages loaded normally.
-
+<details class="fold">
+<summary>U-Haul: 12-month price lock</summary>
+<div class="fold-body">
+<ul>
+<li>Monthly rent stays the same for the first 12 months from the contract date, even month to month. It covers base rent only, not optional add-ons like SafeStor insurance or late fees.</li>
+<li>Applies at U-Haul owned-and-managed locations, not U-Box containers. After year one, increases come with 30 days’ notice by email and letter.</li>
+<li>U-Haul says online and in-store prices are the same, and owned-and-managed locations charge no deposit or admin fee.</li>
+<li>Free month of storage with a qualifying one-way equipment rental: the next 11 months are locked, so the free month counts toward the 12.</li>
+<li>Both Lawrenceville stores list the lock. Sources: <a href="https://www.uhaul.com/Storage/1-Year-Price-Lock/" rel="noopener noreferrer">1-Year Price Lock</a>, <a href="https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/" rel="noopener noreferrer">storage FAQ</a>.</li>
+</ul>
 </div>
+</details>
 
-## What each operator says about intro rates and rent increases
-
-Three kinds of price show up on Lawrenceville storage pages, and it helps to keep them apart.
-
-- **A move-in promotion.** A first month free, a first month for a token amount, or a percentage off the first few months. These are clearly temporary.
-- **An online or “web” rate.** A monthly price shown next to a higher in-store price for the same unit. This is the one that trips people up, because it looks like the rent, not like a promotion.
-- **The rent after a rate change.** What you pay once the operator adjusts your rate on a month-to-month lease, after whatever notice it gives.
-
-Here is what each operator’s own pages said on December 1, 2026.
-
-**U-Haul** is the only operator here that publishes a rate lock. Its [1-Year Price Lock page](https://www.uhaul.com/Storage/1-Year-Price-Lock/) says the monthly rental rate will not change for the first 12 months, starting on the contract date, even if you pay month-to-month. The lock covers base rent only; the page says it does not apply to optional add-ons such as SafeStor insurance or to late-payment fees. It applies to units rented by new customers and to additional units rented by existing customers. U-Haul’s [storage FAQ](https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/) says the lock applies at U-Haul owned-and-managed locations and excludes U-Box containers. After the first year, the price-lock page says any increase comes with 30 days’ notice by email and letter. U-Haul also says its online and in-store prices are the same, and that owned-and-managed locations charge no deposit or admin fee. Both Lawrenceville U-Haul stores listed the lock on their location pages.
-
-One detail matters if you rent a truck: the price-lock page says that if you get a free month of storage with a qualifying one-way equipment rental, the following 11 months are locked. In other words, the free month counts as part of the 12, not in addition to them.
-
-**Public Storage** leases are month-to-month. Its [pricing FAQ](https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases) says rates may change with market demand and that you will get at least 30 days’ advance notice by email or mail. We found no post-move-in rate lock. On four of the five Lawrenceville facility pages we opened on December 1, 2026, each unit we checked showed a “Web Only Offer” price below a higher “In-Store Rent.” The Buford Drive page labels that web price as a promotional rate when it estimates 12-month savings; we did not find any statement that the web price is guaranteed for 12 months. At the Pleasant Hill Road location, the listed units showed the same figure online and in store that day. All five pages carried a first-month promotion banner “where available” and said new rentals are subject to a one-time $29 admin fee (Public Storage facility pages, opened December 1, 2026). Public Storage’s [terms](https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html) say promotions are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not the availability of a particular unit.
-
-**CubeSmart** leases are month-to-month. Its [FAQ](https://www.cubesmart.com/about-us/frequently-asked-questions/) says prices can change daily with supply and demand, that a no-commitment reservation guarantees the prices on its website, and that it sends notice 30 days before any rate change, by mail or certified email. The same FAQ says a first-month-free offer waives only the first month’s rent; the admin fee and the insurance or protection-plan fee still apply. On the [814 Buford Drive page](https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html) on December 1, 2026, each listed unit showed an online price 40% below a stated in-store price, with a first-month-free or second-month-free offer. We found no rate lock.
-
-**Extra Space Storage** leases are month-to-month. Its FAQ, [Is My Price Guaranteed for As Long As I Rent?](https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/), says plainly that your original monthly rate is not guaranteed for the life of the rental. It offers prepaying up to six months as a way to lock in the monthly rate, but the same paragraph adds that rates can increase from time to time because of operating costs, so ask what a prepayment actually protects. The FAQ also says prices often rise in busy seasons, especially summer, and that administrative charges and insurance costs can affect the monthly total. We did not find a published notice period. The [840 Scenic Highway page](https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/) showed a “Web Rate” below an “In Store” price for each available unit on December 1, 2026 — roughly 40% to 43% lower in each case we compared.
-
-**Space Shop Self Storage** advertises month-to-month leases at its [Lawrenceville location](https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/). Each unit on that page showed a “Web Rate” about 20% below a “starting at” figure on December 1, 2026, and many units offered a choice of promotions, such as the first full month free or 50% off three full months. We found no published rate lock, no notice period, and no statement of how long the web rate lasts.
-
-**Mini Storage Depot** at [4025 Sugarloaf Parkway](https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/) advertises month-to-month rentals and, on December 1, 2026, “up to 50% off select units.” Its promotional pricing terms say introductory pricing and specials can change, are for new customers only, and do not apply to protection plans, administrative fees, or other fees, and they point you to the rental agreement. We found no published rate lock or notice period.
-
-<div class="callout">
-
-**The short version.** U-Haul is the only Lawrenceville operator here that publishes a fixed period during which base rent will not change. Public Storage and CubeSmart publish a 30-day notice rule but no lock. Extra Space offers prepayment but says the original rate is not guaranteed. Space Shop and Mini Storage Depot publish neither a lock nor a notice period. Four operators showed a lower online price next to a higher in-store price, and none of them said on the pages we read how long that online price lasts.
-
+<details class="fold">
+<summary>Public Storage: 30 days’ notice, no lock found</summary>
+<div class="fold-body">
+<ul>
+<li>Month to month. Rates may change with market demand, with at least 30 days’ notice by email or mail (<a href="https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases" rel="noopener noreferrer">pricing FAQ</a>).</li>
+<li>On Dec 1, 2026, four of five Lawrenceville pages showed a “Web Only Offer” below the in-store rent. Pleasant Hill Road showed the same figure both ways. We found no statement that the web price is guaranteed for 12 months.</li>
+<li>All five pages mentioned a first-month promotion “where available” and a one-time $29 admin fee on new rentals (checked Dec 1, 2026).</li>
+<li><a href="https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html" rel="noopener noreferrer">Terms</a>: promotions are for new customers only and not available on transfers or additional spaces. A reservation guarantees the price, not a particular unit.</li>
+</ul>
 </div>
+</details>
 
-## Questions to ask before you sign
+<details class="fold">
+<summary>CubeSmart: 30 days’ notice, no lock found</summary>
+<div class="fold-body">
+<ul>
+<li>Month to month. Prices can change daily. A no-commitment reservation guarantees the website price. Rate changes come with 30 days’ notice by mail or certified email (<a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">FAQ</a>).</li>
+<li>First month free waives rent only. The admin fee and insurance or protection plan still apply.</li>
+<li>At <a href="https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html" rel="noopener noreferrer">814 Buford Dr</a> on Dec 1, 2026, each listed unit showed an online price 40% below a stated in-store price, with a first- or second-month-free offer.</li>
+<li>Unconfirmed: the † next to online prices has a footnote we couldn’t read, so we can’t say what conditions it sets.</li>
+</ul>
+</div>
+</details>
 
-A quote is easier to compare once you know what kind of price it is. These questions are worth asking out loud, and worth getting in writing if the answer matters to your budget.
+<details class="fold">
+<summary>Extra Space: rate not guaranteed, notice not published</summary>
+<div class="fold-body">
+<ul>
+<li>Month to month. Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your original rate is not guaranteed for the life of the rental.</li>
+<li>Prepaying up to 6 months is offered to lock the monthly rate, but the FAQ adds that rates can still rise. Ask what a prepayment protects.</li>
+<li>The FAQ says prices often rise in busy seasons, especially summer, and that admin charges and insurance affect the monthly total. We found no notice period.</li>
+<li>At <a href="https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/" rel="noopener noreferrer">840 Scenic Hwy</a> on Dec 1, 2026, the Web Rate was about 40–43% below the In Store price in each case we compared.</li>
+<li>Unconfirmed: five other Extra Space addresses are from its directory listing only. We didn’t open their pages.</li>
+</ul>
+</div>
+</details>
 
-1. **Is this an online, web-only, or promotional price?** If there is a higher in-store price for the same unit, ask which one the lease will show as the monthly rent.
-2. **Does the online price ever expire on its own?** Ask whether it stays until the next rate change or ends after a set number of months.
-3. **When is the earliest date my rent can go up?** U-Haul publishes 12 months. Public Storage and CubeSmart publish 30 days’ notice but no minimum period. Ask everyone else for their answer.
-4. **How much notice will I get, and how?** Public Storage says email or mail; CubeSmart says mail or certified email; U-Haul says email and letter after the first year. Make sure the facility has an address you check.
-5. **What does the promotion cover?** Public Storage says its offers apply only to the rental fee, with an admin fee on top. CubeSmart and Mini Storage Depot say admin fees and insurance or protection plans are not covered by their promotions. Ask for the full move-in total.
-6. **If I prepay, what is locked?** Extra Space offers prepaying up to six months. Ask whether the rent for the prepaid months can change, and what happens in month seven.
-7. **If I rent a truck for the free month, when does my rate lock start?** At U-Haul, the free month counts toward the 12-month lock.
-8. **Is insurance or a protection plan required?** CubeSmart says coverage is required and can be your own policy. U-Haul says proof of insurance is required but you do not have to buy its plan.
-9. **Does moving to a different unit change my rate?** Public Storage’s terms say promotions are not available on transfers or additional spaces.
-10. **What will my rent be in month four, and in month thirteen?** If the person you are talking to cannot say, that is useful information too.
+<details class="fold">
+<summary>Space Shop: web rate, no lock or notice published</summary>
+<div class="fold-body">
+<ul>
+<li>Month-to-month leases at its <a href="https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/" rel="noopener noreferrer">Lawrenceville location</a>.</li>
+<li>On Dec 1, 2026, each unit showed a “Web Rate” about 20% below a “starting at” figure. Many offered a choice of promotions: first full month free, or 50% off three full months.</li>
+<li>We found no rate lock, no notice period, and no word on how long the web rate lasts.</li>
+</ul>
+</div>
+</details>
 
-## Operator policies, in brief
+<details class="fold">
+<summary>Mini Storage Depot: intro pricing, no lock or notice published</summary>
+<div class="fold-body">
+<ul>
+<li>Month-to-month rentals at <a href="https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/" rel="noopener noreferrer">4025 Sugarloaf Pkwy</a>. On Dec 1, 2026 it advertised up to 50% off select units.</li>
+<li>Its terms say intro pricing and specials can change, are for new customers only, and don’t cover protection plans, admin fees or other fees.</li>
+<li>We found no rate lock or notice period.</li>
+</ul>
+</div>
+</details>
 
-**U-Haul.** Month-to-month, with a published 1-Year Price Lock on base rent at owned-and-managed locations. No deposit or admin fee. After 12 months, increases come with 30 days’ notice by email and letter. Insurance and late fees are not covered by the lock.
-
-**Public Storage.** Month-to-month. At least 30 days’ notice of a rate change by email or mail. No rate lock found. Lawrenceville pages showed web-only prices below in-store rent at four of five facilities, plus a one-time admin fee on new rentals.
-
-**CubeSmart.** Month-to-month. Prices can change daily; a reservation guarantees the website price; rate-change notices go out 30 days ahead. First month free waives rent only. No rate lock found.
-
-**Extra Space Storage.** Month-to-month. The original rate is not guaranteed for the life of the rental. Prepaying up to six months is offered as a way to lock the rate, with a caveat that rates can still increase. Increases are often seasonal. No published notice period found.
-
-**Space Shop Self Storage.** Month-to-month at the Lawrenceville location. Web rates and move-in promotions are shown, but no rate lock or notice period is published.
-
-**Mini Storage Depot.** Month-to-month. Introductory promotional pricing is for new customers only, can change, and does not cover protection plans or fees. No rate lock or notice period is published.
+<details class="fold">
+<summary>How we checked</summary>
+<div class="fold-body">
+<ul>
+<li>Pages read on Dec 1, 2026 (America/New_York). This is not every facility in Gwinnett County.</li>
+<li>CubeSmart and Extra Space returned HTTP 403 to a plain command-line request, then loaded through a standard web fetch. Public Storage, U-Haul, Space Shop and Mini Storage Depot loaded normally.</li>
+<li>If a manager tells you something different from a policy page linked here, believe the lease in front of you. We’ll update this page when we can verify the change.</li>
+</ul>
+</div>
+</details>
 
 ## Sources
 
-Sources were checked on December 1, 2026.
+<p class="sources-note">Sources were checked on December 1, 2026.</p>
 
-1. U-Haul, [1-Year Price Lock](https://www.uhaul.com/Storage/1-Year-Price-Lock/) (lock terms, exclusions, free-month timing, 30-day notice after year one, same price online and in store).
-2. U-Haul, [Self-Storage FAQs](https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/) (owned-and-managed locations, U-Box exclusion, no deposit or admin fee, insurance requirement, free-month promotion).
-3. U-Haul, [Moving & Storage at Pleasant Hill Rd](https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30044/863026/) and [Moving & Storage of Lawrenceville](https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30046/879077/) (addresses, price lock listed, climate and humidity features).
-4. Public Storage, [How does pricing work with Public Storage?](https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases) (month-to-month, 30-day notice).
-5. Public Storage, [Terms & Conditions](https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html) (promotions for new customers only, not on transfers, reservation guarantees price not availability).
-6. Public Storage facility pages: [495 Buford Dr](https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html), [235 Collins Industrial Way](https://www.publicstorage.com/self-storage-ga-lawrenceville/6325.html), [1856 Riverside Pkwy](https://www.publicstorage.com/self-storage-ga-lawrenceville/2025.html), [1475 Grayson Hwy](https://www.publicstorage.com/self-storage-ga-lawrenceville/5867.html), and [1395 Pleasant Hill Road](https://www.publicstorage.com/self-storage-ga-lawrenceville/1727.html) (addresses, web-only vs. in-store pricing, promotions, admin fee, structured-data amenities).
-7. CubeSmart, [Self Storage FAQs](https://www.cubesmart.com/about-us/frequently-asked-questions/) (daily price changes, reservation price guarantee, 30-day notice, first-month-free terms, insurance requirement).
-8. CubeSmart, [814 Buford Dr, Lawrenceville](https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html) (address, online vs. in-store pricing, offers, outdoor parking, climate-controlled units). Blocked to a plain command-line request; read through a standard web fetch.
-9. Extra Space Storage, [Is My Price Guaranteed for As Long As I Rent?](https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/) (no lifetime rate guarantee, six-month prepay, seasonal increases). Blocked automated link checks; read through a standard web fetch.
-10. Extra Space Storage, [Climate-Controlled Storage in Lawrenceville, GA](https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/) and [840 Scenic Hwy](https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/) (addresses, vehicle-storage flags, web rate vs. in-store price, climate range). Both blocked automated link checks; read through a standard web fetch.
-11. Space Shop Self Storage, [Lawrenceville location page](https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/) (month-to-month leases, web rates, promotions, climate-controlled units).
-12. Mini Storage Depot, [Lawrenceville — 4025 Sugarloaf Parkway](https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/) (month-to-month rentals, promotional pricing terms, temperature-controlled storage).
+<details class="fold">
+<summary>All 12 sources</summary>
+<div class="fold-body">
+<ol>
+<li>U-Haul, <a href="https://www.uhaul.com/Storage/1-Year-Price-Lock/" rel="noopener noreferrer">1-Year Price Lock</a> (lock terms, exclusions, free-month timing, 30-day notice after year one, same price online and in store).</li>
+<li>U-Haul, <a href="https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/" rel="noopener noreferrer">Self-Storage FAQs</a> (owned-and-managed locations, U-Box exclusion, no deposit or admin fee, insurance requirement, free-month promotion).</li>
+<li>U-Haul, <a href="https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30044/863026/" rel="noopener noreferrer">Moving &amp; Storage at Pleasant Hill Rd</a> and <a href="https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30046/879077/" rel="noopener noreferrer">Moving &amp; Storage of Lawrenceville</a> (addresses, price lock listed, climate and humidity features).</li>
+<li>Public Storage, <a href="https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases" rel="noopener noreferrer">How does pricing work with Public Storage?</a> (month-to-month, 30-day notice).</li>
+<li>Public Storage, <a href="https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html" rel="noopener noreferrer">Terms &amp; Conditions</a> (promotions for new customers only, not on transfers, reservation guarantees price not availability).</li>
+<li>Public Storage facility pages: <a href="https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html" rel="noopener noreferrer">495 Buford Dr</a>, <a href="https://www.publicstorage.com/self-storage-ga-lawrenceville/6325.html" rel="noopener noreferrer">235 Collins Industrial Way</a>, <a href="https://www.publicstorage.com/self-storage-ga-lawrenceville/2025.html" rel="noopener noreferrer">1856 Riverside Pkwy</a>, <a href="https://www.publicstorage.com/self-storage-ga-lawrenceville/5867.html" rel="noopener noreferrer">1475 Grayson Hwy</a>, and <a href="https://www.publicstorage.com/self-storage-ga-lawrenceville/1727.html" rel="noopener noreferrer">1395 Pleasant Hill Road</a> (addresses, web-only vs. in-store pricing, promotions, admin fee, structured-data amenities).</li>
+<li>CubeSmart, <a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">Self Storage FAQs</a> (daily price changes, reservation price guarantee, 30-day notice, first-month-free terms, insurance requirement).</li>
+<li>CubeSmart, <a href="https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html" rel="noopener noreferrer">814 Buford Dr, Lawrenceville</a> (address, online vs. in-store pricing, offers, outdoor parking, climate-controlled units). Blocked to a plain command-line request; read through a standard web fetch.</li>
+<li>Extra Space Storage, <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">Is My Price Guaranteed for As Long As I Rent?</a> (no lifetime rate guarantee, six-month prepay, seasonal increases). Blocked automated link checks; read through a standard web fetch.</li>
+<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/" rel="noopener noreferrer">Climate-Controlled Storage in Lawrenceville, GA</a> and <a href="https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/" rel="noopener noreferrer">840 Scenic Hwy</a> (addresses, vehicle-storage flags, web rate vs. in-store price, climate range). Both blocked automated link checks; read through a standard web fetch.</li>
+<li>Space Shop Self Storage, <a href="https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/" rel="noopener noreferrer">Lawrenceville location page</a> (month-to-month leases, web rates, promotions, climate-controlled units).</li>
+<li>Mini Storage Depot, <a href="https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/" rel="noopener noreferrer">Lawrenceville — 4025 Sugarloaf Parkway</a> (month-to-month rentals, promotional pricing terms, temperature-controlled storage).</li>
+</ol>
+</div>
+</details>
 
-If a manager tells you something different from a policy page linked here, believe the lease in front of you, and we will update the record when we can verify the change.
-
-For how these same facilities handle heat and humidity, see [Climate-controlled storage in Lawrenceville, GA](/guides/climate-controlled-storage-lawrenceville-ga/), or browse [all guides](/guides/).
+Related: [Climate-controlled storage in Lawrenceville, GA](/guides/climate-controlled-storage-lawrenceville-ga/) · [All guides](/guides/)
