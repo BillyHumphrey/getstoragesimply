@@ -43,7 +43,7 @@ export default {
           description: data.description,
           datePublished: dateOnly(data.published) || checked,
           dateModified: checked,
-          author: { "@type": "Person", name: data.site.author },
+          author: { "@type": "Organization", name: data.site.author },
           publisher: { "@type": "Organization", name: data.site.name },
           mainEntityOfPage: url,
           about: data.schemaAbout || (place ? `Self-storage in ${place}` : "Self-storage in Atlanta and Gwinnett County, Georgia"),
