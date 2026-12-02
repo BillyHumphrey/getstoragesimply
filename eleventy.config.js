@@ -43,6 +43,11 @@ export default function (eleventyConfig) {
     return dt && dt.isValid ? dt.toFormat("LLLL d, yyyy") : "";
   });
 
+  eleventyConfig.addFilter("dateShort", (value) => {
+    const dt = asCalendarDate(value);
+    return dt && dt.isValid ? dt.toFormat("LLL d, yyyy") : "";
+  });
+
   eleventyConfig.addFilter("year", (value) => {
     const d = value instanceof Date ? value : value ? new Date(value) : new Date();
     return DateTime.fromJSDate(d, { zone: TZ }).toFormat("yyyy");
@@ -56,6 +61,21 @@ export default function (eleventyConfig) {
       return `${base}${path}`;
     }
   });
+
+  // Percent (0-100, integer) of `total` covered by `covered`. Used by the stay picker bars.
+  eleventyConfig.addFilter("sharePct", (covered, total) => {
+    const c = Number(covered) || 0;
+    const t = Number(total) || 0;
+    if (t <= 0) return 0;
+    return Math.max(0, Math.min(100, Math.round((Math.min(c, t) / t) * 100)));
+  });
+
+  eleventyConfig.addFilter("minOf", (a, b) => Math.min(Number(a) || 0, Number(b) || 0));
+
+  // First guide (newest first) whose front matter has a `picker`. Powers the homepage ledger card.
+  eleventyConfig.addFilter("firstWithPicker", (guides) =>
+    (guides || []).find((g) => g.data && g.data.picker) || null
+  );
 
   eleventyConfig.addFilter("head", (arr, n) => (Array.isArray(arr) ? arr.slice(0, n) : arr));
 

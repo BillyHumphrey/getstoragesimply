@@ -93,7 +93,11 @@ Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a go
 6. **Collapse the detail.** Put the facility table (`tableFold: true` in front matter), per-operator policy notes, "How we checked", and Sources inside `<details class="fold"><summary>…</summary><div class="fold-body">…</div></details>`. Write these blocks as raw HTML with no blank lines inside, so Markdown does not break them. Keep `## Sources` as a visible heading with the "Sources were checked on <Month D, YYYY>." line, then the numbered list inside a fold.
 7. **Word budget: about 600 to 900 visible words**, not counting collapsed sections. Short sentences, plain words, bullets over paragraphs, no paragraph over about 60 words. `check-page.mjs` prints the count and warns above 900.
 8. **Keep it honest.** Every fact stays sourced and dated. Keep "Unconfirmed", "Not found" and "Not published" labels, but keep them to a few words, with the longer explanation inside a fold. "None found" means you looked and did not see one.
-9. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
+9. **Show it, with a picker when the data allows.** Borrowed from the example niche sites (see `/workspace/storage-site-notes/example-sites-style.md`): they let the reader pick their situation and show the result as bars, each with its own source and date. Here that is `picker:` in front matter, rendered as "How many months will you rent?" with one bar per operator. Add a picker only when every bar value comes from a source you opened. Good fits: months of rent a published lock covers; months of a promo that applies; days of notice. Never use a picker for dollar amounts you did not source, never estimate a bar, and use `covered: 0` plus the note "No lock found" or "Not published" when the page says nothing. If a page has no honest numeric comparison, skip the picker. Never invent one to fill the slot.
+10. **Headline = a promise about the reader's own situation.** Title formula: a plain question or "what X means for <your situation>" ("Will your storage rent go up after you move in?"), not a brand slogan. The `dek` is one sentence. The `cardNote` is one line that states the finding, because the homepage card shows it.
+11. **Every number carries its own source.** Link the operator name to its own page (`src`), and write the check date near the data. Never use a directory site as the source of a policy.
+12. **Keep gaps visible.** "Not published" and "No lock found" rows stay in the list, dimmed. Do not hide them.
+13. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
 
 **Front matter** (all required unless marked optional):
 
@@ -125,6 +129,21 @@ glance:                             # at-a-glance comparison; see Page style
       fee:    { tone: good, mark: "✓", text: "None" }
   footnote: Optional one line.
   # columns: optional list of { key, label } to replace the default four (lock, notice, gap, fee).
+picker:                             # optional, see Page style 9. Powers the bars on the page AND the homepage ledger card
+  title: How many months will you rent?
+  ledgerTitle: Months of your rent locked, by company   # heading of the homepage card
+  unit: months
+  options: [3, 6, 12, 18, 24]
+  default: 12
+  legend: "Bar = months a company publishes a lock for. Empty means we found no lock."
+  checked: Dec 3, 2026
+  rows:                             # one per operator, same order as glance
+    - { name: U-Haul, src: "https://...", covered: 12, note: "Base rent only. Then 30 days' notice." }
+    - { name: Public Storage, src: "https://...", covered: 0, note: "No lock. 30+ days' notice." }
+homeStats:                          # optional, 2 items. Shown on the homepage as big numbers
+  - { value: "12", unit: months, label: "One sentence on what the number means.", src: "https://...", srcName: "Short source name", date: "Dec 3, 2026" }
+related:                            # optional, 1-2 cards rendered as "Keep reading" (use this instead of a "Related:" line)
+  - { title: "Another guide title", url: "/guides/<slug>/", line: "One short line." }
 facilities:                         # omit for explainers with no facility table
   - name: ...
     operator: public-storage        # key in src/_data/operators.json
@@ -146,11 +165,13 @@ Do not set `layout`; the guide layout comes from `src/guides/guides.11tydata.js`
 1. `## What this means for you`: a `<ul class="tips">` of 3 to 5 one-liners.
 2. The "Questions to ask before you sign" `<section class="next-step">` with its checklist (see Page style).
 3. `## The details` with one line saying the facts come from the operators' own pages, checked <Month D, YYYY>. Then `{% include "partials/facility-table.njk" %}` for city pages (it collapses when `tableFold: true`), then one `<details class="fold">` per operator with 2 to 5 short bullets and links, then a "How we checked" fold for blocked or unconfirmed sources (say "blocked to crawlers" here if a link returned 403).
-4. `## Sources`: the line "Sources were checked on <Month D, YYYY>.", then a fold holding a numbered list, every item a link that says what it was used for. Optionally a closing "Related:" line with absolute-from-root links to other guides.
+4. `## Sources`: the line "Sources were checked on <Month D, YYYY>.", then a fold holding a numbered list, every item a link that says what it was used for. Do not write a "Related:" line. Use `related:` in front matter; the layout renders it as "Keep reading" cards after the page.
 
 Explainers with no facility table can skip `facilities` and `tableFold` but still need `answer`, `quickTake`, a visual (a `glance` table, or a short checklist or step list) and folds for detail.
 
-**Disclosure:** the guide layout renders the affiliate/disclosure box automatically. Do not hand-write affiliate language. Leave `affiliates.json` alone. If an operator's sources cannot be checked, say so on the page.
+**Homepage:** it is built from the guide files. The newest guide that has a `picker` feeds the hero "ledger" card, and its `homeStats` feed the "Start with the numbers" block. Newest three guides show as cards using `cardNote`. You do not edit `src/index.njk`.
+
+**Disclosure:** the guide layout renders the affiliate/disclosure box automatically. A slim disclosure strip under the header says whether any affiliate link is live. It reads `affiliates.live`, so never write that language by hand. Do not hand-write affiliate language. Leave `affiliates.json` alone. If an operator's sources cannot be checked, say so on the page.
 
 Use curly apostrophes and quotes and the em dash the way the reference page does. Keep dates as "December 3, 2026" in prose and `2026-12-03` in front matter.
 
@@ -184,7 +205,7 @@ You check by reading (the script cannot):
 - Nothing is stated as fact that the source only implies. Unclear means "Unconfirmed".
 - Warnings: read each one. A blocked link needs a plain note on the page. A front-matter price needs its source and date.
 - Open `previews/<slug>-mobile.png`. Are the answer box, quick take and comparison cards readable? Any broken layout or sideways scrolling?
-- The page follows the Page style rule: answer first, quick take, at-a-glance comparison, collapsed detail, about 600 to 900 visible words (the checker prints the count), no walls of text. If it warns, fix it before reporting.
+- The page follows the Page style rule: answer first, quick take, picker (if the data supports one), at-a-glance comparison, collapsed detail, about 600 to 900 visible words (the checker prints the count), no walls of text. If it warns, fix it before reporting.
 - The tone matches the reference page: plain, careful, no sales language.
 
 ### 6. Report to Billy (chat, short)

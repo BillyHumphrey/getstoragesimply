@@ -2,90 +2,80 @@
 layout: layouts/base.njk
 permalink: /
 title: Get Storage Simply
-description: A plain-spoken guide to self-storage in Atlanta and Gwinnett County. Dated facts on intro rates, rate locks, climate-controlled units, and vehicle storage.
+description: Will your storage rent go up after move-in? Dated, sourced facts on rate locks, notice periods and online prices for self-storage in Atlanta and Gwinnett County.
 ---
-<section class="hero">
-  <div class="hero-grid">
-    <div>
-      <p class="dateline">Atlanta &amp; Gwinnett · Established 2026</p>
-      <h1>A plain record of self-storage.</h1>
-      <p class="lede">
-        We write down what operators actually say about introductory rates, rate locks,
-        climate-controlled units, and vehicle storage — and we date every fact.
-        If we cannot verify something, we say so.
-      </p>
-      <div class="btn-row">
-        <a class="btn" href="/guides/climate-controlled-storage-lawrenceville-ga/">Read the Lawrenceville guide</a>
-        <a class="btn btn-secondary" href="/about/">How this site works</a>
-      </div>
+{% set panel = collections.guides | firstWithPicker %}
+{% set p = panel.data.picker if panel else null %}
+<section class="hero hero-split">
+  <div class="hero-copy">
+    <p class="dateline">Atlanta &amp; Gwinnett</p>
+    <h1>Will your storage rent go up after you move in?</h1>
+    <p class="lede">We read each company’s own pages and write down its rate lock, its notice before a raise, and what the online price really is. Every line has a source and a date.</p>
+    <div class="btn-row">
+      {% if panel %}<a class="btn" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn" href="/guides/">Read the guides</a>{% endif %}
+      <a class="btn btn-secondary" href="/about/">How we check</a>
     </div>
-    <aside class="hero-aside" aria-labelledby="how-we-work">
-      <h2 id="how-we-work">How we work</h2>
-      <ol>
-        <li>One city or neighborhood page at a time, starting in Gwinnett.</li>
-        <li>Facts come from public facility pages, operator policies, and official climate data.</li>
-        <li>We do not invent prices. If a rate is shown, it is sourced and dated.</li>
-        <li>Affiliate links, when they go live, will be clearly disclosed.</li>
-      </ol>
-    </aside>
   </div>
+
+  {% if p %}
+  <figure class="ledger" aria-labelledby="ledger-title">
+    <p class="ledger-eyebrow">From the ledger · {{ panel.data.city }}, {{ panel.data.state }}</p>
+    <h2 class="ledger-title" id="ledger-title">{{ p.ledgerTitle or p.title }}</h2>
+    <ol class="ledger-rows">
+      {%- for row in p.rows %}
+      <li class="ledger-row{% if row.covered == 0 %} is-none{% endif %}">
+        <a class="ledger-name" href="{{ row.src }}" rel="noopener noreferrer">{{ row.name }}</a>
+        <span class="ledger-bar" aria-hidden="true"><span style="width: {{ row.covered | sharePct(p.default) }}%"></span></span>
+        <span class="ledger-num">{% if row.covered > 0 %}{{ row.covered | minOf(p.default) }} <small>{{ p.unit }}</small>{% else %}<small>None found</small>{% endif %}</span>
+      </li>
+      {%- endfor %}
+    </ol>
+    <figcaption class="ledger-foot">
+      Each name links to the company’s own page. Checked {{ p.checked }}.
+      <a href="{{ panel.url }}">Try it for your stay →</a>
+    </figcaption>
+  </figure>
+  {% endif %}
 </section>
 
-<section class="section" aria-labelledby="featured-heading">
-  <div class="section-head">
-    <h2 id="featured-heading">Latest guides</h2>
-    <p>New guides are added one at a time, each checked and dated. <a href="/guides/">See every guide</a>.</p>
-  </div>
-  {%- for guide in collections.guides | head(3) %}
-  <article class="featured-guide">
-    <div>
-      <p class="meta-line">Updated {{ guide.data.updated | dateLong }} · America/New_York</p>
-      <h3><a href="{{ guide.url }}">{{ guide.data.title }}</a></h3>
-      <p>{{ guide.data.dek }}</p>
-      <a class="btn" href="{{ guide.url }}">Open the guide</a>
+{% if panel and panel.data.homeStats %}
+<section class="section" aria-labelledby="numbers-heading">
+  <h2 class="section-title" id="numbers-heading">Start with the numbers</h2>
+  <div class="stat-grid">
+    {%- for stat in panel.data.homeStats %}
+    <div class="stat">
+      <p class="stat-num">{{ stat.value }}<span class="stat-unit"> {{ stat.unit }}</span></p>
+      <p class="stat-label">{{ stat.label }}</p>
+      <p class="src">Source: <a href="{{ stat.src }}" rel="noopener noreferrer">{{ stat.srcName }}</a>, checked {{ stat.date }}</p>
     </div>
-    <div class="card">
-      <h3>{{ guide.data.kicker or "Local guide" }}</h3>
-      <p>{{ guide.data.cardNote or "A dated record with sources. No guessed prices." }}</p>
-    </div>
-  </article>
-  {%- endfor %}
-</section>
-
-<section class="section" aria-labelledby="topics-heading">
-  <div class="section-head">
-    <h2 id="topics-heading">What we compare</h2>
-    <p>The big directory sites already own broad searches. We go narrower, on the details that tend to surprise people after move-in.</p>
-  </div>
-  <div class="card-grid thirds">
-    <article class="card">
-      <h3>Intro rates and increases</h3>
-      <p>Advertised web rates are often promotional. We look for what the operator says happens after the first months, and how much notice you get.</p>
-    </article>
-    <article class="card">
-      <h3>Rate-lock policies</h3>
-      <p>Some companies advertise a lock on base rent. Others are month-to-month with a right to raise the rate. We record the public policy, not a sales pitch.</p>
-    </article>
-    <article class="card">
-      <h3>Climate vs. standard units</h3>
-      <p>North Georgia summers are hot and humid. We explain when climate control is worth asking for, and what “climate-controlled” actually means at a given brand.</p>
-    </article>
+    {%- endfor %}
   </div>
 </section>
+{% endif %}
 
-<section class="section" aria-labelledby="next-heading">
-  <div class="section-head">
-    <h2 id="next-heading">Where we are headed</h2>
-    <p>The first pages stay close to home: Lawrenceville, then other Gwinnett cities, then tighter Atlanta neighborhood guides. Vehicle, boat, and RV storage gets its own pages too.</p>
+<section class="section" aria-labelledby="latest-heading">
+  <h2 class="section-title" id="latest-heading">Latest guides</h2>
+  <div class="pick-grid">
+    {%- for guide in collections.guides | head(3) %}
+    <a class="pick" href="{{ guide.url }}">
+      <span class="pick-kicker">{{ guide.data.kicker or "Local guide" }}</span>
+      <span class="pick-title">{{ guide.data.title }}</span>
+      <span class="pick-line">{{ guide.data.cardNote or guide.data.dek }}</span>
+      <span class="pick-meta">Checked {{ guide.data.updated | dateShort }}</span>
+    </a>
+    {%- endfor %}
   </div>
-  <div class="card-grid halves">
-    <article class="card">
-      <h3>About this project</h3>
-      <p>{{ site.name }} is compiled in Atlanta by {{ site.author }}. It is meant to be useful and trustworthy, not noisy. <a href="/about/">Read the about page</a>.</p>
-    </article>
-    <article class="card">
-      <h3>Affiliate relationships</h3>
-      <p>We may earn commissions from storage marketplaces if you follow a clearly marked affiliate link. No affiliate links are live today. <a href="/disclosure/">Read the disclosure</a>.</p>
-    </article>
+  <p class="section-more"><a href="/guides/">All guides →</a></p>
+</section>
+
+<section class="trust" aria-labelledby="trust-heading">
+  <div class="wrap">
+    <h2 class="section-title" id="trust-heading">Every number shows where it came from</h2>
+    <div class="trust-grid">
+      <div><h3>Sourced</h3><p>Each fact links to the company’s own page.</p></div>
+      <div><h3>Dated</h3><p>We write the day we checked it. Facts go stale, so we say so.</p></div>
+      <div><h3>Honest about gaps</h3><p>If a company doesn’t publish something, we write “not published.” We don’t guess.</p></div>
+    </div>
+    <p class="trust-links"><a href="/about/">About</a> · <a href="/disclosure/">Disclosure</a> · <a href="/contact/">Report a mistake</a></p>
   </div>
 </section>

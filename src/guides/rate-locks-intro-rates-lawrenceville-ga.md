@@ -2,7 +2,7 @@
 permalink: /guides/rate-locks-intro-rates-lawrenceville-ga/
 title: Rate locks and intro rates in Lawrenceville, GA
 kicker: Lawrenceville · Gwinnett County
-dek: Which Lawrenceville storage companies lock your rent, how much warning you get before it rises, and where the online price beats the in-store one.
+dek: Who locks your rent, how much warning you get before it rises, and where the online price beats the in-store one.
 description: A dated guide to introductory rates, online-only pricing, rate locks, and rent-increase notice at Lawrenceville, Georgia self-storage — covering Public Storage, U-Haul, CubeSmart, Extra Space, Space Shop, and Mini Storage Depot. Updated December 1, 2026.
 updated: 2026-12-01
 city: Lawrenceville
@@ -271,10 +271,29 @@ facilities:
 tableFold: true
 answer: "Only U-Haul locks your rate (12 months). The others can raise it after about 30 days’ notice, and three don’t publish any notice period."
 quickTake:
-  - "<strong>Rate lock:</strong> U-Haul only. 12 months, base rent only."
   - "<strong>Notice before a raise:</strong> Public Storage and CubeSmart say 30 days. Extra Space, Space Shop and Mini Storage Depot publish none."
   - "<strong>Online price:</strong> four operators show it below the in-store price. None said how long it lasts."
   - "<strong>Promos cover rent only.</strong> Admin fees are extra at Public Storage, CubeSmart and Mini Storage Depot. So is insurance at the last two."
+picker:
+  title: How many months will you rent?
+  ledgerTitle: Months of your rent locked, by company
+  unit: months
+  options: [3, 6, 12, 18, 24]
+  default: 12
+  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means we found no lock, so the rent can change."
+  checked: Dec 1, 2026
+  rows:
+    - { name: U-Haul, src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", covered: 12, note: "Base rent only. Then 30 days’ notice." }
+    - { name: Public Storage, src: "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases", covered: 0, note: "No lock. 30+ days’ notice." }
+    - { name: CubeSmart, src: "https://www.cubesmart.com/about-us/frequently-asked-questions/", covered: 0, note: "No lock. 30 days’ notice." }
+    - { name: Extra Space, src: "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/", covered: 0, note: "No lock. Notice not published." }
+    - { name: Space Shop, src: "https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/", covered: 0, note: "No lock. Notice not published." }
+    - { name: Mini Storage Depot, src: "https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/", covered: 0, note: "No lock. Notice not published." }
+homeStats:
+  - { value: "12", unit: months, label: "The only rate lock published by the six Lawrenceville companies we checked. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 1, 2026" }
+  - { value: "30", unit: days, label: "Notice Public Storage says it gives before a rent change. CubeSmart says 30 days too. Three other companies publish none.", src: "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases", srcName: "Public Storage pricing FAQ", date: "Dec 1, 2026" }
+related:
+  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
 glance:
   caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
   rows:
@@ -453,4 +472,3 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 </div>
 </details>
 
-Related: [Climate-controlled storage in Lawrenceville, GA](/guides/climate-controlled-storage-lawrenceville-ga/) · [All guides](/guides/)

@@ -1,0 +1,37 @@
+{# Stay picker. Rendered by layouts/guide.njk when `picker` is in front matter.
+   picker.title        question, e.g. "How long will you rent?"
+   picker.unit         "months"
+   picker.options      list of numbers, e.g. [3, 6, 12, 18, 24]
+   picker.default      one of options
+   picker.legend       what the bar means, one short line
+   picker.checked      date string shown in the source line, e.g. "Dec 1, 2026"
+   picker.rows[]       name, src (url of the operator's own page), covered (number of units the published
+                       guarantee covers, 0 if none), note (short, optional), after (what happens when it ends)
+   Server-renders the default state, so it reads correctly with JavaScript off.
+   Only use covered values that a source page states. 0 means "no guarantee found". #}
+{% set total = picker.default %}
+{% set lockedRows = picker.rows | selectattr("covered") %}
+<section class="picker" aria-labelledby="picker-title" data-picker data-unit="{{ picker.unit }}">
+  <div class="picker-head">
+    <h2 id="picker-title">{{ picker.title }}</h2>
+    <fieldset class="seg">
+      <legend class="sr-only">{{ picker.title }}</legend>
+      {% for n in picker.options %}
+      <label class="seg-opt"><input type="radio" name="picker-n" value="{{ n }}" {% if n == picker.default %}checked{% endif %}><span>{{ n }}</span></label>
+      {% endfor %}
+    </fieldset>
+  </div>
+  <p class="picker-result" data-picker-result aria-live="polite">{% if lockedRows | length %}At {{ total }} {{ picker.unit }}, a published lock: {{ lockedRows | length }} of {{ picker.rows | length }} operators. {{ (lockedRows | first).name }} covers {{ (lockedRows | first).covered | minOf(total) }} of your {{ total }}.{% else %}At {{ total }} {{ picker.unit }}, a published lock: 0 of {{ picker.rows | length }} operators.{% endif %}</p>
+  <ol class="picker-rows">
+    {% for row in picker.rows %}
+    <li class="picker-row{% if row.covered == 0 %} is-none{% endif %}" data-covered="{{ row.covered }}">
+      <div class="picker-name"><a href="{{ row.src }}" rel="noopener noreferrer">{{ row.name }}</a></div>
+      <div class="picker-bar" role="img" aria-label="{{ row.covered }} of {{ total }} {{ picker.unit }} locked"><span class="picker-fill" style="width: {{ row.covered | sharePct(total) }}%"></span></div>
+      <div class="picker-num"><strong data-picker-num>{{ row.covered | minOf(total) }}</strong><span> of <span data-picker-total>{{ total }}</span></span></div>
+      <div class="picker-note">{% if row.covered > 0 %}{{ row.note }}{% else %}{{ row.note or "No lock found" }}{% endif %}</div>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="picker-foot">{{ picker.legend }} Sources are each operator’s own pages, checked {{ picker.checked }}.</p>
+</section>
+<script src="/assets/js/picker.js" defer></script>

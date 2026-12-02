@@ -19,5 +19,16 @@
       <a href="/disclosure/" {% if page.url == "/disclosure/" %}aria-current="page"{% endif %}>Disclosures</a>
       <a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
     </nav>
+    {% set latest = collections.guides | first %}
+    {% if latest %}<p class="checked" title="Date of the most recent fact check, America/New_York">Facts checked <time datetime="{{ latest.data.updated | dateISO }}">{{ latest.data.updated | dateShort }}</time></p>{% endif %}
   </div>
 </header>
+<div class="disc">
+  <div class="wrap">
+    {% if affiliates.live %}
+    <strong>Disclosure:</strong> some links here are affiliate links and are marked “affiliate link.” They pay us if you sign up. <a href="/disclosure/">Details</a>
+    {% else %}
+    <strong>Disclosure:</strong> no affiliate links are live today, so no link here pays us. If that changes, they will be marked. <a href="/disclosure/">Details</a>
+    {% endif %}
+  </div>
+</div>

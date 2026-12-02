@@ -12,7 +12,7 @@ ogType: article
         <span itemprop="name">{{ site.author }}</span>
       </span>
       <span aria-hidden="true"> · </span>
-      Updated
+      Facts checked
       <time itemprop="dateModified" datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time>
       <span class="byline-note">America/New_York</span>
     </p>
@@ -20,8 +20,20 @@ ogType: article
 
   <div class="prose" itemprop="articleBody">
     {% if answer %}{% include "partials/answer-box.njk" %}{% endif %}
+    {% if picker %}{% include "partials/picker.njk" %}{% endif %}
     {% if glance %}{% include "partials/glance.njk" %}{% endif %}
     {{ content | safe }}
+    {% if related %}
+    <nav class="related" aria-label="Keep reading">
+      <h2 class="related-title">Keep reading</h2>
+      <div class="related-list">
+        {% for r in related %}
+        <a href="{{ r.url }}"><strong>{{ r.title }}</strong><span>{{ r.line }}</span></a>
+        {% endfor %}
+        <a href="/guides/"><strong>All guides</strong><span>Newest first, each dated.</span></a>
+      </div>
+    </nav>
+    {% endif %}
   </div>
 
   {# Hidden until affiliates.showCta is true (real tracking URLs in affiliates.json). #}

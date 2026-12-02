@@ -8,6 +8,9 @@ updated: 2026-11-18
 city: Lawrenceville
 state: GA
 topic: climate-controlled
+cardNote: Which Lawrenceville facilities list climate control, and what to ask before you rent.
+related:
+  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
 tableCaption: Climate-controlled storage facilities in or near Lawrenceville, Georgia.
 schemaAbout: Climate-controlled self-storage in Lawrenceville, Georgia
 schemaListName: Climate-controlled storage facilities in Lawrenceville, GA
