@@ -4,10 +4,10 @@ permalink: /about/
 title: About Get Storage Simply
 kicker: About
 dek: A small, dated record of self-storage in Atlanta and Gwinnett — written to be useful, not loud.
-description: Get Storage Simply is an independent self-storage guide based in Atlanta. Learn how we research facilities, date our facts, and stay clear about what we cannot verify.
+description: Get Storage Simply is an independent self-storage guide compiled by Gwinnett residents as a service to their neighbors. Learn how we research facilities, date our facts, and stay clear about what we cannot verify.
 ---
 
-Get Storage Simply is a simple public notebook about self-storage around Atlanta and Gwinnett County. It is put together by a small independent team in the Atlanta area.
+Get Storage Simply is a simple public notebook about self-storage around Atlanta and Gwinnett County. As residents of Gwinnett, we have compiled this site as a service to our neighbors.
 
 The idea is not to out-shout the big listing sites. It is to write down, carefully, the things renters often only learn after they have already moved in: whether an advertised rate is introductory, whether a company publishes a rate lock, what “climate-controlled” means at that facility, and whether a location actually offers space for a car, boat, or RV.
 
