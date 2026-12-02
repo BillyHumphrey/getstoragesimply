@@ -16,7 +16,7 @@
         "accessed": "2026-12-01"
       },
       {
-        "title": "Public Storage — 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
+        "title": "Public Storage \u2014 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
         "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
         "accessed": "2026-12-01"
       }
@@ -27,8 +27,8 @@
     "name": "Extra Space Storage",
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. We did not find a published notice period.",
-    "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55°F and 80°F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the 840 Scenic Hwy facility page that day. On November 18, 2026, the same pages were blocked to our crawler.",
+    "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
@@ -44,6 +44,26 @@
         "title": "Extra Space Storage at 840 Scenic Hwy, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Extra Space Storage at 98 Hurricane Shoals Rd NE, Lawrenceville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000305/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Extra Space Storage at 2040 Lawrenceville Hwy, Lawrenceville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000518/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Extra Space Storage at 2044 Old Norcross Rd, Lawrenceville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000519/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Extra Space Storage at 3564 Lawrenceville Hwy, Lawrenceville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000534/",
+        "accessed": "2026-12-01"
       }
     ],
     "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
@@ -52,7 +72,7 @@
     "name": "CubeSmart",
     "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026. CubeSmart's FAQ says storage prices can change daily based on supply and demand, and that a no-commitment reservation guarantees the prices shown on its website.",
     "rateIncrease": "Leases are month-to-month. CubeSmart's FAQ says the company sends notifications 30 days before any rates change, by mail or certified email.",
-    "climateNote": "CubeSmart's FAQ says the company uses reasonable efforts to keep the building between 55°F and 80°F. 'Reasonable efforts' is not the same as a contractual guarantee.",
+    "climateNote": "CubeSmart's FAQ says the company uses reasonable efforts to keep the building between 55\u00b0F and 80\u00b0F. 'Reasonable efforts' is not the same as a contractual guarantee.",
     "sources": [
       {
         "title": "CubeSmart Self Storage FAQs",
@@ -60,7 +80,7 @@
         "accessed": "2026-12-01"
       },
       {
-        "title": "CubeSmart — 814 Buford Dr, Lawrenceville",
+        "title": "CubeSmart \u2014 814 Buford Dr, Lawrenceville",
         "url": "https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html",
         "accessed": "2026-12-01"
       }
@@ -71,7 +91,7 @@
     "name": "U-Haul",
     "rateLock": "U-Haul advertises a 1-Year Price Lock on base monthly rent for the first 12 months at U-Haul owned-and-managed locations. It applies to new customers and to additional units rented by existing customers. It does not apply to optional add-ons such as SafeStor insurance or late-payment fees, and it does not cover U-Box containers. After 12 months, rent may increase with 30 days' notice by email and letter.",
     "rateIncrease": "During the first 12 months from the contract start date, U-Haul says the base monthly rental rate will not change, even if you pay month-to-month. After that, increases may occur with 30 days' notice.",
-    "climateNote": "U-Haul's Lawrenceville location pages say climate-controlled storage at those facilities keeps temperatures between 65°F and 85°F year-round, depending on the system.",
+    "climateNote": "U-Haul's Lawrenceville location pages say climate-controlled storage at those facilities keeps temperatures between 65\u00b0F and 85\u00b0F year-round, depending on the system.",
     "sources": [
       {
         "title": "U-Haul 1-Year Price Lock",
@@ -90,7 +110,7 @@
     "name": "Space Shop Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
     "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. We did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
-    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60°F in winter and 80°F in summer, and tells customers to check with the local facility for details.",
+    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details.",
     "sources": [
       {
         "title": "Space Shop Lawrenceville location page",
@@ -112,7 +132,7 @@
     "climateNote": "The Lawrenceville location lists temperature-controlled storage among its facility features.",
     "sources": [
       {
-        "title": "Mini Storage Depot – Lawrenceville (4025 Sugarloaf Parkway)",
+        "title": "Mini Storage Depot \u2013 Lawrenceville (4025 Sugarloaf Parkway)",
         "url": "https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/",
         "accessed": "2026-12-01"
       }
