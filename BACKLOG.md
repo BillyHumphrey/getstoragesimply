@@ -2,7 +2,6 @@
 
 Priority order for the next 30 guides. The first published page is *Climate-controlled storage in Lawrenceville, GA* and is not repeated here. Each item is sized as one night of research and writing.
 
-2. **Climate-controlled storage in Snellville, GA.** Next Gwinnett city, close to the Lawrenceville base. _[status: in-review · draft/climate-controlled-storage-snellville-ga · 2026-12-02]_
 3. **Climate-controlled storage in Duluth, GA.**
 4. **Climate-controlled storage in Lilburn, GA.**
 5. **Climate-controlled storage in Suwanee, GA.**
@@ -38,3 +37,4 @@ Item numbers are stable IDs. Never renumber. Status is a trailing marker on the 
 
 - 2026-11-18 — [Climate-controlled storage in Lawrenceville, GA](https://getstoragesimply.com/guides/climate-controlled-storage-lawrenceville-ga/) (first page, not in the numbered list)
 - 2026-12-01 — [Rate locks and intro rates in Lawrenceville, GA](https://getstoragesimply.com/guides/rate-locks-intro-rates-lawrenceville-ga/) (backlog #1)
+- 2026-12-02 — [Climate-controlled storage in Snellville, GA](https://getstoragesimply.com/guides/climate-controlled-storage-snellville-ga/) (backlog #2)
