@@ -28,12 +28,12 @@
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. We did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading).",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
         "url": "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-02"
       },
       {
         "title": "Climate-Controlled Storage in Lawrenceville, GA",
@@ -64,6 +64,21 @@
         "title": "Extra Space Storage at 3564 Lawrenceville Hwy, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000534/",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Self Storage in Snellville, GA (Extra Space directory)",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Extra Space Storage at 2350 Ronald Reagan Pkwy, Snellville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/1000001488/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Extra Space Storage at 3942 US-78, Snellville",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/500895/",
+        "accessed": "2026-12-02"
       }
     ],
     "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
@@ -77,12 +92,17 @@
       {
         "title": "CubeSmart Self Storage FAQs",
         "url": "https://www.cubesmart.com/about-us/frequently-asked-questions/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-02"
       },
       {
         "title": "CubeSmart \u2014 814 Buford Dr, Lawrenceville",
         "url": "https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "CubeSmart \u2014 3313 Stone Mountain Hwy, Snellville",
+        "url": "https://www.cubesmart.com/georgia-self-storage/snellville-self-storage/313.html",
+        "accessed": "2026-12-02"
       }
     ],
     "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off."
@@ -96,12 +116,22 @@
       {
         "title": "U-Haul 1-Year Price Lock",
         "url": "https://www.uhaul.com/Storage/1-Year-Price-Lock/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-02"
       },
       {
         "title": "U-Haul Self-Storage FAQs",
         "url": "https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "U-Haul Moving & Storage of Snellville (2161 Hewatt Rd)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Snellville-GA-30039/863073/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "U-Haul Moving & Storage at Hwy 124 (2040 Scenic Hwy N, Snellville)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Snellville-GA-30078/879055/",
+        "accessed": "2026-12-02"
       }
     ],
     "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."
@@ -120,7 +150,12 @@
       {
         "title": "Space Shop FAQs",
         "url": "https://www.spaceshopselfstorage.com/faqs/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Space Shop Self Storage \u2013 Snellville (3860 Centerville Rosebud Rd)",
+        "url": "https://www.spaceshopselfstorage.com/locations/georgia/snellville/space-shop-self-storage-centerville/",
+        "accessed": "2026-12-02"
       }
     ],
     "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. We found no published terms for how long those prices last."
@@ -138,5 +173,35 @@
       }
     ],
     "promoNote": "The Lawrenceville page, opened December 1, 2026, advertised up to 50% off select units under its introductory promotional pricing terms."
+  },
+  "prime-storage": {
+    "name": "Prime Storage",
+    "rateLock": "No publicly advertised rate lock found as of December 2, 2026.",
+    "rateIncrease": "The Snellville location pages advertise month-to-month leases. Prime Storage's autopay terms say monthly charges may vary with changes to the rental agreement, including rate increases. We did not find a published notice period; the company FAQ page returned HTTP 403 to both our command-line request and our web fetch on December 2, 2026.",
+    "climateNote": "Both Snellville location pages list climate-controlled units. Neither publishes a temperature range.",
+    "sources": [
+      {
+        "title": "Prime Storage \u2014 Snellville (3220 Centerville Hwy)",
+        "url": "https://primestorage.com/locations/ga/snellville/GA12/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Prime Storage \u2014 Snellville Lenora Church Rd. (2387 Lenora Church Rd)",
+        "url": "https://primestorage.com/locations/ga/snellville/GA13/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Prime Storage Autopay Terms & Conditions",
+        "url": "https://primestorage.com/autopay-terms-conditions/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Prime Storage Georgia promotion terms",
+        "url": "https://primestorage.com/ga/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "promoNote": "Both Snellville pages, opened December 2, 2026, showed a 'Web Only Rate' beside a higher figure for each unit, with 'First Month FREE' on some units. Prime's Georgia promotion page says offers are for new customers only and that other fees, including an administrative fee, apply.",
+    "verificationNote": "Prime Storage pages returned HTTP 403 to a plain command-line request on December 2, 2026. Both Snellville location pages and the autopay terms loaded through a standard web fetch; the FAQ did not."
   }
 }
