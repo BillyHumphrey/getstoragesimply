@@ -256,7 +256,7 @@ facilities:
 <li><strong>Get the temperature in writing.</strong> Three companies post a range, three don’t, and Public Storage says it won’t guarantee one.</li>
 <li><strong>Check the unit, not the sign.</strong> Public Storage on Satellite Blvd and Devon list no climate units at all.</li>
 <li><strong>Plan for the rent to change.</strong> No Duluth company we checked publishes a lock. CubeSmart and Public Storage promise 30 days’ notice.</li>
-<li><strong>Need a boat or RV spot too?</strong> Compass, Devon, Extra Space on Breckinridge and two Public Storage sites list one.</li>
+<li><strong>Need room for a boat or car too?</strong> Compass, Devon, Extra Space on Breckinridge and three Public Storage sites list it.</li>
 <li><strong>Compare the online price.</strong> CubeSmart, Extra Space and Public Storage often show a lower web price than the counter.</li>
 </ul>
 
@@ -351,7 +351,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <ul>
 <li>Pages read on Dec 3, 2026 (America/New_York). This is not every storage facility near Duluth.</li>
 <li>U-Haul’s Duluth search listed no U-Haul storage store in Duluth itself, so U-Haul’s 12-month lock isn’t in this list.</li>
-<li>Some pages may be blocked to crawlers. CubeSmart returned HTTP 403 to a plain command-line request, so we read it through a standard web fetch. The three Extra Space Duluth pages loaded for our read, then returned HTTP 403 to our automated link check later the same night, as did its rate FAQ. The other pages loaded normally.</li>
+<li>Some pages may be blocked to crawlers. CubeSmart returned HTTP 403 to a plain command-line request, so we read it through a standard web fetch. The three Extra Space Duluth pages loaded for our read, then returned HTTP 403 to our automated link check later the same night, as did its rate FAQ. CubeSmart’s FAQ also blocked that check. The other pages loaded normally.</li>
 <li>Policies for Public Storage, Extra Space, CubeSmart and Space Shop reuse notes we checked on Dec 1–2, 2026.</li>
 <li>If a manager tells you something different from a page linked here, trust the lease in front of you.</li>
 </ul>
@@ -376,7 +376,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/" rel="noopener noreferrer">3357 Breckinridge Blvd</a> (address, phone, climate units, typical range, web vs. in-store rate, enclosed vehicle storage, RV parking). Opened December 3, 2026; later blocked to our automated link check (HTTP 403).</li>
 <li>Extra Space Storage, <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">Is My Price Guaranteed for As Long As I Rent?</a> (no lifetime rate guarantee, six-month prepay). Checked December 2, 2026, through a standard web fetch; blocked to automated link checks (HTTP 403).</li>
 <li>CubeSmart, <a href="https://www.cubesmart.com/georgia-self-storage/duluth-self-storage/2284.html" rel="noopener noreferrer">3494 Gwinnett Place Dr, Duluth</a> (address, phone, climate units, online vs. in-store price, month-to-month, admin fee and insurance). Blocked to a plain command-line request; read through a standard web fetch on December 3, 2026.</li>
-<li>CubeSmart, <a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">Self Storage FAQs</a> (55–80°F “reasonable efforts,” daily price changes, 30-day notice). Checked December 2, 2026.</li>
+<li>CubeSmart, <a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">Self Storage FAQs</a> (55–80°F “reasonable efforts,” daily price changes, 30-day notice). Checked December 2, 2026, through a standard web fetch; blocked to automated link checks (HTTP 403).</li>
 <li>Space Shop Self Storage, <a href="https://www.spaceshopselfstorage.com/locations/georgia/duluth/space-shop-self-storage-duluth/" rel="noopener noreferrer">Duluth location page</a> and <a href="https://www.spaceshopselfstorage.com/faqs/" rel="noopener noreferrer">FAQs</a> (address, phone, climate units, month-to-month, web rates, about 60°F winter and 80°F summer, 58–78 degrees in structured data). Opened December 3, 2026.</li>
 <li>Compass Self Storage, <a href="https://www.compassselfstorage.com/self-storage/ga/duluth/sullivan-dr/" rel="noopener noreferrer">Sullivan Drive, Duluth</a>, <a href="https://www.compassselfstorage.com/faq/" rel="noopener noreferrer">FAQ</a> and <a href="https://www.compassselfstorage.com/terms-and-conditions/" rel="noopener noreferrer">Terms and Conditions</a> (address, phone, climate units, auto, boat and RV storage, month-to-month leases, prices subject to change). Opened December 3, 2026.</li>
 <li>Devon Self Storage, <a href="https://www.devonselfstorage.com/storage-locations/ga/duluth/3280-peachtree-industrial-blvd" rel="noopener noreferrer">Duluth, 3280 Peachtree Industrial Blvd</a> (address, phone, feature list without climate control, vehicle, RV and boat storage, month-to-month terms, promotion terms). Opened December 3, 2026.</li>
