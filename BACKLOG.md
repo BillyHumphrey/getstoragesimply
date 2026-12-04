@@ -2,7 +2,7 @@
 
 Priority order for the next 30 guides. The first published page is *Climate-controlled storage in Lawrenceville, GA* and is not repeated here. Each item is sized as one night of research and writing.
 
-3. **Climate-controlled storage in Duluth, GA.**
+3. **Climate-controlled storage in Duluth, GA.** _[status: in-review · draft/climate-controlled-storage-duluth-ga · 2026-12-03]_
 5. **Climate-controlled storage in Suwanee, GA.**
 6. **Boat and RV storage in Lawrenceville and central Gwinnett.** Covered vs. uncovered, length limits, and whether hookups are actually offered at each address.
 7. **Climate-controlled storage in Buford, GA.** Include Lake Lanier-adjacent demand without turning the page into a lakes guide.

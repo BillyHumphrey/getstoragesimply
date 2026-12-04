@@ -3,7 +3,7 @@
     "name": "Public Storage",
     "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026.",
     "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its website terms also say a reservation guarantees the advertised price, not the availability of a specific unit, and that pricing is subject to change.",
-    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, say Public Storage does not guarantee temperature or humidity ranges.",
+    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, and its Duluth facility pages, opened December 3, 2026, say Public Storage does not guarantee temperature or humidity ranges, and that features vary by location and unit.",
     "sources": [
       {
         "title": "How does pricing work with Public Storage?",
@@ -49,6 +49,26 @@
         "title": "Public Storage \u2014 4400 Lawrenceville Hwy, Lilburn",
         "url": "https://www.publicstorage.com/self-storage-ga-lilburn/6365.html",
         "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 3396 Buford Hwy, Duluth",
+        "url": "https://www.publicstorage.com/self-storage-ga-duluth/7812.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Public Storage \u2014 3865 Peachtree Industrial Blvd, Duluth",
+        "url": "https://www.publicstorage.com/self-storage-ga-duluth/1729.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Public Storage \u2014 2423 Pleasant Hill Rd, Duluth",
+        "url": "https://www.publicstorage.com/self-storage-ga-duluth/2417.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Public Storage \u2014 4475 Satellite Blvd, Duluth",
+        "url": "https://www.publicstorage.com/self-storage-ga-duluth/1730.html",
+        "accessed": "2026-12-03"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
@@ -58,7 +78,7 @@
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. We did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading).",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
@@ -109,6 +129,21 @@
         "title": "Extra Space Storage at 3942 US-78, Snellville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/500895/",
         "accessed": "2026-12-02"
+      },
+      {
+        "title": "Extra Space Storage at 2801 N Berkeley Lake Rd NW, Duluth",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000527/",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Extra Space Storage at 1790 Peachtree Industrial Blvd, Duluth",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000528/",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Extra Space Storage at 3357 Breckinridge Blvd, Duluth",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/",
+        "accessed": "2026-12-03"
       }
     ],
     "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
@@ -133,9 +168,15 @@
         "title": "CubeSmart \u2014 3313 Stone Mountain Hwy, Snellville",
         "url": "https://www.cubesmart.com/georgia-self-storage/snellville-self-storage/313.html",
         "accessed": "2026-12-02"
+      },
+      {
+        "title": "CubeSmart \u2014 3494 Gwinnett Place Dr, Duluth",
+        "url": "https://www.cubesmart.com/georgia-self-storage/duluth-self-storage/2284.html",
+        "accessed": "2026-12-03"
       }
     ],
-    "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off."
+    "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off.",
+    "verificationNote": "On December 3, 2026, the Duluth facility page (3494 Gwinnett Place Dr) returned HTTP 403 to a plain command-line request and was read through a standard web fetch."
   },
   "uhaul": {
     "name": "U-Haul",
@@ -175,7 +216,7 @@
     "name": "Space Shop Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
     "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. We did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
-    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details. The Lilburn location page's FAQ, opened December 4, 2026, gives a different typical range: 58\u00b0F to 78\u00b0F.",
+    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details. The Lilburn location page's FAQ, opened December 4, 2026, gives a different typical range: 58\u00b0F to 78\u00b0F. On December 3, 2026, the FAQ page's visible text still said about 60\u00b0F in winter and 80\u00b0F in summer, while the structured data behind that FAQ and the Duluth location page said typically 58\u00b0F to 78\u00b0F. Ask the store which applies.",
     "sources": [
       {
         "title": "Space Shop Lawrenceville location page",
@@ -196,6 +237,11 @@
         "title": "Space Shop Self Storage \u2013 Lilburn (1009 Oak Rd SW)",
         "url": "https://www.spaceshopselfstorage.com/locations/georgia/lilburn/space-shop-self-storage-lilburn/",
         "accessed": "2026-12-04"
+      },
+      {
+        "title": "Space Shop Self Storage \u2013 Duluth (2695 Buford Hwy NE)",
+        "url": "https://www.spaceshopselfstorage.com/locations/georgia/duluth/space-shop-self-storage-duluth/",
+        "accessed": "2026-12-03"
       }
     ],
     "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. We found no published terms for how long those prices last."
@@ -264,6 +310,42 @@
         "title": "USA Storage Centers Terms & Conditions",
         "url": "https://www.usastoragecenters.com/terms-and-conditions",
         "accessed": "2026-12-04"
+      }
+    ]
+  },
+  "compass": {
+    "name": "Compass Self Storage",
+    "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
+    "rateIncrease": "Compass's FAQ says each lease is month-to-month. Its website terms say online pricing, introductory rates and other offers are subject to change, and that pricing is not guaranteed until the rental is completed and accepted. We did not find a published notice period for rent increases.",
+    "climateNote": "The Duluth (Sullivan Drive) page lists climate-controlled units. Neither that page nor the company FAQ publishes a temperature range.",
+    "sources": [
+      {
+        "title": "Compass Self Storage \u2013 Sullivan Drive, Duluth",
+        "url": "https://www.compassselfstorage.com/self-storage/ga/duluth/sullivan-dr/",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Compass Self Storage FAQ",
+        "url": "https://www.compassselfstorage.com/faq/",
+        "accessed": "2026-12-03"
+      },
+      {
+        "title": "Compass Self Storage Terms and Conditions",
+        "url": "https://www.compassselfstorage.com/terms-and-conditions/",
+        "accessed": "2026-12-03"
+      }
+    ]
+  },
+  "devon": {
+    "name": "Devon Self Storage",
+    "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
+    "rateIncrease": "The Duluth page says rentals are month-to-month only, with a 30-day minimum and three days' notice to move out. Its promotion terms say discounts apply only to monthly rent, not to taxes, admin fees or insurance. We did not find a published notice period for rent increases.",
+    "climateNote": "Climate control is not in the Duluth (3280 Peachtree Industrial Blvd) location's feature list as of December 3, 2026. It appears only as a site-wide storage type in the footer.",
+    "sources": [
+      {
+        "title": "Devon Self Storage \u2014 Duluth, 3280 Peachtree Industrial Blvd",
+        "url": "https://www.devonselfstorage.com/storage-locations/ga/duluth/3280-peachtree-industrial-blvd",
+        "accessed": "2026-12-03"
       }
     ]
   }
