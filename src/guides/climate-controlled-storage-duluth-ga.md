@@ -2,7 +2,7 @@
 permalink: /guides/climate-controlled-storage-duluth-ga/
 title: Climate-controlled storage in Duluth, GA
 kicker: Duluth · Gwinnett County
-dek: Which Duluth storage places list climate-controlled units, what temperature each one actually promises, and whether anyone will hold your rent steady.
+dek: Which Duluth storage places list climate units, what temperature they post, and whether anyone will hold your rent steady.
 description: A dated guide to climate-controlled self-storage in Duluth, Georgia — covering Public Storage, Extra Space, CubeSmart, Space Shop, Compass, and Devon — with published temperature ranges, rate policies, and vehicle storage. Updated December 3, 2026.
 updated: 2026-12-03
 city: Duluth
@@ -13,12 +13,11 @@ tableCaption: Climate-controlled storage facilities in or near Duluth, Georgia.
 tableFold: true
 schemaAbout: Climate-controlled self-storage in Duluth, Georgia
 schemaListName: Climate-controlled storage facilities in Duluth, GA
-answer: "Nine of the 11 Duluth facilities we checked list climate-controlled units. Posted ranges run 55–80°F, Public Storage promises none, and no company here locks your rent."
+answer: "Nine of the 11 Duluth facilities we checked list climate units. Posted ranges run 55–80°F, and nobody here locks your rent."
 quickTake:
-  - "<strong>Ranges differ.</strong> CubeSmart and Extra Space say 55–80°F. Space Shop says about 60°F in winter, 80°F in summer."
-  - "<strong>Public Storage won’t promise a number.</strong> Its Duluth pages say it doesn’t guarantee temperature or humidity ranges."
-  - "<strong>Two places list no climate units:</strong> Public Storage on Satellite Blvd and Devon on Peachtree Industrial."
-  - "<strong>No rate lock in Duluth.</strong> We found no U-Haul storage store in town, and nobody else publishes a lock."
+  - "<strong>Posted ranges differ.</strong> CubeSmart and Extra Space say 55–80°F. Space Shop says ~60°/80°F, but its structured data says 58–78°F. Compass publishes none."
+  - "<strong>Two sites list no climate units:</strong> Public Storage on Satellite Blvd and Devon on Peachtree Industrial. Public Storage also won’t guarantee a range anywhere."
+  - "<strong>No rate lock in Duluth.</strong> There’s no U-Haul store in town, and nobody else publishes a lock."
   - "<strong>Summer is the test.</strong> NOAA’s 1991–2020 normals put July’s mean daily high at Atlanta’s airport at 90.1°F."
 glance:
   caption: "Six companies with Duluth locations, from their own pages. Checked Dec 3, 2026."
@@ -49,7 +48,7 @@ glance:
     - name: Space Shop
       src: https://www.spaceshopselfstorage.com/locations/georgia/duluth/space-shop-self-storage-duluth/
       climate: { tone: good, mark: "✓", text: "Yes", note: "Elevator and entry level" }
-      range: { tone: warn, mark: "~", text: "~60° / 80°F", note: "Winter / summer; confirm locally" }
+      range: { tone: warn, mark: "~", text: "~60° / 80°F", note: "Structured data says 58–78°F" }
       lock: { tone: bad, mark: "✗", text: "None found", note: "Notice not published" }
       vehicle: { tone: none, mark: "?", text: "Unconfirmed" }
     - name: Compass
@@ -66,8 +65,8 @@ glance:
       vehicle: { tone: good, mark: "✓", text: "Car, RV, boat" }
   footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means we looked and didn’t see one."
 related:
-  - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, down in south Gwinnett." }
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Where U-Haul’s 12-month lock shows up." }
+  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check, one town south — and U-Haul’s 12-month lock." }
+  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
 facilities:
   - name: Public Storage — Buford Highway
     operator: public-storage
@@ -253,11 +252,11 @@ facilities:
 <p>If we were renting a climate unit around Duluth, here’s what we’d keep in mind.</p>
 
 <ul class="tips">
-<li><strong>Get the temperature in writing.</strong> Three companies post a range, three don’t, and Public Storage says it won’t guarantee one.</li>
-<li><strong>Check the unit, not the sign.</strong> Public Storage on Satellite Blvd and Devon list no climate units at all.</li>
-<li><strong>Plan for the rent to change.</strong> No Duluth company we checked publishes a lock. CubeSmart and Public Storage promise 30 days’ notice.</li>
-<li><strong>Need room for a boat or car too?</strong> Compass, Devon, Extra Space on Breckinridge and three Public Storage sites list it.</li>
-<li><strong>Compare the online price.</strong> CubeSmart, Extra Space and Public Storage often show a lower web price than the counter.</li>
+<li><strong>Get the temperature in writing.</strong> Space Shop’s two published numbers don’t match, and Compass posts none.</li>
+<li><strong>Don’t assume the building is cooled.</strong> Public Storage on Satellite Blvd and Devon list no climate units.</li>
+<li><strong>Mark a reminder.</strong> Nobody in Duluth publishes a rent lock. CubeSmart and Public Storage give 30 days’ notice; the others don’t say.</li>
+<li><strong>Need room for a boat or car too?</strong> Compass, Devon, Extra Space on Breckinridge, and three Public Storage sites list it.</li>
+<li><strong>Compare the web price with the counter.</strong> CubeSmart, Extra Space and Public Storage often show a lower online price.</li>
 </ul>
 
 <section class="next-step" aria-labelledby="questions-heading">
