@@ -209,10 +209,10 @@ facilities:
 <p>If we were renting a climate unit in Lilburn, here’s what we’d keep in mind.</p>
 
 <ul class="tips">
-<li><strong>Don’t assume “inside” means cooled.</strong> Four Public Storage sites list inside units, but none marks them climate controlled.</li>
+<li><strong>Don’t assume “inside” means cooled.</strong> Three Public Storage sites list inside units, but none marks them climate controlled.</li>
 <li><strong>Want a posted temperature?</strong> Start with U-Haul on Rockbridge Rd or Space Shop on Oak Rd. Both list climate on every unit shown.</li>
 <li><strong>With U-Haul, mark month 13.</strong> That’s when your rent can first change. Everywhere else, assume it can change sooner.</li>
-<li><strong>Need room for a boat or RV too?</strong> Public Storage on Indian Trail Rd and USA Storage Centers list it.</li>
+<li><strong>Need room for a boat too?</strong> Public Storage on Indian Trail Rd lists boat and RV storage. USA Storage Centers lists covered boat parking.</li>
 </ul>
 
 <section class="next-step" aria-labelledby="questions-heading">
