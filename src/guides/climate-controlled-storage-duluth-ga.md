@@ -65,7 +65,7 @@ glance:
       vehicle: { tone: good, mark: "✓", text: "Car, RV, boat" }
   footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means we looked and didn’t see one."
 related:
-  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check, one town south — and U-Haul’s 12-month lock." }
+  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check in Lilburn, where U-Haul’s 12-month lock shows up." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
 facilities:
   - name: Public Storage — Buford Highway
