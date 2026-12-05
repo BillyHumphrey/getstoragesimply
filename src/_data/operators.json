@@ -3,12 +3,12 @@
     "name": "Public Storage",
     "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026.",
     "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its website terms also say a reservation guarantees the advertised price, not the availability of a specific unit, and that pricing is subject to change.",
-    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign.",
+    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, say Public Storage does not guarantee temperature or humidity ranges.",
     "sources": [
       {
         "title": "How does pricing work with Public Storage?",
         "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-04"
       },
       {
         "title": "Public Storage Terms & Conditions",
@@ -19,6 +19,36 @@
         "title": "Public Storage \u2014 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
         "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Climate Controlled Storage Units near Lilburn, GA (Public Storage)",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/climate-controlled-storage-units",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 3950 Five Forks Trickum Rd SW, Lilburn",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/5866.html",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 460 Beaver Ruin Road NW, Lilburn",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/288.html",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 615 Indian Trail Road NW, Lilburn",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/551.html",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 95 Arcado Road NW, Lilburn",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/682.html",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "Public Storage \u2014 4400 Lawrenceville Hwy, Lilburn",
+        "url": "https://www.publicstorage.com/self-storage-ga-lilburn/6365.html",
+        "accessed": "2026-12-04"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
@@ -116,7 +146,7 @@
       {
         "title": "U-Haul 1-Year Price Lock",
         "url": "https://www.uhaul.com/Storage/1-Year-Price-Lock/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-04"
       },
       {
         "title": "U-Haul Self-Storage FAQs",
@@ -132,6 +162,11 @@
         "title": "U-Haul Moving & Storage at Hwy 124 (2040 Scenic Hwy N, Snellville)",
         "url": "https://www.uhaul.com/Locations/Self-Storage-near-Snellville-GA-30078/879055/",
         "accessed": "2026-12-02"
+      },
+      {
+        "title": "U-Haul Moving & Storage of Lilburn (140 Rockbridge Rd NW)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Lilburn-GA-30047/863084/",
+        "accessed": "2026-12-04"
       }
     ],
     "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."
@@ -140,7 +175,7 @@
     "name": "Space Shop Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
     "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. We did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
-    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details.",
+    "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details. The Lilburn location page's FAQ, opened December 4, 2026, gives a different typical range: 58\u00b0F to 78\u00b0F.",
     "sources": [
       {
         "title": "Space Shop Lawrenceville location page",
@@ -150,12 +185,17 @@
       {
         "title": "Space Shop FAQs",
         "url": "https://www.spaceshopselfstorage.com/faqs/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-04"
       },
       {
         "title": "Space Shop Self Storage \u2013 Snellville (3860 Centerville Rosebud Rd)",
         "url": "https://www.spaceshopselfstorage.com/locations/georgia/snellville/space-shop-self-storage-centerville/",
         "accessed": "2026-12-02"
+      },
+      {
+        "title": "Space Shop Self Storage \u2013 Lilburn (1009 Oak Rd SW)",
+        "url": "https://www.spaceshopselfstorage.com/locations/georgia/lilburn/space-shop-self-storage-lilburn/",
+        "accessed": "2026-12-04"
       }
     ],
     "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. We found no published terms for how long those prices last."
@@ -203,5 +243,28 @@
     ],
     "promoNote": "Both Snellville pages, opened December 2, 2026, showed a 'Web Only Rate' beside a higher figure for each unit, with 'First Month FREE' on some units. Prime's Georgia promotion page says offers are for new customers only and that other fees, including an administrative fee, apply.",
     "verificationNote": "Prime Storage pages returned HTTP 403 to a plain command-line request on December 2, 2026. Both Snellville location pages and the autopay terms loaded through a standard web fetch; the FAQ did not."
+  },
+  "usa-storage-centers": {
+    "name": "USA Storage Centers",
+    "rateLock": "No rate lock found as of December 4, 2026. The Lilburn (Killian Hill) page offers month-to-month rentals; the company's terms say it can change or discontinue discounts at any time without notice.",
+    "rateIncrease": "We did not find a published notice period for rent increases on the Lilburn page, the FAQs, or the terms and conditions. Ask before you sign.",
+    "climateNote": "The company says it offers indoor climate-controlled units, but the Lilburn page's unit list did not load for us on December 4, 2026, so climate units at that location are unconfirmed.",
+    "sources": [
+      {
+        "title": "USA Storage Centers \u2014 Killian Hill, 4139 Five Forks Trickum Rd SW, Lilburn",
+        "url": "https://www.usastoragecenters.com/locations/lilburn-ga-30047",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "USA Storage Centers FAQs",
+        "url": "https://www.usastoragecenters.com/faqs",
+        "accessed": "2026-12-04"
+      },
+      {
+        "title": "USA Storage Centers Terms & Conditions",
+        "url": "https://www.usastoragecenters.com/terms-and-conditions",
+        "accessed": "2026-12-04"
+      }
+    ]
   }
 }

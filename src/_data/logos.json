@@ -8,5 +8,6 @@
   "primestorage.com": { "file": "primestorage.com.png", "name": "Prime Storage" },
   "ftc.gov": { "file": "ftc.gov.png", "name": "Federal Trade Commission" },
   "noaa.gov": { "file": "noaa.gov.png", "name": "NOAA" },
-  "wikipedia.org": { "file": "wikipedia.org.png", "name": "Wikipedia" }
+  "wikipedia.org": { "file": "wikipedia.org.png", "name": "Wikipedia" },
+  "usastoragecenters.com": { "file": "usastoragecenters.com.png", "name": "USA Storage Centers" }
 }
