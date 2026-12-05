@@ -8,12 +8,12 @@ updated: 2026-12-04
 city: Lilburn
 state: GA
 topic: climate-controlled
-cardNote: Only 3 of 8 Lilburn facilities we checked list climate units online. Only U-Haul locks the rent.
+cardNote: Only 3 of 8 Lilburn facilities I checked list climate units online. Only U-Haul locks the rent.
 tableCaption: Self-storage facilities in Lilburn, Georgia, and whether they list climate-controlled units.
 tableFold: true
 schemaAbout: Climate-controlled self-storage in Lilburn, Georgia
 schemaListName: Climate-controlled storage facilities in Lilburn, GA
-answer: "Just 3 of the 8 Lilburn facilities we checked list climate-controlled units online. U-Haul posts 65–85°F and is the only one that locks your rent (12 months)."
+answer: "Just 3 of the 8 Lilburn facilities I checked list climate-controlled units online. U-Haul posts 65–85°F and is the only one that locks your rent (12 months)."
 quickTake:
   - "<strong>Climate units are scarcer here.</strong> U-Haul, Space Shop, and one of five Public Storage sites list them. USA Storage Centers is unconfirmed."
   - "<strong>Posted ranges differ.</strong> U-Haul says 65–85°F. Space Shop’s Lilburn page says typically 58–78°F. Public Storage guarantees no range."
@@ -51,14 +51,14 @@ glance:
       range: { tone: none, mark: "?", text: "Not published" }
       lock: { tone: bad, mark: "✗", text: "None found", note: "Notice not published" }
       vehicle: { tone: good, mark: "✓", text: "Covered parking", note: "Car, truck, boat" }
-  footnote: "Ranges come from each company’s own pages. “Typically” is not a lease promise. “None found” means we looked and didn’t see one."
+  footnote: "Ranges come from each company’s own pages. “Typically” is not a lease promise. “None found” means I looked and didn’t see one."
 picker:
   title: How many months will you rent?
   ledgerTitle: Months of your rent locked, by company (Lilburn)
   unit: months
   options: [3, 6, 12, 18, 24]
   default: 12
-  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means we found no lock, so the rent can change."
+  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means I found no lock, so the rent can change."
   checked: Dec 4, 2026
   rows:
     - { name: U-Haul, src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", covered: 12, note: "Base rent only. Then 30 days’ notice." }
@@ -66,8 +66,8 @@ picker:
     - { name: Space Shop, src: "https://www.spaceshopselfstorage.com/locations/georgia/lilburn/space-shop-self-storage-lilburn/", covered: 0, note: "No lock found. Notice not published." }
     - { name: USA Storage Centers, src: "https://www.usastoragecenters.com/terms-and-conditions", covered: 0, note: "No lock found. Notice not published." }
 homeStats:
-  - { value: "3", unit: "of 8", label: "Lilburn facilities we checked that list climate-controlled units on their own pages. A fourth is unconfirmed.", src: "/guides/climate-controlled-storage-lilburn-ga/", srcName: "Our Lilburn facility check", date: "Dec 4, 2026" }
-  - { value: "12", unit: months, label: "The only rent lock published by the four companies we checked in Lilburn. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 4, 2026" }
+  - { value: "3", unit: "of 8", label: "Lilburn facilities I checked that list climate-controlled units on their own pages. A fourth is unconfirmed.", src: "/guides/climate-controlled-storage-lilburn-ga/", srcName: "My Lilburn facility check", date: "Dec 4, 2026" }
+  - { value: "12", unit: months, label: "The only rent lock published by the four companies I checked in Lilburn. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 4, 2026" }
 related:
   - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, just down the road." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
@@ -195,7 +195,7 @@ facilities:
     noteLabel: Unit list did not load
     climate:
       label: Unconfirmed
-      detail: "The company says it offers indoor climate-controlled units, but this page’s unit list did not load for us on Dec 4, 2026. Call and ask."
+      detail: "The company says it offers indoor climate-controlled units, but this page’s unit list did not load for me on Dec 4, 2026. Call and ask."
     ratePolicy:
       label: "Month to month; no published lock"
       detail: "The page offers month-to-month rentals. The company’s terms say discounts can change at any time without notice. No rate lock or notice period found."
@@ -206,7 +206,7 @@ facilities:
 
 ## What this means for you
 
-<p>If we were renting a climate unit in Lilburn, here’s what we’d keep in mind.</p>
+<p>If I were renting a climate unit in Lilburn, here’s what I’d keep in mind.</p>
 
 <ul class="tips">
 <li><strong>Don’t assume “inside” means cooled.</strong> Three Public Storage sites list inside units, but none marks them climate controlled.</li>
@@ -217,7 +217,7 @@ facilities:
 
 <section class="next-step" aria-labelledby="questions-heading">
 <h2 id="questions-heading">Questions to ask before you sign</h2>
-<p class="next-step-sub">We’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
+<p class="next-step-sub">I’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Is this exact unit climate controlled?</strong> Ask to see it on the lease.</li>
 <li><strong>What temperature do you hold, and is it in the lease?</strong> “Typically” is not a promise.</li>
@@ -264,7 +264,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <ul>
 <li>The <a href="https://www.spaceshopselfstorage.com/locations/georgia/lilburn/space-shop-self-storage-lilburn/" rel="noopener noreferrer">Oak Rd location page</a> listed only inside climate units on Dec 4, 2026, with elevator and entry-level options and month-to-month leasing.</li>
 <li>That page’s FAQ says climate units are typically kept between 58°F and 78°F. The company <a href="https://www.spaceshopselfstorage.com/faqs/" rel="noopener noreferrer">FAQ</a> says about 60°F in winter and 80°F in summer. Ask which applies.</li>
-<li>We found no rate lock or notice period.</li>
+<li>I found no rate lock or notice period.</li>
 </ul>
 </div>
 </details>
@@ -274,7 +274,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <div class="fold-body">
 <ul>
 <li>The <a href="https://www.usastoragecenters.com/locations/lilburn-ga-30047" rel="noopener noreferrer">Killian Hill page</a> lists month-to-month rentals, a free lock, and covered parking for cars, trucks and boats.</li>
-<li>The company says it offers indoor climate units, but this page’s unit list didn’t load for us, so we can’t confirm climate units here.</li>
+<li>The company says it offers indoor climate units, but this page’s unit list didn’t load for me, so I can’t confirm climate units here.</li>
 <li>Its <a href="https://www.usastoragecenters.com/terms-and-conditions" rel="noopener noreferrer">terms</a> say discounts can change at any time without notice. Its <a href="https://www.usastoragecenters.com/faqs" rel="noopener noreferrer">FAQs</a> list no rent-increase notice period.</li>
 </ul>
 </div>
@@ -291,12 +291,12 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 </details>
 
 <details class="fold">
-<summary>How we checked</summary>
+<summary>How I checked</summary>
 <div class="fold-body">
 <ul>
-<li>Pages read on Dec 4, 2026 (America/New_York). This may not be every storage facility in Lilburn. We found no CubeSmart in Lilburn itself.</li>
-<li>Older listings name Extra Space at 4400 Lawrenceville Hwy. On Dec 4, 2026, <a href="https://www.extraspace.com/storage/facilities/us/georgia/lilburn/900444/" rel="noopener noreferrer">Extra Space’s Lilburn page</a> redirected to its general locations page, and Public Storage listed that address as its own. We list it under Public Storage.</li>
-<li>USA Storage Centers’ unit list loads in the browser and did not load for our tools. A business directory also lists Alpine Self Storage on Paxton Dr SW, but its website returned an error, so we left it out.</li>
+<li>Pages read on Dec 4, 2026 (America/New_York). This may not be every storage facility in Lilburn. I found no CubeSmart in Lilburn itself.</li>
+<li>Older listings name Extra Space at 4400 Lawrenceville Hwy. On Dec 4, 2026, <a href="https://www.extraspace.com/storage/facilities/us/georgia/lilburn/900444/" rel="noopener noreferrer">Extra Space’s Lilburn page</a> redirected to its general locations page, and Public Storage listed that address as its own. I list it under Public Storage.</li>
+<li>USA Storage Centers’ unit list loads in the browser and did not load for my tools. A business directory also lists Alpine Self Storage on Paxton Dr SW, but its website returned an error, so I left it out.</li>
 <li>If a manager tells you something different from a page linked here, trust the lease in front of you.</li>
 </ul>
 </div>

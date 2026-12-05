@@ -8,12 +8,12 @@ updated: 2026-12-03
 city: Duluth
 state: GA
 topic: climate-controlled
-cardNote: Nine of 11 Duluth facilities we checked list climate units. None of the six companies locks your rent.
+cardNote: Nine of 11 Duluth facilities I checked list climate units. None of the six companies locks your rent.
 tableCaption: Climate-controlled storage facilities in or near Duluth, Georgia.
 tableFold: true
 schemaAbout: Climate-controlled self-storage in Duluth, Georgia
 schemaListName: Climate-controlled storage facilities in Duluth, GA
-answer: "Nine of the 11 Duluth facilities we checked list climate units. Posted ranges run 55–80°F, and nobody here locks your rent."
+answer: "Nine of the 11 Duluth facilities I checked list climate units. Posted ranges run 55–80°F, and nobody here locks your rent."
 quickTake:
   - "<strong>Posted ranges differ.</strong> CubeSmart and Extra Space say 55–80°F. Space Shop says ~60°/80°F, but its structured data says 58–78°F. Compass publishes none."
   - "<strong>Two sites list no climate units:</strong> Public Storage on Satellite Blvd and Devon on Peachtree Industrial. Public Storage also won’t guarantee a range anywhere."
@@ -63,7 +63,7 @@ glance:
       range: { tone: none, mark: "?", text: "Not published" }
       lock: { tone: bad, mark: "✗", text: "None found", note: "Notice not published" }
       vehicle: { tone: good, mark: "✓", text: "Car, RV, boat" }
-  footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means we looked and didn’t see one."
+  footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means I looked and didn’t see one."
 related:
   - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check in Lilburn, where U-Haul’s 12-month lock shows up." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
@@ -249,7 +249,7 @@ facilities:
 
 ## What this means for you
 
-<p>If we were renting a climate unit around Duluth, here’s what we’d keep in mind.</p>
+<p>If I were renting a climate unit around Duluth, here’s what I’d keep in mind.</p>
 
 <ul class="tips">
 <li><strong>Get the temperature in writing.</strong> Space Shop’s two published numbers don’t match, and Compass posts none.</li>
@@ -261,7 +261,7 @@ facilities:
 
 <section class="next-step" aria-labelledby="questions-heading">
 <h2 id="questions-heading">Questions to ask before you sign</h2>
-<p class="next-step-sub">We’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
+<p class="next-step-sub">I’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Is this exact unit climate controlled?</strong> Ask to see it on the lease.</li>
 <li><strong>What temperature do you hold, and is it in the lease?</strong> “Typically” is not a promise.</li>
@@ -282,7 +282,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <summary>Public Storage: four sites, no temperature promise</summary>
 <div class="fold-body">
 <ul>
-<li>Each Duluth page we opened carries the same note: Public Storage “does not guarantee temperature or humidity ranges.” See <a href="https://www.publicstorage.com/self-storage-ga-duluth/7812.html" rel="noopener noreferrer">3396 Buford Hwy</a>.</li>
+<li>Each Duluth page I opened carries the same note: Public Storage “does not guarantee temperature or humidity ranges.” See <a href="https://www.publicstorage.com/self-storage-ga-duluth/7812.html" rel="noopener noreferrer">3396 Buford Hwy</a>.</li>
 <li>Buford Hwy listed only climate units. <a href="https://www.publicstorage.com/self-storage-ga-duluth/1729.html" rel="noopener noreferrer">Peachtree Industrial</a> and <a href="https://www.publicstorage.com/self-storage-ga-duluth/2417.html" rel="noopener noreferrer">Pleasant Hill Rd</a> mix climate and drive-up units. <a href="https://www.publicstorage.com/self-storage-ga-duluth/1730.html" rel="noopener noreferrer">Satellite Blvd</a> listed no climate units on Dec 3, 2026.</li>
 <li>Its <a href="https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases" rel="noopener noreferrer">pricing FAQ</a> says rates may change with at least 30 days’ notice. No rate lock found.</li>
 <li>The four Duluth pages, opened December 3, 2026, said all new rentals carry a one-time $29 admin fee.</li>
@@ -296,7 +296,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <ul>
 <li>All three Duluth pages, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000527/" rel="noopener noreferrer">N Berkeley Lake Rd</a>, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000528/" rel="noopener noreferrer">Peachtree Industrial Blvd</a> and <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/" rel="noopener noreferrer">Breckinridge Blvd</a>, say climate units typically stay between 55 and 80 degrees.</li>
 <li>On Dec 3, 2026, Web Rates at those three ran roughly 25% to 47% below the In Store price.</li>
-<li>Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your first rate isn’t guaranteed for the life of the rental. You can prepay up to 6 months, but rates can still rise. We found no notice period.</li>
+<li>Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your first rate isn’t guaranteed for the life of the rental. You can prepay up to 6 months, but rates can still rise. I found no notice period.</li>
 </ul>
 </div>
 </details>
@@ -318,7 +318,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <ul>
 <li>Its <a href="https://www.spaceshopselfstorage.com/faqs/" rel="noopener noreferrer">FAQ</a> says climate units are heated and cooled to about 60°F in winter and 80°F in summer, and to check with the local store.</li>
 <li>The hidden structured data on the FAQ and the <a href="https://www.spaceshopselfstorage.com/locations/georgia/duluth/space-shop-self-storage-duluth/" rel="noopener noreferrer">Duluth page</a> says 58 to 78 degrees instead. Ask the store which it holds.</li>
-<li>The Duluth page lists inside climate units and month-to-month leasing. We found no rate lock or notice period.</li>
+<li>The Duluth page lists inside climate units and month-to-month leasing. I found no rate lock or notice period.</li>
 </ul>
 </div>
 </details>
@@ -345,13 +345,13 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 </details>
 
 <details class="fold">
-<summary>How we checked</summary>
+<summary>How I checked</summary>
 <div class="fold-body">
 <ul>
 <li>Pages read on Dec 3, 2026 (America/New_York). This is not every storage facility near Duluth.</li>
 <li>U-Haul’s Duluth search listed no U-Haul storage store in Duluth itself, so U-Haul’s 12-month lock isn’t in this list.</li>
-<li>Some pages may be blocked to crawlers. CubeSmart returned HTTP 403 to a plain command-line request, so we read it through a standard web fetch. The three Extra Space Duluth pages loaded for our read, then returned HTTP 403 to our automated link check later the same night, as did its rate FAQ. CubeSmart’s FAQ also blocked that check. The other pages loaded normally.</li>
-<li>Policies for Public Storage, Extra Space, CubeSmart and Space Shop reuse notes we checked on Dec 1–2, 2026.</li>
+<li>Some pages may be blocked to crawlers. CubeSmart returned HTTP 403 to a plain command-line request, so I read it through a standard web fetch. The three Extra Space Duluth pages loaded for my read, then returned HTTP 403 to my automated link check later the same night, as did its rate FAQ. CubeSmart’s FAQ also blocked that check. The other pages loaded normally.</li>
+<li>Policies for Public Storage, Extra Space, CubeSmart and Space Shop reuse notes I checked on Dec 1–2, 2026.</li>
 <li>If a manager tells you something different from a page linked here, trust the lease in front of you.</li>
 </ul>
 </div>
@@ -370,9 +370,9 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <li>Public Storage, <a href="https://www.publicstorage.com/self-storage-ga-duluth/2417.html" rel="noopener noreferrer">2423 Pleasant Hill Rd, Duluth</a> (address, phone, climate units, RV and boat storage). Opened December 3, 2026.</li>
 <li>Public Storage, <a href="https://www.publicstorage.com/self-storage-ga-duluth/1730.html" rel="noopener noreferrer">4475 Satellite Blvd, Duluth</a> (address, phone, no climate units listed, car and boat or vehicle units). Opened December 3, 2026.</li>
 <li>Public Storage, <a href="https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases" rel="noopener noreferrer">How does pricing work?</a> (month-to-month, at least 30 days’ notice of rate changes). Checked December 1, 2026.</li>
-<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000527/" rel="noopener noreferrer">2801 N Berkeley Lake Rd NW</a> (address, phone, climate units, 55–80 degree typical range, web vs. in-store rate, vehicle units). Opened December 3, 2026; later blocked to our automated link check (HTTP 403).</li>
-<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000528/" rel="noopener noreferrer">1790 Peachtree Industrial Blvd</a> (address, phone, climate units, typical range, web vs. in-store rate, vehicle units). Opened December 3, 2026; later blocked to our automated link check (HTTP 403).</li>
-<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/" rel="noopener noreferrer">3357 Breckinridge Blvd</a> (address, phone, climate units, typical range, web vs. in-store rate, enclosed vehicle storage, RV parking). Opened December 3, 2026; later blocked to our automated link check (HTTP 403).</li>
+<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000527/" rel="noopener noreferrer">2801 N Berkeley Lake Rd NW</a> (address, phone, climate units, 55–80 degree typical range, web vs. in-store rate, vehicle units). Opened December 3, 2026; later blocked to my automated link check (HTTP 403).</li>
+<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000528/" rel="noopener noreferrer">1790 Peachtree Industrial Blvd</a> (address, phone, climate units, typical range, web vs. in-store rate, vehicle units). Opened December 3, 2026; later blocked to my automated link check (HTTP 403).</li>
+<li>Extra Space Storage, <a href="https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/" rel="noopener noreferrer">3357 Breckinridge Blvd</a> (address, phone, climate units, typical range, web vs. in-store rate, enclosed vehicle storage, RV parking). Opened December 3, 2026; later blocked to my automated link check (HTTP 403).</li>
 <li>Extra Space Storage, <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">Is My Price Guaranteed for As Long As I Rent?</a> (no lifetime rate guarantee, six-month prepay). Checked December 2, 2026, through a standard web fetch; blocked to automated link checks (HTTP 403).</li>
 <li>CubeSmart, <a href="https://www.cubesmart.com/georgia-self-storage/duluth-self-storage/2284.html" rel="noopener noreferrer">3494 Gwinnett Place Dr, Duluth</a> (address, phone, climate units, online vs. in-store price, month-to-month, admin fee and insurance). Blocked to a plain command-line request; read through a standard web fetch on December 3, 2026.</li>
 <li>CubeSmart, <a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">Self Storage FAQs</a> (55–80°F “reasonable efforts,” daily price changes, 30-day notice). Checked December 2, 2026, through a standard web fetch; blocked to automated link checks (HTTP 403).</li>

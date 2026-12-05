@@ -62,7 +62,7 @@ a:hover { color: var(--link-hover); }
 }
 
 
-/* External links: obvious, with a company logo when we have one. */
+/* External links: obvious, with a company logo when the site has one. */
 a.is-ext {
   color: var(--accent);
   font-weight: 700;

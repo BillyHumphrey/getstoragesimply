@@ -8,12 +8,12 @@ updated: 2026-12-02
 city: Snellville
 state: GA
 topic: climate-controlled
-cardNote: All eight Snellville facilities we checked list climate control. Only U-Haul locks the rent.
+cardNote: All eight Snellville facilities I checked list climate control. Only U-Haul locks the rent.
 tableCaption: Climate-controlled storage facilities in or near Snellville, Georgia.
 tableFold: true
 schemaAbout: Climate-controlled self-storage in Snellville, Georgia
 schemaListName: Climate-controlled storage facilities in Snellville, GA
-answer: "All eight Snellville facilities we checked list climate-controlled units. Published ranges run 55–85°F, Prime Storage publishes none, and only U-Haul locks your rent (12 months)."
+answer: "All eight Snellville facilities I checked list climate-controlled units. Published ranges run 55–85°F, Prime Storage publishes none, and only U-Haul locks your rent (12 months)."
 quickTake:
   - "<strong>Ranges differ.</strong> U-Haul says 65–85°F. CubeSmart and Extra Space say 55–80°F. Space Shop says about 60°F in winter, 80°F in summer."
   - "<strong>Climate control with drive-up doors:</strong> CubeSmart and Prime Storage on Centerville Hwy list both on the same unit."
@@ -57,14 +57,14 @@ glance:
       range: { tone: warn, mark: "~", text: "~60° / 80°F", note: "Winter / summer; confirm locally" }
       lock: { tone: bad, mark: "✗", text: "None found", note: "Notice not published" }
       vehicle: { tone: none, mark: "?", text: "Unconfirmed" }
-  footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means we looked and didn’t see one."
+  footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means I looked and didn’t see one."
 picker:
   title: How many months will you rent?
   ledgerTitle: Months of your rent locked, by company (Snellville)
   unit: months
   options: [3, 6, 12, 18, 24]
   default: 12
-  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means we found no lock, so the rent can change."
+  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means I found no lock, so the rent can change."
   checked: Dec 2, 2026
   rows:
     - { name: U-Haul, src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", covered: 12, note: "Base rent only. Then 30 days’ notice." }
@@ -73,7 +73,7 @@ picker:
     - { name: Prime Storage, src: "https://primestorage.com/autopay-terms-conditions/", covered: 0, note: "No lock found. Notice not published." }
     - { name: Space Shop, src: "https://www.spaceshopselfstorage.com/locations/georgia/snellville/space-shop-self-storage-centerville/", covered: 0, note: "No lock found. Notice not published." }
 homeStats:
-  - { value: "12", unit: months, label: "The only rent lock published by the five companies we checked in Snellville. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 2, 2026" }
+  - { value: "12", unit: months, label: "The only rent lock published by the five companies I checked in Snellville. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 2, 2026" }
   - { value: "90.1", unit: "°F", label: "July’s mean daily high at Atlanta’s airport, NOAA’s long-running station for the metro. A metal drive-up unit can run hotter.", src: "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013874&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&format=json", srcName: "NOAA 1991–2020 normals", date: "Dec 2, 2026" }
 related:
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check, one town north." }
@@ -158,7 +158,7 @@ facilities:
       detail: "Each listed unit showed a “Web Rate” about 44% below an “In Store” price. Same company-wide Extra Space FAQ policy as the Ronald Reagan Parkway row."
     vehicle:
       label: None available
-      detail: "The page describes enclosed drive-up vehicle units, but said no vehicle units were available when we checked."
+      detail: "The page describes enclosed drive-up vehicle units, but said no vehicle units were available when I checked."
   - name: Prime Storage — Snellville (Centerville Hwy)
     operator: prime-storage
     street: 3220 Centerville Hwy
@@ -213,7 +213,7 @@ facilities:
 
 ## What this means for you
 
-<p>If we were renting a climate unit around Snellville, here’s what we’d keep in mind.</p>
+<p>If I were renting a climate unit around Snellville, here’s what I’d keep in mind.</p>
 
 <ul class="tips">
 <li><strong>Ask for the range in writing.</strong> Three different promises are posted, and Prime posts none.</li>
@@ -225,7 +225,7 @@ facilities:
 
 <section class="next-step" aria-labelledby="questions-heading">
 <h2 id="questions-heading">Questions to ask before you sign</h2>
-<p class="next-step-sub">We’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
+<p class="next-step-sub">I’d take this list to the office. Get answers in writing if your stuff or your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Is this exact unit climate controlled?</strong> Ask to see it on the lease.</li>
 <li><strong>What temperature do you hold, and is it in the lease?</strong> “Typically” is not a promise.</li>
@@ -270,7 +270,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <div class="fold-body">
 <ul>
 <li>The <a href="https://www.extraspace.com/storage/facilities/us/georgia/snellville/1000001488/" rel="noopener noreferrer">Ronald Reagan Pkwy</a> page says climate units typically stay between 55°F and 80°F. On Dec 2, 2026, its Web Rate ran roughly 40% to 50% below the In Store price.</li>
-<li>Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your first rate isn’t guaranteed for the life of the rental. You can prepay up to 6 months, but rates can still rise. We found no notice period.</li>
+<li>Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your first rate isn’t guaranteed for the life of the rental. You can prepay up to 6 months, but rates can still rise. I found no notice period.</li>
 <li><a href="https://www.extraspace.com/storage/facilities/us/georgia/snellville/500895/" rel="noopener noreferrer">3942 US-78</a> lists first-floor indoor climate units with the same typical range. Vehicle units were described but none were available on Dec 2, 2026.</li>
 </ul>
 </div>
@@ -282,7 +282,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <ul>
 <li><a href="https://primestorage.com/locations/ga/snellville/GA12/" rel="noopener noreferrer">Centerville Hwy</a> lists indoor climate units, climate units with drive-up access, and outdoor parking for vehicles, boats and RVs.</li>
 <li><a href="https://primestorage.com/locations/ga/snellville/GA13/" rel="noopener noreferrer">Lenora Church Rd</a> is all indoor with an elevator. Every unit listed on Dec 2, 2026 was climate controlled.</li>
-<li>Both list month-to-month leases and a “Web Only Rate.” Prime’s <a href="https://primestorage.com/autopay-terms-conditions/" rel="noopener noreferrer">autopay terms</a> say monthly charges can change with rate increases. We found no lock or notice period.</li>
+<li>Both list month-to-month leases and a “Web Only Rate.” Prime’s <a href="https://primestorage.com/autopay-terms-conditions/" rel="noopener noreferrer">autopay terms</a> say monthly charges can change with rate increases. I found no lock or notice period.</li>
 </ul>
 </div>
 </details>
@@ -292,7 +292,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <div class="fold-body">
 <ul>
 <li>Its <a href="https://www.spaceshopselfstorage.com/faqs/" rel="noopener noreferrer">FAQ</a> says climate units are heated and cooled to about 60°F in winter and 80°F in summer, and to check with the local store.</li>
-<li>The <a href="https://www.spaceshopselfstorage.com/locations/georgia/snellville/space-shop-self-storage-centerville/" rel="noopener noreferrer">Snellville location</a> lists climate-controlled inside units and month-to-month leases. We found no rate lock or notice period.</li>
+<li>The <a href="https://www.spaceshopselfstorage.com/locations/georgia/snellville/space-shop-self-storage-centerville/" rel="noopener noreferrer">Snellville location</a> lists climate-controlled inside units and month-to-month leases. I found no rate lock or notice period.</li>
 </ul>
 </div>
 </details>
@@ -308,11 +308,11 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 </details>
 
 <details class="fold">
-<summary>How we checked</summary>
+<summary>How I checked</summary>
 <div class="fold-body">
 <ul>
-<li>Pages read on Dec 2, 2026 (America/New_York). This is not every storage facility near Snellville. We found no Public Storage location in Snellville itself.</li>
-<li>CubeSmart, Extra Space and Prime Storage returned HTTP 403 to a plain command-line request, so they may be blocked to crawlers. We read them through a standard web fetch instead. Prime’s FAQ stayed blocked, so we found no Prime notice period. U-Haul, Space Shop and NOAA loaded normally.</li>
+<li>Pages read on Dec 2, 2026 (America/New_York). This is not every storage facility near Snellville. I found no Public Storage location in Snellville itself.</li>
+<li>CubeSmart, Extra Space and Prime Storage returned HTTP 403 to a plain command-line request, so they may be blocked to crawlers. I read them through a standard web fetch instead. Prime’s FAQ stayed blocked, so I found no Prime notice period. U-Haul, Space Shop and NOAA loaded normally.</li>
 <li>If a manager tells you something different from a page linked here, trust the lease in front of you.</li>
 </ul>
 </div>

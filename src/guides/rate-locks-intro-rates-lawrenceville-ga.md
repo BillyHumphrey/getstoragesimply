@@ -57,7 +57,7 @@ facilities:
       detail: The facility’s structured data lists climate-controlled storage.
     ratePolicy:
       label: "Web-only offer; 30 days’ notice"
-      detail: "Each unit we checked showed a “Web Only Offer” price below a higher in-store rent, plus a first-month promotion where available. No rate lock found. Public Storage says rates may change with at least 30 days’ notice by email or mail."
+      detail: "Each unit I checked showed a “Web Only Offer” price below a higher in-store rent, plus a first-month promotion where available. No rate lock found. Public Storage says rates may change with at least 30 days’ notice by email or mail."
     vehicle:
       label: "Boat and RV listed"
       detail: The facility’s structured data lists boat storage and RV storage.
@@ -196,7 +196,7 @@ facilities:
     url: https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/
     climate:
       label: Unconfirmed
-      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. We did not open this facility’s own page.
+      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. I did not open this facility’s own page.
     ratePolicy:
       label: "Month-to-month; prepay option"
       detail: Same company-wide Extra Space FAQ policy as the Scenic Highway row.
@@ -212,7 +212,7 @@ facilities:
     url: https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/
     climate:
       label: Unconfirmed
-      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. We did not open this facility’s own page.
+      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. I did not open this facility’s own page.
     ratePolicy:
       label: "Month-to-month; prepay option"
       detail: Same company-wide Extra Space FAQ policy.
@@ -228,7 +228,7 @@ facilities:
     url: https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/
     climate:
       label: Unconfirmed
-      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory, tagged with a “Flash Sale.” We did not open this facility’s own page.
+      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory, tagged with a “Flash Sale.” I did not open this facility’s own page.
     ratePolicy:
       label: "Month-to-month; prepay option"
       detail: Same company-wide Extra Space FAQ policy.
@@ -244,7 +244,7 @@ facilities:
     url: https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/
     climate:
       label: Unconfirmed
-      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. We did not open this facility’s own page.
+      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. I did not open this facility’s own page.
     ratePolicy:
       label: "Month-to-month; prepay option"
       detail: Same company-wide Extra Space FAQ policy.
@@ -260,7 +260,7 @@ facilities:
     url: https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/id/climate-controlled-storage/
     climate:
       label: Unconfirmed
-      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. We did not open this facility’s own page.
+      detail: Appears in Extra Space’s Lawrenceville climate-controlled directory. I did not open this facility’s own page.
     ratePolicy:
       label: "Month-to-month; prepay option"
       detail: Same company-wide Extra Space FAQ policy.
@@ -280,7 +280,7 @@ picker:
   unit: months
   options: [3, 6, 12, 18, 24]
   default: 12
-  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means we found no lock, so the rent can change."
+  legend: "Bar = months of your stay that a company publishes a rate lock for. Empty means I found no lock, so the rent can change."
   checked: Dec 1, 2026
   rows:
     - { name: U-Haul, src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", covered: 12, note: "Base rent only. Then 30 days’ notice." }
@@ -290,7 +290,7 @@ picker:
     - { name: Space Shop, src: "https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/", covered: 0, note: "No lock. Notice not published." }
     - { name: Mini Storage Depot, src: "https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/", covered: 0, note: "No lock. Notice not published." }
 homeStats:
-  - { value: "12", unit: months, label: "The only rate lock published by the six Lawrenceville companies we checked. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 1, 2026" }
+  - { value: "12", unit: months, label: "The only rate lock published by the six Lawrenceville companies I checked. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 1, 2026" }
   - { value: "30", unit: days, label: "Notice Public Storage says it gives before a rent change. CubeSmart says 30 days too. Three other companies publish none.", src: "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases", srcName: "Public Storage pricing FAQ", date: "Dec 1, 2026" }
 related:
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
@@ -333,12 +333,12 @@ glance:
       notice: { tone: none, mark: "?", text: "Not published" }
       gap: { tone: none, mark: "?", text: "Not stated", note: "Up to 50% off select units" }
       fee: { tone: none, mark: "?", text: "Amount not listed", note: "Promo doesn’t cover it" }
-  footnote: "Not a price list. We compare how pricing works, not dollar amounts. “None found” means we looked and didn’t see one."
+  footnote: "Not a price list. I compare how pricing works, not dollar amounts. “None found” means I looked and didn’t see one."
 ---
 
 ## What this means for you
 
-<p>If we were renting around Lawrenceville, this is what we’d keep in mind.</p>
+<p>If I were renting around Lawrenceville, this is what I’d keep in mind.</p>
 
 <ul class="tips">
 <li><strong>Ask which price goes in the lease.</strong> The online price and the in-store price can differ for the same unit.</li>
@@ -349,10 +349,10 @@ glance:
 
 <section class="next-step" aria-labelledby="questions-heading">
 <h2 id="questions-heading">Questions to ask before you sign</h2>
-<p class="next-step-sub">If we were renting, we’d take this list to the office. Get the answers in writing if your budget depends on them.</p>
+<p class="next-step-sub">If I were renting, I’d take this list to the office. Get the answers in writing if your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Is this the online, web-only or promo price?</strong> Ask which price the lease will show as monthly rent.</li>
-<li><strong>Does the online price expire?</strong> None of the pages we read said how long it lasts.</li>
+<li><strong>Does the online price expire?</strong> None of the pages I read said how long it lasts.</li>
 <li><strong>When can my rent first go up?</strong> U-Haul: after month 12. Others: ask.</li>
 <li><strong>How will you tell me?</strong> Public Storage: email or mail. CubeSmart: mail or certified email. U-Haul: email and letter. Keep your contact info current.</li>
 <li><strong>What is my full move-in total?</strong> Include the admin fee and insurance.</li>
@@ -385,7 +385,7 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 <div class="fold-body">
 <ul>
 <li>Month to month. Rates may change with market demand, with at least 30 days’ notice by email or mail (<a href="https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases" rel="noopener noreferrer">pricing FAQ</a>).</li>
-<li>On Dec 1, 2026, four of five Lawrenceville pages showed a “Web Only Offer” below the in-store rent. Pleasant Hill Road showed the same figure both ways. We found no statement that the web price is guaranteed for 12 months.</li>
+<li>On Dec 1, 2026, four of five Lawrenceville pages showed a “Web Only Offer” below the in-store rent. Pleasant Hill Road showed the same figure both ways. I found no statement that the web price is guaranteed for 12 months.</li>
 <li>All five pages mentioned a first-month promotion “where available” and a one-time $29 admin fee on new rentals (checked Dec 1, 2026).</li>
 <li><a href="https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html" rel="noopener noreferrer">Terms</a>: promotions are for new customers only and not available on transfers or additional spaces. A reservation guarantees the price, not a particular unit.</li>
 </ul>
@@ -399,7 +399,7 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 <li>Month to month. Prices can change daily. A no-commitment reservation guarantees the website price. Rate changes come with 30 days’ notice by mail or certified email (<a href="https://www.cubesmart.com/about-us/frequently-asked-questions/" rel="noopener noreferrer">FAQ</a>).</li>
 <li>First month free waives rent only. The admin fee and insurance or protection plan still apply.</li>
 <li>At <a href="https://www.cubesmart.com/georgia-self-storage/lawrenceville-self-storage/2281.html" rel="noopener noreferrer">814 Buford Dr</a> on Dec 1, 2026, each listed unit showed an online price 40% below a stated in-store price, with a first- or second-month-free offer.</li>
-<li>Unconfirmed: the † next to online prices has a footnote we couldn’t read, so we can’t say what conditions it sets.</li>
+<li>Unconfirmed: the † next to online prices has a footnote I couldn’t read, so I can’t say what conditions it sets.</li>
 </ul>
 </div>
 </details>
@@ -410,9 +410,9 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 <ul>
 <li>Month to month. Its <a href="https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/" rel="noopener noreferrer">FAQ</a> says your original rate is not guaranteed for the life of the rental.</li>
 <li>Prepaying up to 6 months is offered to lock the monthly rate, but the FAQ adds that rates can still rise. Ask what a prepayment protects.</li>
-<li>The FAQ says prices often rise in busy seasons, especially summer, and that admin charges and insurance affect the monthly total. We found no notice period.</li>
-<li>At <a href="https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/" rel="noopener noreferrer">840 Scenic Hwy</a> on Dec 1, 2026, the Web Rate was about 40–43% below the In Store price in each case we compared.</li>
-<li>Unconfirmed: five other Extra Space addresses are from its directory listing only. We didn’t open their pages.</li>
+<li>The FAQ says prices often rise in busy seasons, especially summer, and that admin charges and insurance affect the monthly total. I found no notice period.</li>
+<li>At <a href="https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/" rel="noopener noreferrer">840 Scenic Hwy</a> on Dec 1, 2026, the Web Rate was about 40–43% below the In Store price in each case I compared.</li>
+<li>Unconfirmed: five other Extra Space addresses are from its directory listing only. I didn’t open their pages.</li>
 </ul>
 </div>
 </details>
@@ -423,7 +423,7 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 <ul>
 <li>Month-to-month leases at its <a href="https://www.spaceshopselfstorage.com/locations/georgia/lawrenceville/space-shop-self-storage-lawrenceville/" rel="noopener noreferrer">Lawrenceville location</a>.</li>
 <li>On Dec 1, 2026, each unit showed a “Web Rate” about 20% below a “starting at” figure. Many offered a choice of promotions: first full month free, or 50% off three full months.</li>
-<li>We found no rate lock, no notice period, and no word on how long the web rate lasts.</li>
+<li>I found no rate lock, no notice period, and no word on how long the web rate lasts.</li>
 </ul>
 </div>
 </details>
@@ -434,18 +434,18 @@ Open any section. Every fact below comes from the operator’s own pages, checke
 <ul>
 <li>Month-to-month rentals at <a href="https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/" rel="noopener noreferrer">4025 Sugarloaf Pkwy</a>. On Dec 1, 2026 it advertised up to 50% off select units.</li>
 <li>Its terms say intro pricing and specials can change, are for new customers only, and don’t cover protection plans, admin fees or other fees.</li>
-<li>We found no rate lock or notice period.</li>
+<li>I found no rate lock or notice period.</li>
 </ul>
 </div>
 </details>
 
 <details class="fold">
-<summary>How we checked</summary>
+<summary>How I checked</summary>
 <div class="fold-body">
 <ul>
 <li>Pages read on Dec 1, 2026 (America/New_York). This is not every facility in Gwinnett County.</li>
 <li>CubeSmart and Extra Space returned HTTP 403 to a plain command-line request, then loaded through a standard web fetch. Public Storage, U-Haul, Space Shop and Mini Storage Depot loaded normally.</li>
-<li>If a manager tells you something different from a policy page linked here, believe the lease in front of you. We’ll update this page when we can verify the change.</li>
+<li>If a manager tells you something different from a policy page linked here, believe the lease in front of you. I’ll update this page when I can verify the change.</li>
 </ul>
 </div>
 </details>

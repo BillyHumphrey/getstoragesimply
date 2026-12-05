@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 permalink: /
 title: Get Storage Simply
-description: Will your storage rent go up after you move in? We checked so you don’t have to. Dated, sourced facts on rate locks, notice periods and online prices for self-storage in Atlanta and Gwinnett County.
+description: Will your storage rent go up after you move in? I checked so you don’t have to. Dated, sourced facts on rate locks, notice periods and online prices for self-storage in Atlanta and Gwinnett County.
 ---
 {% set panel = collections.guides | firstWithPicker %}
 {% set p = panel.data.picker if panel else null %}
@@ -10,16 +10,16 @@ description: Will your storage rent go up after you move in? We checked so you d
   <div class="hero-copy">
     <p class="dateline">Atlanta &amp; Gwinnett</p>
     <h1>Will your storage rent go up after you move in?</h1>
-    <p class="lede">We’re Gwinnett neighbors, and we checked so you don’t have to. We read each company’s own pages and write down its rate lock, its notice before a raise, and what the online price really is. Every line has a source and a date.</p>
+    <p class="lede">I live in Gwinnett. I’m your neighbor. I checked so you don’t have to. I read each company’s own pages and write down its rate lock, its notice before a raise, and what the online price really is. Every line has a source and a date.</p>
     <div class="btn-row">
       {% if panel %}<a class="btn" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn" href="/guides/">Read the guides</a>{% endif %}
-      <a class="btn btn-secondary" href="/about/">How we put this together</a>
+      <a class="btn btn-secondary" href="/about/">How I put this together</a>
     </div>
   </div>
 
   {% if p %}
   <figure class="ledger" aria-labelledby="ledger-title">
-    <p class="ledger-eyebrow">What we found · {{ panel.data.city }}, {{ panel.data.state }}</p>
+    <p class="ledger-eyebrow">What I found · {{ panel.data.city }}, {{ panel.data.state }}</p>
     <h2 class="ledger-title" id="ledger-title">{{ p.ledgerTitle or p.title }}</h2>
     <ol class="ledger-rows">
       {%- for row in p.rows %}
@@ -31,7 +31,7 @@ description: Will your storage rent go up after you move in? We checked so you d
       {%- endfor %}
     </ol>
     <figcaption class="ledger-foot">
-      Each name links to the company’s own page. We checked {{ p.checked }}.
+      Each name links to the company’s own page. I checked {{ p.checked }}.
       <a href="{{ panel.url }}">Try it for your stay →</a>
     </figcaption>
   </figure>
@@ -54,7 +54,7 @@ description: Will your storage rent go up after you move in? We checked so you d
 {% endif %}
 
 <section class="section" aria-labelledby="latest-heading">
-  <h2 class="section-title" id="latest-heading">Guides for our neighbors</h2>
+  <h2 class="section-title" id="latest-heading">Guides for my neighbors</h2>
   <div class="pick-grid">
     {%- for guide in collections.guides | head(3) %}
     <a class="pick" href="{{ guide.url }}">
@@ -70,12 +70,12 @@ description: Will your storage rent go up after you move in? We checked so you d
 
 <section class="trust" aria-labelledby="trust-heading">
   <div class="wrap">
-    <h2 class="section-title" id="trust-heading">We show our work</h2>
+    <h2 class="section-title" id="trust-heading">I show my work</h2>
     <div class="trust-grid">
       <div><h3>Sourced</h3><p>Each fact links to the company’s own page.</p></div>
-      <div><h3>Dated</h3><p>We write the day we checked it. Facts go stale, so we say so.</p></div>
-      <div><h3>Honest about gaps</h3><p>If a company doesn’t publish something, we write “not published.” We don’t guess.</p></div>
+      <div><h3>Dated</h3><p>I write the day I checked it. Facts go stale, so I say so.</p></div>
+      <div><h3>Honest about gaps</h3><p>If a company doesn’t publish something, I write “not published.” I don’t guess.</p></div>
     </div>
-    <p class="trust-links"><a href="/about/">About</a> · <a href="/disclosure/">Disclosure</a> · <a href="/contact/">Tell us if we missed something</a></p>
+    <p class="trust-links"><a href="/about/">About</a> · <a href="/disclosure/">Disclosure</a> · <a href="/contact/">Tell me if I missed something</a></p>
   </div>
 </section>

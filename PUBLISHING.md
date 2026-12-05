@@ -73,7 +73,7 @@ For a city page, build the facility list this way:
 
 Rules for facts:
 - No dollar amounts unless a page you opened shows the amount, and then it must be named with its source and the date in the same paragraph (for example: "Public Storage's page, opened December 3, 2026, listed a one-time $29 admin fee."). Advertised monthly rents move daily and are usually introductory. Default to no rent numbers, as the Lawrenceville guide does.
-- If a page blocked you (HTTP 403, a captcha, a blank shell), try `curl -sL -A 'Mozilla/5.0'` once. If it still fails, do not guess. Either leave the fact out, or say plainly on the page that the page was blocked to our crawler and what you could and could not confirm, as the Lawrenceville guide does for Extra Space.
+- If a page blocked you (HTTP 403, a captcha, a blank shell), try `curl -sL -A 'Mozilla/5.0'` once. If it still fails, do not guess. Either leave the fact out, or say plainly on the page that the page was blocked to my crawler and what you could and could not confirm, as the Lawrenceville guide does for Extra Space.
 - Distance, climate, and weather facts come from official sources (NOAA NCEI normals, etc.), cited with the retrieval date.
 - Never copy sentences from operator pages. Paraphrase, and keep any quote under 15 words, in quotation marks, with its link.
 
@@ -90,7 +90,7 @@ Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a go
 3. **At-a-glance comparison.** `glance:` is a short table by operator (or by facility or option) with 3 to 4 columns that answer the reader's real question. Each cell has `tone` (`good`, `warn`, `bad`, `none`), a `mark` (✓ ✗ ↓ $ ? =), short `text`, and an optional short `note`. Always give a mark and words, never color alone. Put an as-of date in any cell that has a dollar amount. The partial turns into stacked cards on phones. Use `src:` to link each row to its source page.
 4. **"What this means for you."** 3 to 5 one-line tips under the comparison.
 5. **Next step, not a sales pitch.** A `<section class="next-step">` with a checklist (`<ul class="checklist">`) such as "Questions to ask before you sign". 5 to 8 items, each one line. Do not use `<aside>` for it (the checker reads only up to the first `<aside>`).
-6. **Collapse the detail.** Put the facility table (`tableFold: true` in front matter), per-operator policy notes, "How we checked", and Sources inside `<details class="fold"><summary>…</summary><div class="fold-body">…</div></details>`. Write these blocks as raw HTML with no blank lines inside, so Markdown does not break them. Keep `## Sources` as a visible heading with the "Sources were checked on <Month D, YYYY>." line, then the numbered list inside a fold.
+6. **Collapse the detail.** Put the facility table (`tableFold: true` in front matter), per-operator policy notes, "How I checked", and Sources inside `<details class="fold"><summary>…</summary><div class="fold-body">…</div></details>`. Write these blocks as raw HTML with no blank lines inside, so Markdown does not break them. Keep `## Sources` as a visible heading with the "Sources were checked on <Month D, YYYY>." line, then the numbered list inside a fold.
 7. **Word budget: about 600 to 900 visible words**, not counting collapsed sections. Short sentences, plain words, bullets over paragraphs, no paragraph over about 60 words. `check-page.mjs` prints the count and warns above 900.
 8. **Keep it honest.** Every fact stays sourced and dated. Keep "Unconfirmed", "Not found" and "Not published" labels, but keep them to a few words, with the longer explanation inside a fold. "None found" means you looked and did not see one.
 9. **Show it, with a picker when the data allows.** Borrowed from the example niche sites (see `/workspace/storage-site-notes/example-sites-style.md`): they let the reader pick their situation and show the result as bars, each with its own source and date. Here that is `picker:` in front matter, rendered as "How many months will you rent?" with one bar per operator. Add a picker only when every bar value comes from a source you opened. Good fits: months of rent a published lock covers; months of a promo that applies; days of notice. Never use a picker for dollar amounts you did not source, never estimate a bar, and use `covered: 0` plus the note "No lock found" or "Not published" when the page says nothing. If a page has no honest numeric comparison, skip the picker. Never invent one to fill the slot.
@@ -98,11 +98,11 @@ Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a go
 11. **Every number carries its own source.** Link the operator name to its own page (`src`), and write the check date near the data. Never use a directory site as the source of a policy.
 12. **Keep gaps visible.** "Not published" and "No lock found" rows stay in the list, dimmed. Do not hide them.
 13. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
-14. **Voice.** Write as Gwinnett neighbors helping neighbors, not as a brand or a reviewer. Use first person plural (“we”, “our neighbors”) and second person (“you”). Keep it warm, local, and short: “we checked so you don’t have to,” “if we were renting, we’d ask…,” and name Gwinnett and the city. Never slick. Never invent personal stories or claims like “we’ve rented here” or “we visited.” Never name the site’s owner, or mention a church, job, or other personal detail. Keep every sourced fact, number, date, and source untouched. Aim for the feel of a helpful local newsletter: short spoken sentences and a direct address to the reader. Do not copy wording from any other publication.
+14. **Voice.** Write as a Gwinnett neighbor helping neighbors, not as a brand or a reviewer. Use first person singular (“I”, “my”) and second person (“you”). Keep it warm, local, and short: “I live in Gwinnett. I’m your neighbor. I checked so you don’t have to,” “if I were renting, I’d ask…,” and name Gwinnett and the city. Never slick. Never invent personal stories or claims like “I’ve rented here” or “I visited.” Never name the site’s owner, or mention a church, job, photo, or other personal detail. Keep the owner anonymous. The site author in schema stays the organization “Get Storage Simply.” Keep every sourced fact, number, date, and source untouched. Aim for the feel of a helpful local newsletter: short spoken sentences and a direct address to the reader. Do not copy wording from any other publication.
 
 #### Company logos and external links
 
-Every link to another site should be obvious: bold, underlined, in the accent color, with a small ↗ mark and a visible focus state. The `externalLinks` transform in `eleventy.config.js` adds the `is-ext` class and, when we have a logo for that domain, a 20px company icon.
+Every link to another site should be obvious: bold, underlined, in the accent color, with a small ↗ mark and a visible focus state. The `externalLinks` transform in `eleventy.config.js` adds the `is-ext` class and, when the site has a logo for that domain, a 20px company icon.
 
 Logos live in `src/assets/logos/` and are mapped by domain in `src/_data/logos.json`. Lookups fall back from a subdomain (for example `help.publicstorage.com`) to the parent domain. Do not hotlink favicons.
 
@@ -145,7 +145,7 @@ picker:                             # optional, see Page style 9. Powers the bar
   unit: months
   options: [3, 6, 12, 18, 24]
   default: 12
-  legend: "Bar = months a company publishes a lock for. Empty means we found no lock."
+  legend: "Bar = months a company publishes a lock for. Empty means I found no lock."
   checked: Dec 3, 2026
   rows:                             # one per operator, same order as glance
     - { name: U-Haul, src: "https://...", covered: 12, note: "Base rent only. Then 30 days' notice." }
@@ -165,7 +165,7 @@ facilities:                         # omit for explainers with no facility table
     climate:    { label: Yes | No | Unconfirmed, detail: what the page says }
     ratePolicy: { label: ..., detail: ... }
     vehicle:    { label: ..., detail: ... }
-    noteLabel: Optional pill, for example "Page blocked to our crawler"
+    noteLabel: Optional pill, for example "Page blocked to my crawler"
 ---
 ```
 
@@ -174,7 +174,7 @@ Do not set `layout`; the guide layout comes from `src/guides/guides.11tydata.js`
 **Body** (about 600 to 900 visible words, plain, specific, no hype). The layout renders the answer box and the glance table before the body. Then, in this order:
 1. `## What this means for you`: a `<ul class="tips">` of 3 to 5 one-liners.
 2. The "Questions to ask before you sign" `<section class="next-step">` with its checklist (see Page style).
-3. `## The details` with one line saying the facts come from the operators' own pages, checked <Month D, YYYY>. Then `{% include "partials/facility-table.njk" %}` for city pages (it collapses when `tableFold: true`), then one `<details class="fold">` per operator with 2 to 5 short bullets and links, then a "How we checked" fold for blocked or unconfirmed sources (say "blocked to crawlers" here if a link returned 403).
+3. `## The details` with one line saying the facts come from the operators' own pages, checked <Month D, YYYY>. Then `{% include "partials/facility-table.njk" %}` for city pages (it collapses when `tableFold: true`), then one `<details class="fold">` per operator with 2 to 5 short bullets and links, then a "How I checked" fold for blocked or unconfirmed sources (say "blocked to crawlers" here if a link returned 403).
 4. `## Sources`: the line "Sources were checked on <Month D, YYYY>.", then a fold holding a numbered list, every item a link that says what it was used for. Do not write a "Related:" line. Use `related:` in front matter; the layout renders it as "Keep reading" cards after the page.
 
 Explainers with no facility table can skip `facilities` and `tableFold` but still need `answer`, `quickTake`, a visual (a `glance` table, or a short checklist or step list) and folds for detail.

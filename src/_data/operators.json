@@ -76,9 +76,9 @@
   "extra-space": {
     "name": "Extra Space Storage",
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
-    "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. We did not find a published notice period.",
+    "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. I did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. We read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. We did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to our crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
@@ -215,7 +215,7 @@
   "space-shop": {
     "name": "Space Shop Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
-    "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. We did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
+    "rateIncrease": "The Lawrenceville location page advertises month-to-month leases. I did not find a published statement on how much notice Space Shop gives before a rate increase. Ask before you sign.",
     "climateNote": "Space Shop's company FAQ says climate-controlled units are typically heated and cooled to around 60\u00b0F in winter and 80\u00b0F in summer, and tells customers to check with the local facility for details. The Lilburn location page's FAQ, opened December 4, 2026, gives a different typical range: 58\u00b0F to 78\u00b0F. On December 3, 2026, the FAQ page's visible text still said about 60\u00b0F in winter and 80\u00b0F in summer, while the structured data behind that FAQ and the Duluth location page said typically 58\u00b0F to 78\u00b0F. Ask the store which applies.",
     "sources": [
       {
@@ -244,7 +244,7 @@
         "accessed": "2026-12-03"
       }
     ],
-    "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. We found no published terms for how long those prices last."
+    "promoNote": "The Lawrenceville location page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'starting at' figure for each unit, with promotions such as the first full month free or 50% off three full months on some units. I found no published terms for how long those prices last."
   },
   "mini-storage-depot": {
     "name": "Mini Storage Depot",
@@ -263,7 +263,7 @@
   "prime-storage": {
     "name": "Prime Storage",
     "rateLock": "No publicly advertised rate lock found as of December 2, 2026.",
-    "rateIncrease": "The Snellville location pages advertise month-to-month leases. Prime Storage's autopay terms say monthly charges may vary with changes to the rental agreement, including rate increases. We did not find a published notice period; the company FAQ page returned HTTP 403 to both our command-line request and our web fetch on December 2, 2026.",
+    "rateIncrease": "The Snellville location pages advertise month-to-month leases. Prime Storage's autopay terms say monthly charges may vary with changes to the rental agreement, including rate increases. I did not find a published notice period; the company FAQ page returned HTTP 403 to both my command-line request and my web fetch on December 2, 2026.",
     "climateNote": "Both Snellville location pages list climate-controlled units. Neither publishes a temperature range.",
     "sources": [
       {
@@ -293,8 +293,8 @@
   "usa-storage-centers": {
     "name": "USA Storage Centers",
     "rateLock": "No rate lock found as of December 4, 2026. The Lilburn (Killian Hill) page offers month-to-month rentals; the company's terms say it can change or discontinue discounts at any time without notice.",
-    "rateIncrease": "We did not find a published notice period for rent increases on the Lilburn page, the FAQs, or the terms and conditions. Ask before you sign.",
-    "climateNote": "The company says it offers indoor climate-controlled units, but the Lilburn page's unit list did not load for us on December 4, 2026, so climate units at that location are unconfirmed.",
+    "rateIncrease": "I did not find a published notice period for rent increases on the Lilburn page, the FAQs, or the terms and conditions. Ask before you sign.",
+    "climateNote": "The company says it offers indoor climate-controlled units, but the Lilburn page's unit list did not load for me on December 4, 2026, so climate units at that location are unconfirmed.",
     "sources": [
       {
         "title": "USA Storage Centers \u2014 Killian Hill, 4139 Five Forks Trickum Rd SW, Lilburn",
@@ -316,7 +316,7 @@
   "compass": {
     "name": "Compass Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
-    "rateIncrease": "Compass's FAQ says each lease is month-to-month. Its website terms say online pricing, introductory rates and other offers are subject to change, and that pricing is not guaranteed until the rental is completed and accepted. We did not find a published notice period for rent increases.",
+    "rateIncrease": "Compass's FAQ says each lease is month-to-month. Its website terms say online pricing, introductory rates and other offers are subject to change, and that pricing is not guaranteed until the rental is completed and accepted. I did not find a published notice period for rent increases.",
     "climateNote": "The Duluth (Sullivan Drive) page lists climate-controlled units. Neither that page nor the company FAQ publishes a temperature range.",
     "sources": [
       {
@@ -339,7 +339,7 @@
   "devon": {
     "name": "Devon Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
-    "rateIncrease": "The Duluth page says rentals are month-to-month only, with a 30-day minimum and three days' notice to move out. Its promotion terms say discounts apply only to monthly rent, not to taxes, admin fees or insurance. We did not find a published notice period for rent increases.",
+    "rateIncrease": "The Duluth page says rentals are month-to-month only, with a 30-day minimum and three days' notice to move out. Its promotion terms say discounts apply only to monthly rent, not to taxes, admin fees or insurance. I did not find a published notice period for rent increases.",
     "climateNote": "Climate control is not in the Duluth (3280 Peachtree Industrial Blvd) location's feature list as of December 3, 2026. It appears only as a site-wide storage type in the footer.",
     "sources": [
       {

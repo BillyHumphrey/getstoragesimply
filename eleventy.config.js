@@ -92,7 +92,7 @@ export default function (eleventyConfig) {
   );
 
 
-  // Mark links to other sites and attach a company logo when we have one
+  // Mark links to other sites and attach a company logo when the site has one
   // for that domain (see src/_data/logos.json). Nightly pages pick this up
   // automatically; do not hotlink favicons.
   const logos = JSON.parse(

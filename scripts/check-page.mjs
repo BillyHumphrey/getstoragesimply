@@ -126,6 +126,20 @@ for (const b of blocks) {
   if (!/<details/.test(article)) warn("no collapsible <details> sections: move long detail and sources into folds");
   const longParas = (prose.match(/<p>[\s\S]*?<\/p>/g) || []).filter((p) => words(p) > 70);
   if (longParas.length) warn(`${longParas.length} paragraph(s) over 70 words. Split them or turn them into bullets.`);
+
+  // Voice: first person singular (“I”, “my”). Warn on leftover we/our in visible copy.
+  // Ignore URLs and quoted phrases (company language or example wording).
+  const voiceSrc = article.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/https?:\/\/[^\s"'<>]+/g, " ").replace(/href="[^"]*"/g, " ")
+    .replace(/[“"][^”"]*[”"]/g, " ");
+  const voiceText = voiceSrc.replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ");
+  const voiceHits = [];
+  for (const m of voiceText.matchAll(/\b(we|our|ours|us)\b/gi)) {
+    if (m[0] === "US") continue; // highway and country codes, e.g. US-78
+    const snippet = voiceText.slice(Math.max(0, m.index - 48), m.index + m[0].length + 48).replace(/\s+/g, " ").trim();
+    voiceHits.push(`“${m[0]}” in “${snippet}”`);
+  }
+  if (voiceHits.length) warn(`first-person voice: found we/our/us in visible copy (quotes from company pages are ignored). Use I/my, keep the owner anonymous: ${voiceHits.slice(0, 6).join("; ")}${voiceHits.length > 6 ? ` (+${voiceHits.length - 6} more)` : ""}`);
 }
 
 // 6. Discoverability
