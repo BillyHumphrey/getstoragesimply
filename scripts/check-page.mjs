@@ -136,6 +136,8 @@ for (const b of blocks) {
   const voiceHits = [];
   for (const m of voiceText.matchAll(/\b(we|our|ours|us)\b/gi)) {
     if (m[0] === "US") continue; // highway and country codes, e.g. US-78
+    // Billy’s homepage wording: “help our community make informed decisions…”
+    if (m[0].toLowerCase() === "our" && /our community/i.test(voiceText.slice(Math.max(0, m.index - 4), m.index + 16))) continue;
     const snippet = voiceText.slice(Math.max(0, m.index - 48), m.index + m[0].length + 48).replace(/\s+/g, " ").trim();
     voiceHits.push(`“${m[0]}” in “${snippet}”`);
   }

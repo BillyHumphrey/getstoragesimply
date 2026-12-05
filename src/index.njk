@@ -6,11 +6,15 @@ description: Will your storage rent go up after you move in? I checked so you do
 ---
 {% set panel = collections.guides | firstWithPicker %}
 {% set p = panel.data.picker if panel else null %}
-<section class="hero hero-split">
+<section class="hero hero-intro">
   <div class="hero-copy">
     <p class="dateline">Atlanta &amp; Gwinnett</p>
     <h1>Will your storage rent go up after you move in?</h1>
-    <p class="lede">I live in Gwinnett. I’m your neighbor. I checked so you don’t have to. I read each company’s own pages and write down its rate lock, its notice before a raise, and what the online price really is. Every line has a source and a date.</p>
+    <div class="lede lede-story">
+      <p><strong>Hey neighbor!</strong> I live right here in Gwinnett County and just like you, I wanted to know that the price I’m quoted for storage is the price I can actually count on. One of the biggest frustrations people have with renting storage units is finding what seems like a great deal, only to discover a few months later that your monthly rate has increased—sometimes substantially and with very little warning.</p>
+      <p>That’s why I created this website. I want to take the guesswork out of renting a storage unit and help our community make informed decisions that save money over the long run. I’ve done the homework so you don’t have to. I review each storage company’s published pricing, their rate-lock policies, promotional offers, and advance notice requirements for price increases. Every piece of information I publish includes a source and a date, so you can verify it for yourself.</p>
+      <p>My goal is simple: to help you find the best storage unit at the best possible price, understand exactly what you’re signing up for, and lock in your rate for as long as possible. You deserve to know what you’re getting before you hand over your hard-earned money. I believe good information makes for better decisions, and I want this website to be a resource you and your neighbors can trust.</p>
+    </div>
     <div class="btn-row">
       {% if panel %}<a class="btn" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn" href="/guides/">Read the guides</a>{% endif %}
       <a class="btn btn-secondary" href="/about/">How I put this together</a>

@@ -1109,3 +1109,22 @@ h1, h2, h3, .pick-title, .related-list strong, .answer-box .answer { text-wrap: 
 /* Folds: same width as every other block, same hover. */
 .fold > summary:hover { background: var(--paper-deep); }
 .fold > summary:focus-visible { outline-offset: -3px; }
+
+
+/* Homepage intro: Billy’s three paragraphs, stacked above the ledger card. */
+.hero-intro { margin-top: 0.5rem; display: grid; gap: 2rem; }
+.hero-intro .lede-story {
+  max-width: 65ch;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 1.15rem 0 0;
+}
+.hero-intro .lede-story p { margin: 0 0 1.05rem; }
+.hero-intro .lede-story p:last-child { margin-bottom: 0; }
+.hero-intro .lede-story strong { color: var(--ink); font-weight: 700; }
+.hero-intro .btn-row { margin-top: 1.35rem; }
+.hero-intro .ledger { max-width: 40rem; }
+@media (max-width: 559px) {
+  .hero-intro .lede-story { font-size: 1.04rem; line-height: 1.6; }
+}
