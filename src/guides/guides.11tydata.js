@@ -43,12 +43,24 @@ export default {
           description: data.description,
           datePublished: dateOnly(data.published) || checked,
           dateModified: checked,
-          author: { "@type": "Organization", name: data.site.author },
-          publisher: { "@type": "Organization", name: data.site.name },
-          mainEntityOfPage: url,
+          author: { "@id": `${data.site.url}/#organization` },
+          publisher: { "@id": `${data.site.url}/#organization` },
+          image: `${data.site.url}/assets/img/share.png`,
+          inLanguage: "en",
+          isPartOf: { "@id": `${data.site.url}/#website` },
+          mainEntityOfPage: { "@type": "WebPage", "@id": url },
+          url,
           about: data.schemaAbout || (place ? `Self-storage in ${place}` : "Self-storage in Atlanta and Gwinnett County, Georgia"),
         },
       ];
+      graph.push({
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${data.site.url}/` },
+          { "@type": "ListItem", position: 2, name: "Guides", item: `${data.site.url}/guides/` },
+          { "@type": "ListItem", position: 3, name: data.title, item: url },
+        ],
+      });
       if (facilities.length) {
         graph.push({
           "@type": "ItemList",

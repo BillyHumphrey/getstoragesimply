@@ -3,7 +3,8 @@ permalink: /guides/climate-controlled-storage-suwanee-ga/
 title: Climate-controlled storage in Suwanee, GA
 kicker: Suwanee · Gwinnett County
 dek: Which Suwanee storage places list climate-controlled units, what temperature they post, and whether anyone will hold your rent steady.
-description: A dated guide to climate-controlled self-storage in Suwanee, Georgia — covering Public Storage, CubeSmart, Go Store It, and Extra Space — with which sites list climate units, posted temperature ranges, rent-increase notice, and vehicle storage. Updated December 5, 2026.
+description: Eight of 9 Suwanee, GA storage facilities list climate-controlled units. See posted temperatures and who will hold your rent. Checked Dec 5, 2026.
+published: 2026-12-05
 updated: 2026-12-05
 city: Suwanee
 state: GA
@@ -58,6 +59,7 @@ homeStats:
 related:
   - { title: "Climate-controlled storage in Duluth", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check, just down Peachtree Industrial." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check for Lawrenceville." }
 facilities:
   - name: Public Storage — Old Peachtree Rd NE
     operator: public-storage

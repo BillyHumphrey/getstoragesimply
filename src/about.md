@@ -4,7 +4,7 @@ permalink: /about/
 title: About Get Storage Simply
 kicker: About
 dek: I live in Gwinnett. I’m your neighbor.
-description: Get Storage Simply is an independent self-storage guide I put together as a service to my neighbors in Gwinnett. Learn how I research facilities, date my facts, and stay clear about what I cannot verify.
+description: "An independent self-storage guide I put together for my neighbors in Gwinnett. How I research facilities, date my facts, and flag what I can’t verify."
 ---
 
 I live in Gwinnett, and I put this site together as a service to my neighbors.

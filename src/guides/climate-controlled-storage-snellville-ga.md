@@ -3,7 +3,8 @@ permalink: /guides/climate-controlled-storage-snellville-ga/
 title: Climate-controlled storage in Snellville, GA
 kicker: Snellville · Gwinnett County
 dek: Which Snellville storage places list climate-controlled units, what temperature they promise, and who will hold your rent steady.
-description: A dated guide to climate-controlled self-storage in Snellville, Georgia — covering U-Haul, CubeSmart, Extra Space, Prime Storage, and Space Shop — with published temperature ranges, drive-up climate units, rate policies, and vehicle storage. Updated December 2, 2026.
+description: All 8 Snellville, GA storage facilities I checked list climate-controlled units. See posted temperatures and who locks your rent. Checked Dec 2, 2026.
+published: 2026-12-02
 updated: 2026-12-02
 city: Snellville
 state: GA
@@ -78,6 +79,7 @@ homeStats:
 related:
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check, one town north." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check for Lilburn." }
 facilities:
   - name: U-Haul Moving & Storage of Snellville
     operator: uhaul

@@ -3,7 +3,8 @@ permalink: /guides/rate-locks-intro-rates-lawrenceville-ga/
 title: Rate locks and intro rates in Lawrenceville, GA
 kicker: Lawrenceville · Gwinnett County
 dek: Who locks your rent, how much warning you get before it rises, and where the online price beats the in-store one.
-description: A dated guide to introductory rates, online-only pricing, rate locks, and rent-increase notice at Lawrenceville, Georgia self-storage — covering Public Storage, U-Haul, CubeSmart, Extra Space, Space Shop, and Mini Storage Depot. Updated December 1, 2026.
+description: Only U-Haul locks your storage rent in Lawrenceville, GA (12 months). See who can raise it, the notice they give, and online prices. Checked Dec 1, 2026.
+published: 2026-12-01
 updated: 2026-12-01
 city: Lawrenceville
 state: GA
@@ -294,6 +295,7 @@ homeStats:
   - { value: "30", unit: days, label: "Notice Public Storage says it gives before a rent change. CubeSmart says 30 days too. Three other companies publish none.", src: "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases", srcName: "Public Storage pricing FAQ", date: "Dec 1, 2026" }
 related:
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
+  - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same checking method for Snellville." }
 glance:
   caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
   rows:

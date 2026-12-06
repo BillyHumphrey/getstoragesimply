@@ -3,7 +3,8 @@ permalink: /guides/climate-controlled-storage-duluth-ga/
 title: Climate-controlled storage in Duluth, GA
 kicker: Duluth · Gwinnett County
 dek: Which Duluth storage places list climate units, what temperature they post, and whether anyone will hold your rent steady.
-description: A dated guide to climate-controlled self-storage in Duluth, Georgia — covering Public Storage, Extra Space, CubeSmart, Space Shop, Compass, and Devon — with published temperature ranges, rate policies, and vehicle storage. Updated December 3, 2026.
+description: Nine of 11 Duluth, GA storage facilities list climate-controlled units. See posted temperature ranges and who, if anyone, locks your rent. Checked Dec 3, 2026.
+published: 2026-12-03
 updated: 2026-12-03
 city: Duluth
 state: GA
@@ -67,6 +68,7 @@ glance:
 related:
   - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check in Lilburn, where U-Haul’s 12-month lock shows up." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Suwanee", url: "/guides/climate-controlled-storage-suwanee-ga/", line: "The same check for Suwanee." }
 facilities:
   - name: Public Storage — Buford Highway
     operator: public-storage

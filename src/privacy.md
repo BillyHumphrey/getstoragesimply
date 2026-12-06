@@ -4,7 +4,7 @@ permalink: /privacy/
 title: Privacy policy
 kicker: Disclosures
 dek: This is a static website. I try to collect as little as possible.
-description: Privacy policy for Get Storage Simply, a static self-storage guide. I do not run user accounts. This page explains what I collect now and what may change if analytics or affiliate links are added later.
+description: "Privacy policy for Get Storage Simply, a static self-storage guide with no user accounts. What I collect now, and what changes if analytics are added."
 ---
 
 Effective date: December 1, 2026.

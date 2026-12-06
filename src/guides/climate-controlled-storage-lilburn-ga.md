@@ -3,7 +3,8 @@ permalink: /guides/climate-controlled-storage-lilburn-ga/
 title: Climate-controlled storage in Lilburn, GA
 kicker: Lilburn · Gwinnett County
 dek: Which Lilburn storage places actually list climate-controlled units, what temperature they post, and who will hold your rent steady.
-description: A dated guide to climate-controlled self-storage in Lilburn, Georgia — covering U-Haul, Public Storage, Space Shop, and USA Storage Centers — with which sites list climate units, posted temperature ranges, rate policies, and vehicle storage. Updated December 4, 2026.
+description: Only 3 of 8 Lilburn, GA storage facilities list climate-controlled units online. See temperature ranges and who locks your rent. Checked Dec 4, 2026.
+published: 2026-12-04
 updated: 2026-12-04
 city: Lilburn
 state: GA
@@ -71,6 +72,7 @@ homeStats:
 related:
   - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, just down the road." }
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Duluth", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
 facilities:
   - name: U-Haul Moving & Storage of Lilburn
     operator: uhaul

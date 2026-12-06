@@ -2,24 +2,22 @@
 layout: layouts/base.njk
 ogType: article
 ---
-<article class="page wrap guide" itemscope itemtype="https://schema.org/Article">
+<article class="page wrap guide">
   <header class="page-head">
     <p class="kicker">{{ kicker or "Local guide" }}</p>
-    <h1 itemprop="headline">{{ title }}</h1>
+    <h1>{{ title }}</h1>
     {% if dek %}<p class="dek">{{ dek }}</p>{% endif %}
     <p class="byline">
       Compiled by
-      <span itemprop="author" itemscope itemtype="https://schema.org/Organization">
-        <span itemprop="name">{{ site.author }}</span>
-      </span>
+      <span>{{ site.author }}</span>
       <span aria-hidden="true"> · </span>
       I checked these facts
-      <time itemprop="dateModified" datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time>
+      <time datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time>
       <span class="byline-note">America/New_York</span>
     </p>
   </header>
 
-  <div class="prose" itemprop="articleBody">
+  <div class="prose">
     {% if answer %}{% include "partials/answer-box.njk" %}{% endif %}
     {% if picker %}{% include "partials/picker.njk" %}{% endif %}
     {% if glance %}{% include "partials/glance.njk" %}{% endif %}

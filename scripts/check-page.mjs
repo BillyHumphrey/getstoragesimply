@@ -47,7 +47,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(updated)) err(`front matter: updated must be YYY
 else if (updated > today) err(`front matter: updated ${updated} is in the future (today is ${today} ET)`);
 else if (updated !== today) warn(`front matter: updated is ${updated}, today is ${today}. Is that the date the facts were checked?`);
 if (fm.permalink !== `/guides/${slug}/`) err(`permalink must be /guides/${slug}/ (got ${fm.permalink})`);
-if (fm.description && fm.description.length > 320) warn(`description is ${fm.description.length} chars (aim for under 320)`);
+if (fm.description && fm.description.length > 160) warn(`description is ${fm.description.length} chars. Search results cut it near 160. Aim for 110-160 and lead with the finding.`);
+if (!fm.published) warn('front matter: add "published: YYYY-MM-DD" (first publish date, used for Article structured data; do not change it on later updates)');
 if (fm.layout) warn(`front matter sets layout "${fm.layout}". Guides normally inherit layouts/guide.njk`);
 
 // Uniqueness vs other guides
@@ -64,7 +65,7 @@ if (!fs.existsSync(builtPath)) {
   finish();
 }
 const html = fs.readFileSync(builtPath, "utf8");
-const bodyStart = html.indexOf('itemprop="articleBody"');
+const bodyStart = html.indexOf('<div class="prose"');
 const asideStart = html.indexOf("<aside", bodyStart);
 const prose = html.slice(bodyStart, asideStart > 0 ? asideStart : undefined).replace(/<!--[\s\S]*?-->/g, "");
 const proseText = prose.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ");
@@ -90,6 +91,12 @@ else {
 if (!/America\/New_York/.test(html)) err("byline timezone note missing (layouts/guide.njk should render it)");
 if (!/href="\/disclosure\/"/.test(html)) err("link to /disclosure/ missing (affiliate disclosure partial)");
 if (!/application\/ld\+json/.test(html)) err("structured data missing");
+if (!/"@type":"BreadcrumbList"/.test(html)) err("BreadcrumbList structured data missing (src/guides/guides.11tydata.js)");
+if (!/<meta property="og:image" content="https:\/\/[^"]+"/.test(html)) err("og:image missing (layouts/base.njk)");
+{
+  const t = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
+  if (t.length > 65) warn(`<title> is ${t.length} chars. Search results cut near 60.`);
+}
 if (!/<meta name="description" content="[^"]{40,}/.test(html)) err("meta description missing or too short");
 
 // 5. Prices: every dollar amount in the body must sit in a block that carries a date.
