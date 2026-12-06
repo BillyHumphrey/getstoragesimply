@@ -17,7 +17,7 @@ answer: "Eight of the 9 Suwanee facilities I checked list climate units. None lo
 quickTake:
   - "<strong>Climate units are easy to find.</strong> All five Public Storage sites, both CubeSmarts, and Go Store It list them. Extra Space’s page blocked me."
   - "<strong>Posted ranges are soft.</strong> CubeSmart and Extra Space say 55–80°F. Public Storage guarantees no range. Go Store It says “heated and cooled.”"
-  - "<strong>No rent lock in Suwanee.</strong> Public Storage and CubeSmart give 30 days’ notice of a change. The others don’t publish one."
+  - "<strong>No rent lock found in Suwanee.</strong> Public Storage and CubeSmart give 30 days’ notice of a change. Go Store It and Extra Space publish no notice period."
   - "<strong>Summer is the test.</strong> NOAA’s 1991–2020 normals put July’s mean daily high at Atlanta’s airport at 90.1°F."
 glance:
   caption: "Four companies with Suwanee locations, from their own pages. Checked Dec 5, 2026."
@@ -211,7 +211,7 @@ facilities:
 
 <ul class="tips">
 <li><strong>You have choices.</strong> Eight Suwanee sites list climate units, so compare a few before you sign.</li>
-<li><strong>Plan for a rent change.</strong> Nobody in Suwanee publishes a lock. Public Storage and CubeSmart give 30 days’ notice.</li>
+<li><strong>Plan for a rent change.</strong> None of the Suwanee sites I checked publishes a lock. Public Storage and CubeSmart give 30 days’ notice.</li>
 <li><strong>Want a 12-month lock?</strong> U-Haul’s Buford Dr store is 4.7 miles away and offers one.</li>
 <li><strong>Count the fees, not just the rent.</strong> On Dec 5, 2026, Public Storage’s Suwanee pages listed a one-time $29 admin fee on new rentals.</li>
 <li><strong>Need room for a boat or RV too?</strong> Start with Public Storage on Peachtree Pkwy or CubeSmart on Lawrenceville Suwanee Rd.</li>
