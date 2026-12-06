@@ -11,5 +11,6 @@
   "wikipedia.org": { "file": "wikipedia.org.png", "name": "Wikipedia" },
   "usastoragecenters.com": { "file": "usastoragecenters.com.png", "name": "USA Storage Centers" },
   "compassselfstorage.com": { "file": "compassselfstorage.com.png", "name": "Compass Self Storage" },
-  "devonselfstorage.com": { "file": "devonselfstorage.com.png", "name": "Devon Self Storage" }
+  "devonselfstorage.com": { "file": "devonselfstorage.com.png", "name": "Devon Self Storage" },
+  "gostoreit.com": { "file": "gostoreit.com.png", "name": "Go Store It" }
 }

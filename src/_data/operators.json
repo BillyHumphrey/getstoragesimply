@@ -8,7 +8,7 @@
       {
         "title": "How does pricing work with Public Storage?",
         "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases",
-        "accessed": "2026-12-04"
+        "accessed": "2026-12-05"
       },
       {
         "title": "Public Storage Terms & Conditions",
@@ -69,6 +69,36 @@
         "title": "Public Storage \u2014 4475 Satellite Blvd, Duluth",
         "url": "https://www.publicstorage.com/self-storage-ga-duluth/1730.html",
         "accessed": "2026-12-03"
+      },
+      {
+        "title": "Public Storage \u2014 Climate controlled storage near Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/climate-controlled-storage-units",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Public Storage \u2014 66 Old Peachtree Road NE, Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/1616.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Public Storage \u2014 3900 McGinnis Ferry Rd, Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/2281.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Public Storage \u2014 700 Northbrook Pkwy, Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/5722.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Public Storage \u2014 1083 Old Peachtree Rd NW, Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/5588.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Public Storage \u2014 3550 Peachtree Parkway, Suwanee",
+        "url": "https://www.publicstorage.com/self-storage-ga-suwanee/1668.html",
+        "accessed": "2026-12-05"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
@@ -78,12 +108,12 @@
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. I did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
         "url": "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-05"
       },
       {
         "title": "Climate-Controlled Storage in Lawrenceville, GA",
@@ -144,6 +174,16 @@
         "title": "Extra Space Storage at 3357 Breckinridge Blvd, Duluth",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/",
         "accessed": "2026-12-03"
+      },
+      {
+        "title": "Extra Space Storage \u2014 Suwanee directory",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/suwanee/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Extra Space Storage \u2014 3130 Peachtree Pkwy, Suwanee (blocked 2026-12-05)",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/suwanee/1000001014/",
+        "accessed": "2026-12-05"
       }
     ],
     "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
@@ -157,7 +197,7 @@
       {
         "title": "CubeSmart Self Storage FAQs",
         "url": "https://www.cubesmart.com/about-us/frequently-asked-questions/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-05"
       },
       {
         "title": "CubeSmart \u2014 814 Buford Dr, Lawrenceville",
@@ -173,10 +213,20 @@
         "title": "CubeSmart \u2014 3494 Gwinnett Place Dr, Duluth",
         "url": "https://www.cubesmart.com/georgia-self-storage/duluth-self-storage/2284.html",
         "accessed": "2026-12-03"
+      },
+      {
+        "title": "CubeSmart \u2014 3495 Lawrenceville Suwanee Rd, Suwanee",
+        "url": "https://www.cubesmart.com/georgia-self-storage/suwanee-self-storage/402.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "CubeSmart \u2014 105 Old Peachtree Rd NW, Suwanee",
+        "url": "https://www.cubesmart.com/georgia-self-storage/suwanee-self-storage/193.html",
+        "accessed": "2026-12-05"
       }
     ],
     "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off.",
-    "verificationNote": "On December 3, 2026, the Duluth facility page (3494 Gwinnett Place Dr) returned HTTP 403 to a plain command-line request and was read through a standard web fetch."
+    "verificationNote": "On December 3, 2026, the Duluth facility page (3494 Gwinnett Place Dr) returned HTTP 403 to a plain command-line request and was read through a standard web fetch. On December 5, 2026, both Suwanee facility pages (3495 Lawrenceville Suwanee Rd and 105 Old Peachtree Rd NW) returned HTTP 403 to a plain command-line request and were read through a standard web fetch."
   },
   "uhaul": {
     "name": "U-Haul",
@@ -187,7 +237,7 @@
       {
         "title": "U-Haul 1-Year Price Lock",
         "url": "https://www.uhaul.com/Storage/1-Year-Price-Lock/",
-        "accessed": "2026-12-04"
+        "accessed": "2026-12-05"
       },
       {
         "title": "U-Haul Self-Storage FAQs",
@@ -208,6 +258,11 @@
         "title": "U-Haul Moving & Storage of Lilburn (140 Rockbridge Rd NW)",
         "url": "https://www.uhaul.com/Locations/Self-Storage-near-Lilburn-GA-30047/863084/",
         "accessed": "2026-12-04"
+      },
+      {
+        "title": "U-Haul \u2014 Self-storage near Suwanee, GA (search results)",
+        "url": "https://www.uhaul.com/Storage/Suwanee-GA/Results/",
+        "accessed": "2026-12-05"
       }
     ],
     "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."
@@ -346,6 +401,30 @@
         "title": "Devon Self Storage \u2014 Duluth, 3280 Peachtree Industrial Blvd",
         "url": "https://www.devonselfstorage.com/storage-locations/ga/duluth/3280-peachtree-industrial-blvd",
         "accessed": "2026-12-03"
+      }
+    ]
+  },
+  "go-store-it": {
+    "name": "Go Store It",
+    "rateLock": "No rate lock found as of December 5, 2026. The Suwanee (345 Sawmill Dr) page lists month-to-month rentals and no deposit.",
+    "rateIncrease": "I did not find a published notice period for rent increases on the Suwanee page, the company FAQ, or the website terms. Ask before you sign.",
+    "climateNote": "The Suwanee page lists climate-controlled units described as heated and cooled. It does not publish a temperature range.",
+    "promoNote": "On December 5, 2026, the Suwanee page showed a lower online price beside a higher \"starting at\" price for each listed unit, with first month\u2019s rent shown as $0.",
+    "sources": [
+      {
+        "title": "Go Store It \u2014 345 Sawmill Dr, Suwanee",
+        "url": "https://www.gostoreit.com/locations/georgia/suwanee/345-sawmill-dr/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Go Store It \u2014 Frequently Asked Questions",
+        "url": "https://www.gostoreit.com/frequently-asked-questions/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Go Store It \u2014 Terms and Conditions",
+        "url": "https://www.gostoreit.com/terms-and-conditions/",
+        "accessed": "2026-12-05"
       }
     ]
   }
