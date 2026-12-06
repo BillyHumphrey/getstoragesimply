@@ -117,7 +117,8 @@ permalink: /guides/<slug>/          # must equal the file name slug
 title: Climate-controlled storage in Snellville, GA
 kicker: Snellville · Gwinnett County
 dek: One or two sentences on what the reader will learn.
-description: One sentence of 150-300 characters, naming the operators covered. Updated December 3, 2026.
+description: 110-160 characters. Lead with the finding and the target keyword, end with the check date. No operator list.
+published: 2026-12-03               # first publish date; set once, never change on later updates (feeds Article schema)
 updated: 2026-12-03                 # the date you checked the facts (America/New_York)
 city: Snellville
 state: GA
@@ -260,6 +261,36 @@ git commit -am "Publishing: approval no longer required" && git push origin main
 ```
 
 After that, `scripts/publish-draft.sh <slug>` runs the checks and then `approve.sh` itself, so passing pages go live the same night. A failed check still blocks publishing and the run should report why. To turn approval back on, set it to `true` the same way.
+
+## SEO rules for every guide (added December 5, 2026)
+
+The site already ships the technical SEO (canonical, Open Graph and Twitter share card, Organization/WebSite/Article/BreadcrumbList JSON-LD, sitemap, robots, 404). Do not edit the templates. What you control per page:
+
+1. **Target keyword.** Each backlog item below carries one. Put it in the slug, the `title`, the H1 (same as `title`), the `answer:` sentence, and the `description`. Say it once each, naturally. Never stuff it.
+2. **Title:** under 60 characters, keyword first, no brand (the layout adds " — Get Storage Simply" only when it still fits in 60). `check-page.mjs` warns above 65.
+3. **Description:** 110-160 characters, written for a person scanning search results. State the finding ("Only 3 of 8 Lilburn storage facilities list climate-controlled units online"), then "Checked <Mon D, YYYY>." Never invent a number to make it punchy.
+4. **`published:`** set once to today's date. `updated:` is the check date.
+5. **Internal links:** `related:` must list 3 guides: the closest nearby-city guide, the topic hub (once it exists), and one explainer. Add the new guide to the `related:` of the two nearest existing guides in the same commit. Link text is the guide's plain title.
+6. **Headings:** one H1, then H2s only; H3 only inside an H2. Keep the existing section structure.
+7. **FAQPage markup only if the page has a real, visible FAQ.** Most guides do not. Do not add hidden FAQ text just for markup.
+8. **Facts first, dated, sourced.** That is also the ranking edge: the big directories (StorageCafe, UnitSight, operator pages) publish averages and sales copy, not dated per-company rate-lock and notice policy.
+9. **Do not** add schema types the page cannot back up (no Review, no AggregateRating, no Offer or price markup).
+
+### Keyword plan: pick order
+
+`BACKLOG.md` is ordered by this plan. Take the first item without a status, as step 1 says. The keyword phrases come from Google autocomplete (suggestqueries.google.com) on December 5, 2026. Autocomplete shows that people type a phrase. It does not give search volume, and none is claimed here. Competitors seen in web search that day: operator city pages for city queries; StorageCafe, UnitSight, StorageUnitCosts and Public Storage's own blog for "how much is a storage unit in Atlanta"; Avvo, StoragePUG and bill-tracker pages for Georgia rent-increase law; operator pages for rate-lock queries. None of them compares companies' rate-lock and notice policies side by side for Gwinnett. That gap is the site's lane.
+
+Order of attack: (1) rate-lock and rent-increase explainers (the moat), (2) the Georgia law page, (3) the Gwinnett hub page, (4) the next city pages, (5) cheap-storage and move-in-special angles.
+
+### Off-page steps (Billy or a signed-in session; the nightly job never does these)
+
+| Step | Why | Who |
+| --- | --- | --- |
+| Google Search Console: add `getstoragesimply.com` as a Domain property, submit `https://getstoragesimply.com/sitemap.xml`, request indexing for the homepage and the 6 guides | Without it Google may take weeks to find the site, and there is no impressions/clicks data | Billy's Google sign-in |
+| Bing Webmaster Tools: import from Search Console, submit the sitemap | Bing results also feed Yahoo and DuckDuckGo | Billy |
+| Privacy-friendly analytics (GoatCounter or Cloudflare Web Analytics), then update `/privacy/` | Right now there is no visitor data at all | Billy signs up; then the site adds the snippet |
+| Local mentions: Gwinnett Chamber resources page, local subreddits for Gwinnett towns, Nextdoor neighborhood posts, Facebook community groups. Post as a helpful neighbor with one specific, sourced finding, never as a link drop | Real local links and referral visits | Billy approves each post |
+| Backlink outreach: local moving blogs, relocation guides, HOA and church newsletters, journalists covering rent increases. Offer the dated rate-lock table as a source | Links from relevant local sites | Drafts only; Billy approves each email |
 
 ## If something goes wrong
 
