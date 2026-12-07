@@ -49,7 +49,7 @@ glance:
 related:
   - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent in Lawrenceville, and who can raise it." }
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "Five Public Storage stores, and what “climate-controlled” means at each brand." }
-  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check, one town south." }
+  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same climate check for Lilburn." }
 ---
 
 ## How a Public Storage rent increase works
@@ -61,7 +61,7 @@ related:
 <li><strong>You move in.</strong> Rent is month to month. The pages I checked add a one-time $29 admin fee (Dec 6, 2026). Insurance on your stuff is required, but your own policy can qualify.</li>
 <li><strong>A promo may end.</strong> Some offers cut early months only. Read the month-by-month line on the unit card.</li>
 <li><strong>Your rate can change.</strong> Public Storage says you get at least 30 days’ notice by email or mail. It names no limit and no schedule.</li>
-<li><strong>You decide.</strong> Stay, move to another unit (new pricing applies), or move out with at least 7 days’ notice, before your next due date.</li>
+<li><strong>You decide.</strong> Stay, move to another unit (pricing may change), or move out with at least 7 days’ notice, before your next due date.</li>
 </ol>
 
 ## What this means for you
