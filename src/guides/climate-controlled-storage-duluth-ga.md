@@ -1,6 +1,7 @@
 ---
 permalink: /guides/climate-controlled-storage-duluth-ga/
-title: Climate-controlled storage in Duluth, GA
+title: "Climate-controlled storage in Duluth, GA: who locks your rent"
+seoTitle: "Climate-controlled storage, Duluth GA: who locks your rent"
 kicker: Duluth · Gwinnett County
 dek: Which Duluth storage places list climate units, what temperature they post, and whether anyone will hold your rent steady.
 description: Nine of 11 Duluth, GA storage facilities list climate-controlled units. See posted temperature ranges and who, if anyone, locks your rent. Checked Dec 3, 2026.
@@ -66,9 +67,9 @@ glance:
       vehicle: { tone: good, mark: "✓", text: "Car, RV, boat" }
   footnote: "Ranges come from each company’s own pages. “Typically” and “reasonable efforts” are not lease promises. “None found” means I looked and didn’t see one."
 related:
-  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check in Lilburn, where U-Haul’s 12-month lock shows up." }
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
-  - { title: "Climate-controlled storage in Suwanee", url: "/guides/climate-controlled-storage-suwanee-ga/", line: "The same check for Suwanee." }
+  - { title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check in Lilburn, where U‑Haul’s 12-month lock shows up." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Suwanee, GA: who locks your rent", url: "/guides/climate-controlled-storage-suwanee-ga/", line: "The same check for Suwanee." }
 facilities:
   - name: Public Storage — Buford Highway
     operator: public-storage

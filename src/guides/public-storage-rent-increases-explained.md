@@ -1,6 +1,6 @@
 ---
 permalink: /guides/public-storage-rent-increases-explained/
-title: "Public Storage rent increase: what the policy says"
+title: "Public Storage can raise your rent: 30 days’ notice, no cap"
 kicker: Explainer · Atlanta & Gwinnett
 dek: How a Public Storage rent increase works, from the online price you reserve to the notice you get later, with what eight Atlanta-area pages showed.
 description: "Public Storage rent increase policy: month-to-month rent, at least 30 days’ notice by email or mail, no cap or schedule published. Checked Dec 6, 2026."
@@ -47,9 +47,9 @@ glance:
       fee: { tone: warn, mark: "$", text: "May apply", note: "Per its FAQ" }
   footnote: "Not a price list. I compare how pricing works, not rents. “None found” means I looked and didn’t see one."
 related:
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent in Lawrenceville, and who can raise it." }
-  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "Five Public Storage stores, and what “climate-controlled” means at each brand." }
-  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same climate check for Lilburn." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent in Lawrenceville, and who can raise it." }
+  - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "Five Public Storage stores, and what “climate-controlled” means at each brand." }
+  - { title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same climate check for Lilburn." }
 ---
 
 ## How a Public Storage rent increase works

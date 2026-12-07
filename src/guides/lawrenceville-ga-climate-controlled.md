@@ -1,6 +1,7 @@
 ---
 permalink: /guides/climate-controlled-storage-lawrenceville-ga/
-title: Climate-controlled storage in Lawrenceville, GA
+title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent"
+seoTitle: "Climate-controlled storage, Lawrenceville: who locks rent"
 kicker: Lawrenceville · Gwinnett County
 dek: Which local facilities list climate-controlled units, what temperature range they publish, and when that actually matters in a Gwinnett summer.
 description: Every Lawrenceville, GA storage operator I checked lists climate control. See the published temperature ranges and humidity control. Checked Dec 1, 2026.
@@ -14,10 +15,10 @@ tableFold: true
 schemaAbout: Climate-controlled self-storage in Lawrenceville, Georgia
 schemaListName: Climate-controlled storage facilities in Lawrenceville, GA
 related:
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
-  - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check for Snellville." }
-  - { title: "Climate-controlled storage in Duluth", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
-  - { title: "Public Storage rent increase: what the policy says", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check for Snellville." }
+  - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
+  - { title: "Public Storage can raise your rent: 30 days’ notice, no cap", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
 answer: "Every Lawrenceville operator I checked lists climate-controlled or temperature-controlled units. Published ranges run from about 55°F to 85°F, and only one store lists humidity control."
 quickTake:
   - "<strong>Ranges are not the same.</strong> CubeSmart and Extra Space publish 55–80°F. U-Haul publishes 65–85°F. Space Shop describes about 60°F in winter and 80°F in summer. Public Storage and Mini Storage Depot publish no range."

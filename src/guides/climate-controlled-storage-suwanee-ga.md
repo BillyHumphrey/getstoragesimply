@@ -1,6 +1,7 @@
 ---
 permalink: /guides/climate-controlled-storage-suwanee-ga/
-title: Climate-controlled storage in Suwanee, GA
+title: "Climate-controlled storage in Suwanee, GA: who locks your rent"
+seoTitle: "Climate-controlled storage, Suwanee GA: who locks your rent"
 kicker: Suwanee · Gwinnett County
 dek: Which Suwanee storage places list climate-controlled units, what temperature they post, and whether anyone will hold your rent steady.
 description: Eight of 9 Suwanee, GA storage facilities list climate-controlled units. See posted temperatures and who will hold your rent. Checked Dec 5, 2026.
@@ -57,9 +58,9 @@ homeStats:
   - { value: "8", unit: "of 9", label: "Suwanee facilities I checked that list climate-controlled units on their own pages. The ninth page was blocked to my crawler.", src: "/guides/climate-controlled-storage-suwanee-ga/", srcName: "My Suwanee facility check", date: "Dec 5, 2026" }
   - { value: "0", unit: "locks", label: "Suwanee facilities I checked that publish a rent lock. U-Haul’s 12-month lock is closest at its Buford Dr store.", src: "https://www.uhaul.com/Storage/Suwanee-GA/Results/", srcName: "U-Haul storage near Suwanee", date: "Dec 5, 2026" }
 related:
-  - { title: "Climate-controlled storage in Duluth", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check, just down Peachtree Industrial." }
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
-  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check for Lawrenceville." }
+  - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check, just down Peachtree Industrial." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check for Lawrenceville." }
 facilities:
   - name: Public Storage — Old Peachtree Rd NE
     operator: public-storage

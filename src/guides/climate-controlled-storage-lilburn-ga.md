@@ -1,6 +1,7 @@
 ---
 permalink: /guides/climate-controlled-storage-lilburn-ga/
-title: Climate-controlled storage in Lilburn, GA
+title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent"
+seoTitle: "Climate-controlled storage, Lilburn: only U‑Haul locks rent"
 kicker: Lilburn · Gwinnett County
 dek: Which Lilburn storage places actually list climate-controlled units, what temperature they post, and who will hold your rent steady.
 description: Only 3 of 8 Lilburn, GA storage facilities list climate-controlled units online. See temperature ranges and who locks your rent. Checked Dec 4, 2026.
@@ -70,9 +71,9 @@ homeStats:
   - { value: "3", unit: "of 8", label: "Lilburn facilities I checked that list climate-controlled units on their own pages. A fourth is unconfirmed.", src: "/guides/climate-controlled-storage-lilburn-ga/", srcName: "My Lilburn facility check", date: "Dec 4, 2026" }
   - { value: "12", unit: months, label: "The only rent lock published by the four companies I checked in Lilburn. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 4, 2026" }
 related:
-  - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, just down the road." }
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
-  - { title: "Climate-controlled storage in Duluth", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
+  - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, just down the road." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
 facilities:
   - name: U-Haul Moving & Storage of Lilburn
     operator: uhaul

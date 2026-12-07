@@ -1,6 +1,6 @@
 ---
 permalink: /guides/rate-locks-intro-rates-lawrenceville-ga/
-title: Rate locks and intro rates in Lawrenceville, GA
+title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent"
 kicker: Lawrenceville · Gwinnett County
 dek: Who locks your rent, how much warning you get before it rises, and where the online price beats the in-store one.
 description: Only U-Haul locks your storage rent in Lawrenceville, GA (12 months). See who can raise it, the notice they give, and online prices. Checked Dec 1, 2026.
@@ -294,9 +294,9 @@ homeStats:
   - { value: "12", unit: months, label: "The only rate lock published by the six Lawrenceville companies I checked. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 1, 2026" }
   - { value: "30", unit: days, label: "Notice Public Storage says it gives before a rent change. CubeSmart says 30 days too. Three other companies publish none.", src: "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases", srcName: "Public Storage pricing FAQ", date: "Dec 1, 2026" }
 related:
-  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
-  - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same checking method for Snellville." }
-  - { title: "Public Storage rent increase: what the policy says", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
+  - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
+  - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same checking method for Snellville." }
+  - { title: "Public Storage can raise your rent: 30 days’ notice, no cap", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
 glance:
   caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
   rows:

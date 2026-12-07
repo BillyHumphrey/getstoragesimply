@@ -1,6 +1,7 @@
 ---
 permalink: /guides/climate-controlled-storage-snellville-ga/
-title: Climate-controlled storage in Snellville, GA
+title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent"
+seoTitle: "Climate-controlled storage in Snellville: only U‑Haul locks"
 kicker: Snellville · Gwinnett County
 dek: Which Snellville storage places list climate-controlled units, what temperature they promise, and who will hold your rent steady.
 description: All 8 Snellville, GA storage facilities I checked list climate-controlled units. See posted temperatures and who locks your rent. Checked Dec 2, 2026.
@@ -77,9 +78,9 @@ homeStats:
   - { value: "12", unit: months, label: "The only rent lock published by the five companies I checked in Snellville. It is U-Haul’s, and it covers base rent only.", src: "https://www.uhaul.com/Storage/1-Year-Price-Lock/", srcName: "U-Haul 1-Year Price Lock", date: "Dec 2, 2026" }
   - { value: "90.1", unit: "°F", label: "July’s mean daily high at Atlanta’s airport, NOAA’s long-running station for the metro. A metal drive-up unit can run hotter.", src: "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00013874&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL&format=json", srcName: "NOAA 1991–2020 normals", date: "Dec 2, 2026" }
 related:
-  - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check, one town north." }
-  - { title: "Rate locks and intro rates in Lawrenceville", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
-  - { title: "Climate-controlled storage in Lilburn", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check for Lilburn." }
+  - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check, one town north." }
+  - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
+  - { title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check for Lilburn." }
 facilities:
   - name: U-Haul Moving & Storage of Snellville
     operator: uhaul

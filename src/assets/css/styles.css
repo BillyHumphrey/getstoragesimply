@@ -638,7 +638,7 @@ main { flex: 1; padding: 2.25rem 0 3.5rem; }
 .prose .guide-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
 .guide-list li { margin: 0 !important; padding: 1.1rem 1.25rem 1.15rem; background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--forest); }
 .guide-list li:hover { border-top-color: var(--accent); }
-.prose .guide-list h2 { font-size: 1.35rem; margin: 0 0 0.3rem; }
+.prose .guide-list h2 { font-size: 1.28rem; line-height: 1.3; margin: 0 0 0.3rem; text-wrap: balance; hyphens: none; }
 .guide-list p { margin: 0.2rem 0; }
 
 /* ---- Scannable guide components (see PUBLISHING.md "Page style") ---- */
@@ -997,7 +997,7 @@ main { flex: 1; padding: 2.25rem 0 3.5rem; }
 }
 .pick:hover { border-top-color: var(--accent); background: #fffdf7; }
 .pick-kicker { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--forest); font-weight: 700; }
-.pick-title { font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.25; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.pick-title { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.3; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; text-wrap: balance; hyphens: none; }
 .pick:hover .pick-title { text-decoration-color: var(--accent); }
 .pick-line { color: var(--ink-soft); font-size: 0.98rem; }
 .pick-meta { margin-top: auto; padding-top: 0.4rem; font-size: 0.78rem; color: var(--muted); }
@@ -1054,7 +1054,7 @@ main { flex: 1; padding: 2.25rem 0 3.5rem; }
 @media (min-width: 640px) { .related-list { grid-template-columns: 1fr 1fr; } }
 .related-list a { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.8rem 1rem; background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--forest); text-decoration: none; color: var(--ink); }
 .related-list a:hover { border-top-color: var(--accent); }
-.related-list strong { font-family: var(--font-serif); font-size: 1.05rem; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.related-list strong { font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.3; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; text-wrap: balance; }
 .related-list span { font-size: 0.9rem; color: var(--ink-soft); }
 
 /* Guide header: tighter, dated chip */
@@ -1072,7 +1072,7 @@ main { flex: 1; padding: 2.25rem 0 3.5rem; }
 
 /* The page-head subtitle lost its top margin to `.prose p` on static pages. */
 .page-head .dek { margin: 0.85rem 0 0; }
-.page-head h1 { text-wrap: balance; }
+.page-head h1 { text-wrap: balance; hyphens: none; }
 
 /* No orphan words in headings and card titles. */
 h1, h2, h3, .pick-title, .related-list strong, .answer-box .answer { text-wrap: balance; }

@@ -94,7 +94,7 @@ Billy's rule: **show, don't tell.** Nobody reads a wall of text. Write like a go
 7. **Word budget: about 600 to 900 visible words**, not counting collapsed sections. Short sentences, plain words, bullets over paragraphs, no paragraph over about 60 words. `check-page.mjs` prints the count and warns above 900.
 8. **Keep it honest.** Every fact stays sourced and dated. Keep "Unconfirmed", "Not found" and "Not published" labels, but keep them to a few words, with the longer explanation inside a fold. "None found" means you looked and did not see one.
 9. **Show it, with a picker when the data allows.** Borrowed from the example niche sites (see `/workspace/storage-site-notes/example-sites-style.md`): they let the reader pick their situation and show the result as bars, each with its own source and date. Here that is `picker:` in front matter, rendered as "How many months will you rent?" with one bar per operator. Add a picker only when every bar value comes from a source you opened. Good fits: months of rent a published lock covers; months of a promo that applies; days of notice. Never use a picker for dollar amounts you did not source, never estimate a bar, and use `covered: 0` plus the note "No lock found" or "Not published" when the page says nothing. If a page has no honest numeric comparison, skip the picker. Never invent one to fill the slot.
-10. **Headline = a promise about the reader's own situation.** Title formula: a plain question or "what X means for <your situation>" ("Will your storage rent go up after you move in?"), not a brand slogan. The `dek` is one sentence. The `cardNote` is one line that states the finding, because the homepage card shows it.
+10. **Headline = the topic and place, then the rate-lock finding.** Put rate locks or rent raises in the H1, after a colon. Use "who locks your rent" when the mix is the point or nobody locks it ("Climate-controlled storage in Suwanee, GA: who locks your rent"). Use "only U-Haul locks your rent" (or the operator the page actually found) when that is the finding. For a single-company explainer, state the raise or lock plainly ("Public Storage can raise your rent: 30 days’ notice, no cap"). Never promise a lock the page did not find. The `title` is the H1. If it is over 60 characters, set `seoTitle` to a shorter `<title>` (under 60 characters) that still carries the target keyword and the lock angle. The `dek` is one sentence. The `cardNote` is one line that states the finding, because the homepage card shows it.
 11. **Every number carries its own source.** Link the operator name to its own page (`src`), and write the check date near the data. Never use a directory site as the source of a policy.
 12. **Keep gaps visible.** "Not published" and "No lock found" rows stay in the list, dimmed. Do not hide them.
 13. **Mobile first.** Check the mobile preview. No table should force sideways scrolling or tall wrapped rows. Use `glance` and the folded facility table, which stack into cards on small screens.
@@ -114,7 +114,8 @@ When a nightly page introduces a new operator, add a row to `logos.json` and sav
 ```yaml
 ---
 permalink: /guides/<slug>/          # must equal the file name slug
-title: Climate-controlled storage in Snellville, GA
+title: "Climate-controlled storage in Snellville, GA: only U-Haul locks your rent"
+seoTitle: "Climate-controlled storage in Snellville: only U-Haul locks"  # required when title is over 60 characters; becomes the <title> tag
 kicker: Snellville · Gwinnett County
 dek: One or two sentences on what the reader will learn.
 description: 110-160 characters. Lead with the finding and the target keyword, end with the check date. No operator list.
@@ -266,8 +267,8 @@ After that, `scripts/publish-draft.sh <slug>` runs the checks and then `approve.
 
 The site already ships the technical SEO (canonical, Open Graph and Twitter share card, Organization/WebSite/Article/BreadcrumbList JSON-LD, sitemap, robots, 404). Do not edit the templates. What you control per page:
 
-1. **Target keyword.** Each backlog item below carries one. Put it in the slug, the `title`, the H1 (same as `title`), the `answer:` sentence, and the `description`. Say it once each, naturally. Never stuff it.
-2. **Title:** under 60 characters, keyword first, no brand (the layout adds " — Get Storage Simply" only when it still fits in 60). `check-page.mjs` warns above 65.
+1. **Target keyword.** Each backlog item below carries one. Put it in the slug, the H1 (`title`), the `answer:` sentence, and the `description`. If you set `seoTitle`, keep the keyword there too. Say it once each, naturally. Never stuff it.
+2. **`<title>` tag:** under 60 characters, keyword plus the lock angle, no brand (the layout adds " — Get Storage Simply" only when the H1 plus the brand still fits in 60). The visible H1 may be longer than 60 characters; in that case set `seoTitle`. `check-page.mjs` warns if the `<title>` tag is above 65.
 3. **Description:** 110-160 characters, written for a person scanning search results. State the finding ("Only 3 of 8 Lilburn storage facilities list climate-controlled units online"), then "Checked <Mon D, YYYY>." Never invent a number to make it punchy.
 4. **`published:`** set once to today's date. `updated:` is the check date.
 5. **Internal links:** `related:` must list 3 guides: the closest nearby-city guide, the topic hub (once it exists), and one explainer. Add the new guide to the `related:` of the two nearest existing guides in the same commit. Link text is the guide's plain title.
