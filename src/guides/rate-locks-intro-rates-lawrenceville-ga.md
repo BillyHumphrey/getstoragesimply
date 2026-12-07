@@ -296,6 +296,7 @@ homeStats:
 related:
   - { title: "Climate-controlled storage in Lawrenceville", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
   - { title: "Climate-controlled storage in Snellville", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same checking method for Snellville." }
+  - { title: "Public Storage rent increase: what the policy says", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
 glance:
   caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
   rows:

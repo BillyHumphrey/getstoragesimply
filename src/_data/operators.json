@@ -1,24 +1,24 @@
 {
   "public-storage": {
     "name": "Public Storage",
-    "rateLock": "No publicly advertised post-move-in rate lock found as of December 1, 2026.",
-    "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its website terms also say a reservation guarantees the advertised price, not the availability of a specific unit, and that pricing is subject to change.",
+    "rateLock": "No company-wide post-move-in rate lock found in Public Storage's policy pages as of December 6, 2026. On December 6, 2026, one Lawrenceville facility page (1395 Pleasant Hill Road) showed a banner reading \"Enjoy the same monthly rate for your first year.\" with no linked terms; what it covers is unconfirmed.",
+    "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its rate-increase article (opened December 6, 2026) says there is no universal schedule and that timing and amount vary by account, unit and location; no cap is published. Its website terms say a reservation guarantees the price, not the availability of a specific unit, that promotions cover the rental fee only and are for new customers, and that online pricing applies only to online reservations and rentals. Facility pages opened December 6, 2026 listed a one-time $29 admin fee on new rentals.",
     "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, and its Duluth facility pages, opened December 3, 2026, say Public Storage does not guarantee temperature or humidity ranges, and that features vary by location and unit.",
     "sources": [
       {
         "title": "How does pricing work with Public Storage?",
         "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases",
-        "accessed": "2026-12-05"
+        "accessed": "2026-12-06"
       },
       {
         "title": "Public Storage Terms & Conditions",
         "url": "https://www.publicstorage.com/terms-and-conditions/terms-and-conditions.html",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-06"
       },
       {
         "title": "Public Storage \u2014 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
         "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-06"
       },
       {
         "title": "Climate Controlled Storage Units near Lilburn, GA (Public Storage)",
@@ -99,6 +99,66 @@
         "title": "Public Storage \u2014 3550 Peachtree Parkway, Suwanee",
         "url": "https://www.publicstorage.com/self-storage-ga-suwanee/1668.html",
         "accessed": "2026-12-05"
+      },
+      {
+        "title": "Why Do Storage Unit Rates Increase? What Renters Should Know (Public Storage blog)",
+        "url": "https://www.publicstorage.com/blog/storage-tips/understanding-storage-unit-rate-increases.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Transfer a Storage Unit (Public Storage help)",
+        "url": "https://help.publicstorage.com/manage-your-account/account-management/Transfer_Storage_Unit",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Do I Need a Lock? (Public Storage help)",
+        "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/z-do-i-need-a-lock",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Do I Need Insurance? (Public Storage help)",
+        "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zz-do-i-need-insurance",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Vacating Your Storage Unit (Public Storage help)",
+        "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzz-Vacating_Your_Storage_Unit_(Moving_Out)",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 1856 Riverside Pkwy, Lawrenceville",
+        "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/2025.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 235 Collins Industrial Way, Lawrenceville",
+        "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/6325.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 1475 Grayson Hwy, Lawrenceville",
+        "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/5867.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 1395 Pleasant Hill Road, Lawrenceville (months 1-4 discount, first-year banner)",
+        "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/1727.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 1506 Howell Mill Road NW, Atlanta",
+        "url": "https://www.publicstorage.com/self-storage-ga-atlanta/1602.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 1387 Northside Drive, Atlanta",
+        "url": "https://www.publicstorage.com/self-storage-ga-atlanta/611.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "title": "Public Storage \u2014 2080 Briarcliff Road NE, Atlanta",
+        "url": "https://www.publicstorage.com/self-storage-ga-atlanta/348.html",
+        "accessed": "2026-12-06"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
