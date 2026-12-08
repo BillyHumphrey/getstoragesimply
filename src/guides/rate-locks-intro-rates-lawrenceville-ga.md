@@ -297,6 +297,7 @@ related:
   - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "What “climate-controlled” means at each brand." }
   - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same checking method for Snellville." }
   - { title: "Public Storage can raise your rent: 30 days’ notice, no cap", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
+  - { title: "U-Haul storage price lock: 12 months, base rent only", url: "/guides/uhaul-storage-1-year-price-lock-explained/", line: "What U-Haul’s 12-month lock covers, and what it leaves out." }
 glance:
   caption: "Six operators with Lawrenceville locations, from their own pages. Checked Dec 1, 2026."
   rows:
