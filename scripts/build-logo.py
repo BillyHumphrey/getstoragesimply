@@ -10,8 +10,7 @@ NAVY="#1F3A52"; BRASS="#B8893A"; BRASS_INK="#7A5513"; CREAM="#FAF6EE"
 
 def load(name,axes):
     f=TTFont(FONTS+name); return instantiateVariableFont(f,axes,inplace=False)
-serif=load("fraunces-latin-opsz-normal.woff2",{"wght":600,"opsz":36,"SOFT":0,"WONK":0} if False else {"wght":600,"opsz":36})
-sans=load("source-sans-3-latin-wght-normal.woff2",{"wght":650})
+sans=load("source-sans-3-latin-wght-normal.woff2",{"wght":700})  # wordmark: Source Sans 3 bold (no serif, Dec 2026)
 
 def text_path(font,text,size,x,y,tracking=0):
     gs=font.getGlyphSet(); cmap=font.getBestCmap(); upm=font["head"].unitsPerEm
@@ -30,7 +29,7 @@ def key(stroke,accent,sw=3.6):
 
 TAGLINE=False  # the small "ATLANTA · GWINNETT" line under the wordmark was dropped (declutter, Dec 2026)
 def lockup(text_color,tag_color,accent,bg=None):
-    p1,w1=text_path(serif,"Get Storage Simply",31,72,45 if not TAGLINE else 38)
+    p1,w1=text_path(sans,"Get Storage Simply",31,72,45 if not TAGLINE else 38)
     if TAGLINE:
         p2,w2=text_path(sans,"ATLANTA · GWINNETT",10.4,73,55,tracking=0.2)
     else:

@@ -316,7 +316,7 @@ IndexNow lets the site tell Bing (and through Bing, DuckDuckGo and Yahoo) about 
 
 ## Look and photos (brand refresh, Dec 2026)
 
-- Palette: navy `#1f3a52`, cream `#faf6ee`, brass `#b8893a` (text uses `#7a5513`), clay `#a2411f` for outside links, charcoal `#232628`. Fonts: Fraunces (headings) and Source Sans 3 (body), self-hosted.
+- Palette: navy `#1f3a52`, cream `#faf6ee`, brass `#b8893a` (text uses `#7a5513`), clay `#a2411f` for outside links, charcoal `#232628`. Font: Source Sans 3 for everything, headings bold (no serif fonts; Billy asked on Dec 8, 2026). Self-hosted.
 - Every guide shows a banner photo. It is picked from `src/_data/photos.json` by the guide's `topic`, or set one by hand with `photo: <key>` in front matter. Do not add new photos without recording the source in `CREDITS.md` and `photos.json`.
 - Outside links keep their bold clay style and company logo. Do not change that.
 
@@ -335,3 +335,7 @@ Billy: "Let's lose the cream and any non essential small writing that is indicat
 - Header is logo + nav. Footer is the logo, a few links (including Affiliate disclosure and Photo credits) and the copyright line.
 - Keep the essentials: the article text, Billy's homepage intro, and the per-fact sources and checked dates inside articles. Sources and checked dates stay, but keep them short and quiet (small, muted), for example "Checked Dec 7, 2026".
 - `check-page.mjs` fails a page if a kicker/dateline/eyebrow label is rendered, and still requires the checked-date byline, the Sources section and its dates.
+
+## One font (Dec 8, 2026)
+
+All titles, headings, the logo wordmark, big stat numbers and card titles use Source Sans 3 in bold, the same font as the body text. Do not bring back a serif font (Fraunces, Georgia and similar) anywhere, including images.

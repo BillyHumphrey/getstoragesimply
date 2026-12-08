@@ -17,11 +17,10 @@ All photos are free-to-use images from [Pexels](https://www.pexels.com/), used u
 
 ## Fonts
 
-- [Fraunces](https://github.com/undercasetype/Fraunces) (headings), by Undercase Type. SIL Open Font License 1.1.
 - [Source Sans 3](https://github.com/adobe-fonts/source-sans) (body), by Adobe. SIL Open Font License 1.1.
 
 Both are self-hosted from `src/assets/fonts/` (latin subset, via Fontsource). No requests go to Google Fonts.
 
 ## Logo
 
-The key-and-house mark and the wordmark were drawn for this site (`src/assets/brand/`, `scripts/build-logo.py`). The wordmark is outlined from Fraunces and Source Sans 3.
+The key-and-house mark and the wordmark were drawn for this site (`src/assets/brand/`, `scripts/build-logo.py`). The wordmark is outlined from Source Sans 3 bold.
