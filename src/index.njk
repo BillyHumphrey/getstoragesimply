@@ -10,7 +10,6 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
 <section class="hero-band" aria-labelledby="home-title">
   <div class="wrap hero-band-inner">
     <div class="hero-band-copy">
-      <p class="dateline">Atlanta &amp; Gwinnett</p>
       <h1 id="home-title">Will your storage rent go up after you move in?</h1>
       <div class="btn-row">
         {% if panel %}<a class="btn btn-brass" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn btn-brass" href="/guides/">Read the guides</a>{% endif %}
@@ -34,7 +33,6 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
 
   {% if p %}
   <figure class="ledger" aria-labelledby="ledger-title">
-    <p class="ledger-eyebrow">What I found · {{ panel.data.city }}, {{ panel.data.state }}</p>
     <h2 class="ledger-title" id="ledger-title">{{ p.ledgerTitle or p.title }}</h2>
     <ol class="ledger-rows">
       {%- for row in p.rows %}
@@ -46,8 +44,8 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
       {%- endfor %}
     </ol>
     <figcaption class="ledger-foot">
-      Each name links to the company’s own page. I checked {{ p.checked }}.
       <a href="{{ panel.url }}">Try it for your stay →</a>
+      <span class="src-quiet">Checked {{ p.checked }}</span>
     </figcaption>
   </figure>
   {% endif %}
@@ -68,23 +66,3 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
 </section>
 {% endif %}
 
-<section class="section local" aria-labelledby="local-heading">
-  <h2 class="section-title" id="local-heading">Right here at home</h2>
-  <div class="local-grid">
-    <figure>{% photo "skyline", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Downtown Atlanta</figcaption></figure>
-    <figure>{% photo "courthouse", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Gwinnett Historic Courthouse, Lawrenceville</figcaption></figure>
-    <figure>{% photo "lake", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Morning at a Lawrenceville lake</figcaption></figure>
-  </div>
-</section>
-
-<section class="trust" aria-labelledby="trust-heading">
-  <div class="wrap">
-    <h2 class="section-title" id="trust-heading">I show my work</h2>
-    <div class="trust-grid">
-      <div><h3>Sourced</h3><p>Each fact links to the company’s own page.</p></div>
-      <div><h3>Dated</h3><p>I write the day I checked it. Facts go stale, so I say so.</p></div>
-      <div><h3>Honest about gaps</h3><p>If a company doesn’t publish something, I write “not published.” I don’t guess.</p></div>
-    </div>
-    <p class="trust-links"><a href="/about/">About</a> · <a href="/disclosure/">Disclosure</a> · <a href="/contact/">Tell me if I missed something</a></p>
-  </div>
-</section>

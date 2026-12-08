@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 permalink: /guides/
 title: All guides
-kicker: Guides
 dek: Guides I’ve put together for neighbors in Atlanta and Gwinnett. Pick your city to jump to its guides.
+kicker: Guides
 description: Guides to self-storage in Atlanta and Gwinnett County, compiled for my neighbors. Newest first, each with dated facts and sources.
 ---
 <figure class="banner banner-index">
@@ -39,7 +39,7 @@ description: Guides to self-storage in Atlanta and Gwinnett County, compiled for
       <a class="guide-thumb" href="{{ guide.url }}" tabindex="-1" aria-hidden="true">{% set pk = guide.data.photo or (guide.data.topic | photoKey(guide.fileSlug)) %}{% photo pk, "card", "(min-width: 640px) 200px, calc(100vw - 4rem)" %}</a>
       <div class="guide-text">
       <h3><a href="{{ guide.url }}">{{ guide.data.title }}</a></h3>
-      <p class="meta-line">{{ guide.data.kicker }} · Updated {{ guide.data.updated | dateLong }} · America/New_York</p>
+      <p class="meta-line">Updated {{ guide.data.updated | dateLong }}</p>
       <p>{{ guide.data.dek }}</p>
       </div>
     </li>

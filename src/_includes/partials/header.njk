@@ -5,10 +5,7 @@
         <g fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 5.8 L50.6 20.4 V36.2 Q50.6 37.8 49 37.8 H15 Q13.4 37.8 13.4 36.2 V20.4 Z"/><path d="M32 38 V58.2"/><path d="M32 46.6 H41.2"/><path d="M32 54 H39"/></g>
         <circle class="mark-hole" cx="32" cy="21.6" r="4.3"/><path class="mark-hole" d="M29.7 23.5 L28.6 30.4 H35.4 L34.3 23.5 Z"/>
       </svg>
-      <span class="wordmark-text">
-        Get Storage Simply
-        <span class="wordmark-sub">Atlanta · Gwinnett</span>
-      </span>
+      <span class="wordmark-text">Get Storage Simply</span>
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
@@ -17,7 +14,5 @@
       <a href="/disclosure/" {% if page.url == "/disclosure/" %}aria-current="page"{% endif %}>Disclosures</a>
       <a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
     </nav>
-    {% set latest = collections.guides | first %}
-    {% if latest %}<p class="checked" title="Date of the most recent fact check, America/New_York">Facts checked <time datetime="{{ latest.data.updated | dateISO }}">{{ latest.data.updated | dateShort }}</time></p>{% endif %}
   </div>
 </header>

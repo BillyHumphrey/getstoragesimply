@@ -4,17 +4,9 @@ ogType: article
 ---
 <article class="page wrap guide">
   <header class="page-head">
-    <p class="kicker">{{ kicker or "Local guide" }}</p>
     <h1>{{ title }}</h1>
     {% if dek %}<p class="dek">{{ dek }}</p>{% endif %}
-    <p class="byline">
-      Compiled by
-      <span>{{ site.author }}</span>
-      <span aria-hidden="true"> · </span>
-      I checked these facts
-      <time datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time>
-      <span class="byline-note">America/New_York</span>
-    </p>
+    <p class="byline">Checked <time datetime="{{ updated | dateISO }}">{{ updated | dateLong }}</time></p>
   </header>
 
   <figure class="banner">
@@ -33,7 +25,7 @@ ogType: article
         {% for r in related %}
         <a href="{{ r.url }}"><strong>{{ r.title }}</strong><span>{{ r.line }}</span></a>
         {% endfor %}
-        <a href="/guides/"><strong>All guides</strong><span>Everything I’ve published, newest first.</span></a>
+        <a href="/guides/"><strong>All guides</strong></a>
       </div>
     </nav>
     {% endif %}

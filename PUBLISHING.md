@@ -117,7 +117,7 @@ When a nightly page introduces a new operator, add a row to `logos.json` and sav
 permalink: /guides/<slug>/          # must equal the file name slug
 title: "Climate-controlled storage in Snellville, GA: only U-Haul locks your rent"
 seoTitle: "Climate-controlled storage in Snellville: only U-Haul locks"  # required when title is over 60 characters; becomes the <title> tag
-kicker: Snellville · Gwinnett County
+kicker: Snellville · Gwinnett County   # still required in front matter, but NOT shown on the page any more (kickers were removed Dec 8, 2026). Do not add a visible kicker.
 dek: One or two sentences on what the reader will learn.
 description: 110-160 characters. Lead with the finding and the target keyword, end with the check date. No operator list.
 published: 2026-12-03               # first publish date; set once, never change on later updates (feeds Article schema)
@@ -325,3 +325,13 @@ IndexNow lets the site tell Bing (and through Bing, DuckDuckGo and Yahoo) about 
 - `/guides/` groups guides by the front-matter `city`. Each city has a heading ("Duluth, GA") with an anchor id, and the "Jump to your city" dropdown at the top lists every group, cities A to Z and then "All of Atlanta & Gwinnett".
 - Both are generated from the guide files (`guideCityGroups` in `eleventy.config.js`). Never hand-edit the list. A new guide with a new `city` adds its own heading and dropdown entry.
 - Every new guide must have `city`. `check-page.mjs` fails a guide without it.
+
+## Declutter (Dec 8, 2026): less small writing, white background
+
+Billy: "Let's lose the cream and any non essential small writing that is indicative of AI. Most vibe coded sites have lots of text. Most non vibe coded sites save text for articles and essentials."
+
+- Background is white (`#ffffff`); section bands and subtle separation use a very light neutral gray (`#f5f6f7`) or thin hairlines. No cream.
+- Do not add small uppercase eyebrow/kicker labels, datelines, taglines, "Facts checked" tags in the header, decorative section headings with blurbs, or "sourced / dated / honest" trust trios. The layouts no longer render `kicker`.
+- Header is logo + nav. Footer is the logo, a few links (including Affiliate disclosure and Photo credits) and the copyright line.
+- Keep the essentials: the article text, Billy's homepage intro, and the per-fact sources and checked dates inside articles. Sources and checked dates stay, but keep them short and quiet (small, muted), for example "Checked Dec 7, 2026".
+- `check-page.mjs` fails a page if a kicker/dateline/eyebrow label is rendered, and still requires the checked-date byline, the Sources section and its dates.

@@ -4,7 +4,6 @@
   <p class="answer" id="answer-heading">{{ answer }}</p>
   {% if quickTake %}
   <div class="quick-take">
-    <h2 class="quick-take-title">The short version</h2>
     <ul>
       {% for item in quickTake %}<li>{{ item | safe }}</li>
       {% endfor %}

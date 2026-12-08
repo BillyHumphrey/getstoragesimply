@@ -88,7 +88,8 @@ else {
   if (linked < liCount) err(`${liCount - linked} source item(s) have no link`);
   if (!DATE_RE.test(src)) err('Sources section never states a date ("Sources were checked on <Month D, YYYY>")');
 }
-if (!/America\/New_York/.test(html)) err("byline timezone note missing (layouts/guide.njk should render it)");
+if (!/class="byline"[\s\S]{0,200}?<time/.test(html)) err("checked-date byline missing (layouts/guide.njk should render \"Checked <date>\")");
+if (/class="kicker"|class="dateline"|class="ledger-eyebrow"|class="wordmark-sub"/.test(html)) err("a small eyebrow/kicker label is back (removed Dec 8, 2026 declutter: no kickers, datelines or taglines)");
 if (!/href="\/disclosure\/"/.test(html)) err("link to /disclosure/ missing (footer/nav link)");
 if (/class="disc"|class="affiliate-box"/.test(html)) err("a per-page disclosure strip or box is back (removed Dec 8, 2026; disclosure lives only on /disclosure/)");
 if (!/application\/ld\+json/.test(html)) err("structured data missing");
