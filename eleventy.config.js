@@ -6,6 +6,8 @@ const TZ = "America/New_York";
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
+  // Browsers still ask for /favicon.ico at the site root.
+  eleventyConfig.addPassthroughCopy({ "src/assets/img/favicon.ico": "favicon.ico" });
   // IndexNow key file: must be served at the site root as plain text (see PUBLISHING.md).
   eleventyConfig.addPassthroughCopy({ "src/396b077f3a17e26c0f714f9f57084dd4.txt": "396b077f3a17e26c0f714f9f57084dd4.txt" });
 
@@ -18,6 +20,36 @@ export default function (eleventyConfig) {
         return new Date(db) - new Date(da);
       })
   );
+
+  // Photos: sources and crops are described in src/_data/photos.json (see CREDITS.md).
+  const photoData = JSON.parse(readFileSync("src/_data/photos.json", "utf8"));
+  const PHOTO_WIDTHS = { hero: [640, 1000], wide: [560, 900, 1400], card: [480, 720] };
+  const PHOTO_ASPECT = { hero: [5, 4], wide: [16, 7], card: [3, 2] };
+
+  // {% photo "packing", "hero", "(min-width: 900px) 520px, 100vw", true %}
+  // Last argument true = above the fold (loads right away); otherwise lazy.
+  eleventyConfig.addShortcode("photo", (key, variant, sizes, eager) => {
+    const p = photoData.photos[key];
+    if (!p || !PHOTO_WIDTHS[variant]) {
+      throw new Error(`photo shortcode: unknown photo "${key}" / variant "${variant}"`);
+    }
+    const widths = PHOTO_WIDTHS[variant];
+    const largest = widths[widths.length - 1];
+    const [aw, ah] = PHOTO_ASPECT[variant];
+    const height = Math.round((largest * ah) / aw);
+    const srcset = widths.map((w) => `/assets/photos/${key}-${variant}-${w}.webp ${w}w`).join(", ");
+    const load = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+    return `<img src="/assets/photos/${key}-${variant}-${largest}.webp" srcset="${srcset}" sizes="${sizes || "100vw"}" width="${largest}" height="${height}" alt="${p.alt.replace(/"/g, "&quot;")}" ${load} decoding="async">`;
+  });
+
+  // Which photo a guide gets: its own front-matter `photo`, else one from its topic's pool.
+  // The pick is stable per slug, so a guide keeps its photo and neighbours look different.
+  eleventyConfig.addFilter("photoKey", (topic, slug) => {
+    const pool = photoData.topics[topic] || photoData.topics.default;
+    let h = 0;
+    for (const ch of String(slug || "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return pool[h % pool.length];
+  });
 
   // YAML date-only values arrive as midnight UTC. Keep the calendar date.
   const asCalendarDate = (value) => {

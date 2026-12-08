@@ -29,8 +29,13 @@
   <meta name="twitter:image" content="{{ shareImage }}">
   <meta name="twitter:image:alt" content="Get Storage Simply: will your storage rent go up after you move in?">
   {% if ogType == "article" and updated %}<meta property="article:modified_time" content="{{ updated | dateISO }}">{% endif %}
+  <meta name="theme-color" content="#1F3A52">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/styles.css">
   {% set defaultSchema = {
     "@context": "https://schema.org",

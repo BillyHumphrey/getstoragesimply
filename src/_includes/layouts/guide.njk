@@ -17,6 +17,10 @@ ogType: article
     </p>
   </header>
 
+  <figure class="banner">
+    {% set pk = photo or (topic | photoKey(page.fileSlug)) %}{% photo pk, "wide", "(min-width: 960px) 960px, calc(100vw - 2rem)", true %}
+  </figure>
+
   <div class="prose">
     {% if answer %}{% include "partials/answer-box.njk" %}{% endif %}
     {% if picker %}{% include "partials/picker.njk" %}{% endif %}

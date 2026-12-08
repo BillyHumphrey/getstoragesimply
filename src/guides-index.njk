@@ -6,12 +6,18 @@ kicker: Guides
 dek: Guides I’ve put together for neighbors in Atlanta and Gwinnett. Newest first, each one dated.
 description: Guides to self-storage in Atlanta and Gwinnett County, compiled for my neighbors. Newest first, each with dated facts and sources.
 ---
+<figure class="banner banner-index">
+  {% photo "skyline", "wide", "(min-width: 760px) 672px, calc(100vw - 2rem)", true %}
+</figure>
 <ul class="guide-list">
 {%- for guide in collections.guides %}
   <li>
+    <a class="guide-thumb" href="{{ guide.url }}" tabindex="-1" aria-hidden="true">{% set pk = guide.data.photo or (guide.data.topic | photoKey(guide.fileSlug)) %}{% photo pk, "card", "(min-width: 640px) 200px, calc(100vw - 4rem)" %}</a>
+    <div class="guide-text">
     <h2><a href="{{ guide.url }}">{{ guide.data.title }}</a></h2>
     <p class="meta-line">{{ guide.data.kicker }} · Updated {{ guide.data.updated | dateLong }} · America/New_York</p>
     <p>{{ guide.data.dek }}</p>
+    </div>
   </li>
 {%- endfor %}
 </ul>

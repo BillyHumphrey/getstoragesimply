@@ -7,5 +7,6 @@ layout: layouts/base.njk
     <h1>{{ title }}</h1>
     {% if dek %}<p class="dek">{{ dek }}</p>{% endif %}
   </header>
+  {% if photo %}<figure class="banner">{% photo photo, "wide", "(min-width: 760px) 672px, calc(100vw - 2rem)", true %}</figure>{% endif %}
   {{ content | safe }}
 </article>

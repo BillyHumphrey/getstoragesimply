@@ -7,18 +7,28 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
 ---
 {% set panel = collections.guides | firstWithPicker %}
 {% set p = panel.data.picker if panel else null %}
-<section class="hero hero-intro">
+<section class="hero-band" aria-labelledby="home-title">
+  <div class="wrap hero-band-inner">
+    <div class="hero-band-copy">
+      <p class="dateline">Atlanta &amp; Gwinnett</p>
+      <h1 id="home-title">Will your storage rent go up after you move in?</h1>
+      <div class="btn-row">
+        {% if panel %}<a class="btn btn-brass" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn btn-brass" href="/guides/">Read the guides</a>{% endif %}
+        <a class="btn btn-ghost" href="/about/">How I put this together</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      {% photo "packing", "hero", "(min-width: 900px) 520px, calc(100vw - 2rem)", true %}
+    </figure>
+  </div>
+</section>
+
+<section class="hero-intro wrap">
   <div class="hero-copy">
-    <p class="dateline">Atlanta &amp; Gwinnett</p>
-    <h1>Will your storage rent go up after you move in?</h1>
     <div class="lede lede-story">
       <p><strong>Hey neighbor!</strong> I live right here in Gwinnett County and just like you, I wanted to know that the price I’m quoted for storage is the price I can actually count on. One of the biggest frustrations people have with renting storage units is finding what seems like a great deal, only to discover a few months later that your monthly rate has increased—sometimes substantially and with very little warning.</p>
       <p>That’s why I created this website. I want to take the guesswork out of renting a storage unit and help our community make informed decisions that save money over the long run. I’ve done the homework so you don’t have to. I review each storage company’s published pricing, their rate-lock policies, promotional offers, and advance notice requirements for price increases. Every piece of information I publish includes a source and a date, so you can verify it for yourself.</p>
       <p>My goal is simple: to help you find the best storage unit at the best possible price, understand exactly what you’re signing up for, and lock in your rate for as long as possible. You deserve to know what you’re getting before you hand over your hard-earned money. I believe good information makes for better decisions, and I want this website to be a resource you and your neighbors can trust.</p>
-    </div>
-    <div class="btn-row">
-      {% if panel %}<a class="btn" href="{{ panel.url }}">See who locks your rent</a>{% else %}<a class="btn" href="/guides/">Read the guides</a>{% endif %}
-      <a class="btn btn-secondary" href="/about/">How I put this together</a>
     </div>
   </div>
 
@@ -63,6 +73,7 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
   <div class="pick-grid">
     {%- for guide in collections.guides | head(3) %}
     <a class="pick" href="{{ guide.url }}">
+      <span class="pick-photo">{% set pk = guide.data.photo or (guide.data.topic | photoKey(guide.fileSlug)) %}{% photo pk, "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}</span>
       <span class="pick-kicker">{{ guide.data.kicker or "Local guide" }}</span>
       <span class="pick-title">{{ guide.data.title }}</span>
       <span class="pick-line">{{ guide.data.cardNote or guide.data.dek }}</span>
@@ -71,6 +82,15 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
     {%- endfor %}
   </div>
   <p class="section-more"><a href="/guides/">All guides →</a></p>
+</section>
+
+<section class="section local" aria-labelledby="local-heading">
+  <h2 class="section-title" id="local-heading">Right here at home</h2>
+  <div class="local-grid">
+    <figure>{% photo "skyline", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Downtown Atlanta</figcaption></figure>
+    <figure>{% photo "courthouse", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Gwinnett Historic Courthouse, Lawrenceville</figcaption></figure>
+    <figure>{% photo "lake", "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}<figcaption>Morning at a Lawrenceville lake</figcaption></figure>
+  </div>
 </section>
 
 <section class="trust" aria-labelledby="trust-heading">

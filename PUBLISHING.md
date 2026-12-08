@@ -313,3 +313,9 @@ IndexNow lets the site tell Bing (and through Bing, DuckDuckGo and Yahoo) about 
 - **Pages certificate or domain trouble:** not part of this job. Report it. (History: GitHub's HTTPS certificate once stuck until the custom domain was removed and re-added in Settings → Pages.)
 - **A source URL died or moved:** replace it with the current official page, and update `accessed`. If none exists, remove the claim.
 - **gh not signed in:** stop and report. Do not look for tokens elsewhere.
+
+## Look and photos (brand refresh, Dec 2026)
+
+- Palette: navy `#1f3a52`, cream `#faf6ee`, brass `#b8893a` (text uses `#7a5513`), clay `#a2411f` for outside links, charcoal `#232628`. Fonts: Fraunces (headings) and Source Sans 3 (body), self-hosted.
+- Every guide shows a banner photo. It is picked from `src/_data/photos.json` by the guide's `topic`, or set one by hand with `photo: <key>` in front matter. Do not add new photos without recording the source in `CREDITS.md` and `photos.json`.
+- Outside links keep their bold clay style and company logo. Do not change that.

@@ -1,0 +1,152 @@
+{
+  "topics": {
+    "climate-controlled": [
+      "corridor",
+      "garage",
+      "unpacking"
+    ],
+    "rate-locks": [
+      "doors",
+      "corridor"
+    ],
+    "rate-increases": [
+      "garage",
+      "doors"
+    ],
+    "default": [
+      "unpacking",
+      "corridor",
+      "doors"
+    ]
+  },
+  "photos": {
+    "packing": {
+      "pexelsId": 7203883,
+      "url": "https://www.pexels.com/photo/7203883/",
+      "photographer": "SHVETS production",
+      "photographerUrl": "https://www.pexels.com/@shvets-production/",
+      "title": "A man and woman packing fragile things into cardboard boxes while preparing to move",
+      "alt": "A man and a woman kneeling among cardboard boxes in a bright room, wrapping and packing belongings for a move",
+      "focal": [
+        0.45,
+        0.5
+      ],
+      "variants": [
+        "hero",
+        "wide",
+        "card"
+      ]
+    },
+    "corridor": {
+      "pexelsId": 5759145,
+      "url": "https://www.pexels.com/photo/5759145/",
+      "photographer": "David Slaager",
+      "photographerUrl": "https://www.pexels.com/@david-slaager-3875806/",
+      "title": "Steel storage units in an industrial warehouse with a blue hand truck",
+      "alt": "A clean indoor storage corridor with steel unit doors on both sides and a hand truck waiting on the concrete floor",
+      "focal": [
+        0.5,
+        0.58
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    },
+    "doors": {
+      "pexelsId": 851305,
+      "url": "https://www.pexels.com/photo/851305/",
+      "photographer": "Steve A Johnson",
+      "photographerUrl": "https://www.pexels.com/@steve/",
+      "title": "Three blue shutter doors numbered 9, 8, and 7",
+      "alt": "Three blue roll-up unit doors numbered 9, 8 and 7, with yellow posts in front of each",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    },
+    "garage": {
+      "pexelsId": 17181949,
+      "url": "https://www.pexels.com/photo/17181949/",
+      "photographer": "hi room",
+      "photographerUrl": "https://www.pexels.com/@hiroom/",
+      "title": "Spacious garage interior with storage shelves, tools, and a wheelbarrow",
+      "alt": "A roomy, tidy garage with wooden shelving along the wall, a wheelbarrow and plenty of open floor",
+      "focal": [
+        0.45,
+        0.5
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    },
+    "unpacking": {
+      "pexelsId": 4554377,
+      "url": "https://www.pexels.com/photo/4554377/",
+      "photographer": "cottonbro studio",
+      "photographerUrl": "https://www.pexels.com/@cottonbro/",
+      "title": "A couple unpacking boxes and looking at a photo album",
+      "alt": "A couple sitting among moving boxes, smiling as they look through a photo album together",
+      "focal": [
+        0.5,
+        0.45
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    },
+    "skyline": {
+      "pexelsId": 11599618,
+      "url": "https://www.pexels.com/photo/11599618/",
+      "photographer": "Connor Scott McManus",
+      "photographerUrl": "https://www.pexels.com/@connorscottmcmanus/",
+      "title": "The Atlanta skyline under a pink sunset",
+      "alt": "The Atlanta skyline at sunset, with high-rise towers against a pink and purple sky",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    },
+    "courthouse": {
+      "pexelsId": 14412985,
+      "url": "https://www.pexels.com/photo/14412985/",
+      "photographer": "Thomas K",
+      "photographerUrl": "https://www.pexels.com/@thomas-k-268383750/",
+      "title": "The Gwinnett Historic Courthouse in Lawrenceville, GA",
+      "alt": "The red-brick clock tower of the Gwinnett Historic Courthouse in Lawrenceville, Georgia",
+      "focal": [
+        0.4,
+        0.22
+      ],
+      "variants": [
+        "card"
+      ]
+    },
+    "lake": {
+      "pexelsId": 13038117,
+      "url": "https://www.pexels.com/photo/13038117/",
+      "photographer": "Thomas K",
+      "photographerUrl": "https://www.pexels.com/@thomas-k-268383750/",
+      "title": "Calm water reflecting trees during sunrise in Lawrenceville, Georgia",
+      "alt": "Morning light over a still lake with tall green trees along the far shore in Lawrenceville, Georgia",
+      "focal": [
+        0.5,
+        0.3
+      ],
+      "variants": [
+        "wide",
+        "card"
+      ]
+    }
+  }
+}

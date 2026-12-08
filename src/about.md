@@ -4,6 +4,7 @@ permalink: /about/
 title: About Get Storage Simply
 kicker: About
 dek: I live in Gwinnett. I’m your neighbor.
+photo: lake
 description: "An independent self-storage guide I put together for my neighbors in Gwinnett. How I research facilities, date my facts, and flag what I can’t verify."
 ---
 
