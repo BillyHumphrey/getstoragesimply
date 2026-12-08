@@ -8,7 +8,7 @@
       {
         "title": "How does pricing work with Public Storage?",
         "url": "https://help.publicstorage.com/rent-a-unit/rental-faqs/zzzz-Understanding_Pricing_and_Rent_Increases",
-        "accessed": "2026-12-06"
+        "accessed": "2026-12-07"
       },
       {
         "title": "Public Storage Terms & Conditions",
@@ -18,7 +18,7 @@
       {
         "title": "Public Storage \u2014 495 Buford Dr, Lawrenceville (facility page with Web Only Offer and promotion terms)",
         "url": "https://www.publicstorage.com/self-storage-ga-lawrenceville/289.html",
-        "accessed": "2026-12-06"
+        "accessed": "2026-12-07"
       },
       {
         "title": "Climate Controlled Storage Units near Lilburn, GA (Public Storage)",
@@ -168,12 +168,12 @@
     "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. I did not find a published notice period.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch. On December 7, 2026, the rate FAQ returned HTTP 403 to a standard web fetch and loaded through a plain command-line request.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
         "url": "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/",
-        "accessed": "2026-12-05"
+        "accessed": "2026-12-07"
       },
       {
         "title": "Climate-Controlled Storage in Lawrenceville, GA",
@@ -257,7 +257,7 @@
       {
         "title": "CubeSmart Self Storage FAQs",
         "url": "https://www.cubesmart.com/about-us/frequently-asked-questions/",
-        "accessed": "2026-12-05"
+        "accessed": "2026-12-07"
       },
       {
         "title": "CubeSmart \u2014 814 Buford Dr, Lawrenceville",
@@ -290,19 +290,19 @@
   },
   "uhaul": {
     "name": "U-Haul",
-    "rateLock": "U-Haul advertises a 1-Year Price Lock on base monthly rent for the first 12 months at U-Haul owned-and-managed locations. It applies to new customers and to additional units rented by existing customers. It does not apply to optional add-ons such as SafeStor insurance or late-payment fees, and it does not cover U-Box containers. After 12 months, rent may increase with 30 days' notice by email and letter.",
+    "rateLock": "U-Haul advertises a 1-Year Price Lock on base monthly rent for the first 12 months at U-Haul owned-and-managed locations. It applies to new customers and to additional units rented by existing customers. It does not apply to optional add-ons such as SafeStor insurance or late-payment fees, and it does not cover U-Box containers. After 12 months, rent may increase with 30 days' notice by email and letter. Announced March 2, 2026, at more than 2,100 U-Haul-owned and -operated facilities in the U.S. and Canada; U-Haul's Tips article says it applies to base rent only. The FAQ ties it to owned-and-managed locations; whether independent storage affiliates honor it is unconfirmed as of December 7, 2026.",
     "rateIncrease": "During the first 12 months from the contract start date, U-Haul says the base monthly rental rate will not change, even if you pay month-to-month. After that, increases may occur with 30 days' notice.",
     "climateNote": "U-Haul's Lawrenceville location pages say climate-controlled storage at those facilities keeps temperatures between 65\u00b0F and 85\u00b0F year-round, depending on the system.",
     "sources": [
       {
         "title": "U-Haul 1-Year Price Lock",
         "url": "https://www.uhaul.com/Storage/1-Year-Price-Lock/",
-        "accessed": "2026-12-05"
+        "accessed": "2026-12-07"
       },
       {
         "title": "U-Haul Self-Storage FAQs",
         "url": "https://www.uhaul.com/FrequentlyAskedQuestions/Self-Storage/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-07"
       },
       {
         "title": "U-Haul Moving & Storage of Snellville (2161 Hewatt Rd)",
@@ -323,6 +323,21 @@
         "title": "U-Haul \u2014 Self-storage near Suwanee, GA (search results)",
         "url": "https://www.uhaul.com/Storage/Suwanee-GA/Results/",
         "accessed": "2026-12-05"
+      },
+      {
+        "title": "U-Haul press release: Overcharged for Storage? U-Haul 1-Year Price Lock Delivers Certainty (March 2, 2026)",
+        "url": "https://www.uhaul.com/Articles/About/Overcharged-for-Storage-U-Haul-1-Year-Price-Lock-Delivers-Certainty-36937/",
+        "accessed": "2026-12-07"
+      },
+      {
+        "title": "U-Haul Tips: Storage Unit Prices: Lock in Your Rate for 1 Year (March 2, 2026)",
+        "url": "https://www.uhaul.com/Tips/u-haul-storage-unit-prices-lock-in-your-rate-for-1-year-36854/",
+        "accessed": "2026-12-07"
+      },
+      {
+        "title": "U-Haul Moving & Storage at Pleasant Hill Rd, Lawrenceville",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30044/863026/",
+        "accessed": "2026-12-07"
       }
     ],
     "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."

@@ -178,7 +178,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <div class="fold-body">
 <ul>
 <li>Pages read on December 7, 2026 (America/New_York). U-Haul, Public Storage and CubeSmart loaded normally.</li>
-<li>The Extra Space FAQ was blocked to a standard web fetch (HTTP 403) and loaded through a plain command-line request. It may also block the site’s automated link check.</li>
+<li>The Extra Space FAQ was blocked to a standard web fetch (HTTP 403) and loaded through a plain command-line request.</li>
 <li>I report policies, not rents. Unit prices move.</li>
 <li>If a manager tells you something different, believe the agreement in front of you. I’ll update this page when I can verify the change.</li>
 </ul>
