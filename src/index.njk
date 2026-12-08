@@ -68,22 +68,6 @@ description: "Will your storage rent go up after you move in? Dated, sourced fac
 </section>
 {% endif %}
 
-<section class="section" aria-labelledby="latest-heading">
-  <h2 class="section-title" id="latest-heading">Guides for my neighbors</h2>
-  <div class="pick-grid">
-    {%- for guide in collections.guides | head(3) %}
-    <a class="pick" href="{{ guide.url }}">
-      <span class="pick-photo">{% set pk = guide.data.photo or (guide.data.topic | photoKey(guide.fileSlug)) %}{% photo pk, "card", "(min-width: 760px) 360px, calc(100vw - 2rem)" %}</span>
-      <span class="pick-kicker">{{ guide.data.kicker or "Local guide" }}</span>
-      <span class="pick-title">{{ guide.data.title }}</span>
-      <span class="pick-line">{{ guide.data.cardNote or guide.data.dek }}</span>
-      <span class="pick-meta">Checked {{ guide.data.updated | dateShort }}</span>
-    </a>
-    {%- endfor %}
-  </div>
-  <p class="section-more"><a href="/guides/">All guides →</a></p>
-</section>
-
 <section class="section local" aria-labelledby="local-heading">
   <h2 class="section-title" id="local-heading">Right here at home</h2>
   <div class="local-grid">
