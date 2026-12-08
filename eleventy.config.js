@@ -6,6 +6,8 @@ const TZ = "America/New_York";
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
+  // IndexNow key file: must be served at the site root as plain text (see PUBLISHING.md).
+  eleventyConfig.addPassthroughCopy({ "src/396b077f3a17e26c0f714f9f57084dd4.txt": "396b077f3a17e26c0f714f9f57084dd4.txt" });
 
   eleventyConfig.addCollection("guides", (api) =>
     api
