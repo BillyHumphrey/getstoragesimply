@@ -66,5 +66,8 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
+  {% if page.url != "/404.html" %}
+  <script data-goatcounter="https://getstoragesimply.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  {% endif %}
 </body>
 </html>

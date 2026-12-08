@@ -4,10 +4,10 @@ permalink: /privacy/
 title: Privacy policy
 kicker: Disclosures
 dek: This is a static website. I try to collect as little as possible.
-description: "Privacy policy for Get Storage Simply, a static self-storage guide with no user accounts. What I collect now, and what changes if analytics are added."
+description: "Privacy policy for Get Storage Simply, a static self-storage guide with no user accounts. I use GoatCounter, a privacy-friendly visitor counter with no cookies."
 ---
 
-Effective date: December 1, 2026.
+Effective date: December 7, 2026.
 
 This is a static website. I don't offer accounts, newsletters, or comments, and I don't ask you to submit a form. I try to collect as little as possible.
 
@@ -15,7 +15,9 @@ This is a static website. I don't offer accounts, newsletters, or comments, and 
 
 The computer that hosts this site — GitHub Pages — may automatically receive standard server logs such as your IP address, browser type, and the pages you request. I don't control every log a host keeps. I don't use those logs to identify you, and I don't sell personal information.
 
-This site does not include a third-party analytics script.
+## Visitor counts
+
+I use [GoatCounter](https://www.goatcounter.com/help/privacy), a privacy-friendly visitor counter. It doesn't use cookies and doesn't track you personally. It records page views, the site that sent you here, and rough details about your browser, screen size, and country, counted in totals rather than tied to individual people.
 
 ## Affiliate links and cookies later
 
