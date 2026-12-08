@@ -11,6 +11,35 @@ export default function (eleventyConfig) {
   // IndexNow key file: must be served at the site root as plain text (see PUBLISHING.md).
   eleventyConfig.addPassthroughCopy({ "src/396b077f3a17e26c0f714f9f57084dd4.txt": "396b077f3a17e26c0f714f9f57084dd4.txt" });
 
+  // Guides grouped by city for the /guides/ page ("Jump to your city" dropdown + one section per city).
+  // Built from each guide's front-matter `city`, so a new guide with a new city adds a group by itself.
+  // Region-wide guides (city "Atlanta & Gwinnett") form the group "All of Atlanta & Gwinnett", listed last.
+  const REGION_CITY = "Atlanta & Gwinnett";
+  const slugifyCity = (s) => String(s).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  eleventyConfig.addCollection("guideCityGroups", (api) => {
+    const groups = new Map();
+    for (const guide of api.getFilteredByGlob("src/guides/*.{md,njk}")) {
+      const city = String(guide.data.city || "").trim();
+      const region = !city || city === REGION_CITY;
+      const key = region ? REGION_CITY : city;
+      if (!groups.has(key)) {
+        groups.set(key, {
+          city: key,
+          region,
+          label: region ? "All of Atlanta & Gwinnett" : `${key}, ${guide.data.state || "GA"}`,
+          id: region ? "all-of-atlanta-and-gwinnett" : slugifyCity(key),
+          guides: [],
+        });
+      }
+      groups.get(key).guides.push(guide);
+    }
+    const when = (g) => new Date(g.data.updated || g.data.date || g.date).getTime();
+    const out = [...groups.values()];
+    for (const g of out) g.guides.sort((a, b) => when(b) - when(a));
+    out.sort((a, b) => (a.region - b.region) || a.city.localeCompare(b.city, "en"));
+    return out;
+  });
+
   eleventyConfig.addCollection("guides", (api) =>
     api
       .getFilteredByGlob("src/guides/*.{md,njk}")

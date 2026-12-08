@@ -21,12 +21,3 @@
     {% if latest %}<p class="checked" title="Date of the most recent fact check, America/New_York">Facts checked <time datetime="{{ latest.data.updated | dateISO }}">{{ latest.data.updated | dateShort }}</time></p>{% endif %}
   </div>
 </header>
-<div class="disc">
-  <div class="wrap">
-    {% if affiliates.live %}
-    <strong>Disclosure:</strong> some links here are affiliate links and are marked “affiliate link.” They pay me if you sign up. <a href="/disclosure/">The details</a>
-    {% else %}
-    <strong>Disclosure:</strong> none of the links here pay me today. If that ever changes, I’ll mark them. <a href="/disclosure/">The details</a>
-    {% endif %}
-  </div>
-</div>

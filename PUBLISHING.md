@@ -122,7 +122,7 @@ dek: One or two sentences on what the reader will learn.
 description: 110-160 characters. Lead with the finding and the target keyword, end with the check date. No operator list.
 published: 2026-12-03               # first publish date; set once, never change on later updates (feeds Article schema)
 updated: 2026-12-03                 # the date you checked the facts (America/New_York)
-city: Snellville
+city: Snellville                    # required. The city the guide is about, spelled like the existing guides (Lawrenceville, Snellville, ...). The /guides/ page groups guides under a heading for each city and lists every city in its "Jump to your city" dropdown, built at build time. For a guide that covers the whole area, use exactly: Atlanta & Gwinnett (it goes in the "All of Atlanta & Gwinnett" group, listed last).
 state: GA
 topic: climate-controlled           # or rate-locks, boat-rv, vehicle, explainer ...
 cardNote: Optional. One line for the homepage card.
@@ -172,7 +172,7 @@ facilities:                         # omit for explainers with no facility table
 ---
 ```
 
-Do not set `layout`; the guide layout comes from `src/guides/guides.11tydata.js` (it adds the byline, the America/New_York note, the affiliate disclosure box, and structured data).
+Do not set `layout`; the guide layout comes from `src/guides/guides.11tydata.js` (it adds the byline, the America/New_York note, the photo banner, and structured data).
 
 **Body** (about 600 to 900 visible words, plain, specific, no hype). The layout renders the answer box and the glance table before the body. Then, in this order:
 1. `## What this means for you`: a `<ul class="tips">` of 3 to 5 one-liners.
@@ -184,7 +184,7 @@ Explainers with no facility table can skip `facilities` and `tableFold` but stil
 
 **Homepage:** it is built from the guide files. The newest guide that has a `picker` feeds the hero "ledger" card, and its `homeStats` feed the "Start with the numbers" block. Newest three guides show as cards using `cardNote`. You do not edit `src/index.njk`.
 
-**Disclosure:** the guide layout renders the affiliate/disclosure box automatically. A slim disclosure strip under the header says whether any affiliate link is live. It reads `affiliates.live`, so never write that language by hand. Do not hand-write affiliate language. Leave `affiliates.json` alone. If an operator's sources cannot be checked, say so on the page.
+**Disclosure:** there is no disclosure strip, banner or box on individual pages (removed Dec 8, 2026 at Billy's request). The affiliate disclosure lives only on the `/disclosure/` page, which the header nav ("Disclosures") and the footer link to. Do not add a disclosure statement to a page. Do not hand-write affiliate language. Leave `affiliates.json` alone. If an operator's sources cannot be checked, say so on the page.
 
 Use curly apostrophes and quotes and the em dash the way the reference page does. Keep dates as "December 3, 2026" in prose and `2026-12-03` in front matter.
 
@@ -319,3 +319,9 @@ IndexNow lets the site tell Bing (and through Bing, DuckDuckGo and Yahoo) about 
 - Palette: navy `#1f3a52`, cream `#faf6ee`, brass `#b8893a` (text uses `#7a5513`), clay `#a2411f` for outside links, charcoal `#232628`. Fonts: Fraunces (headings) and Source Sans 3 (body), self-hosted.
 - Every guide shows a banner photo. It is picked from `src/_data/photos.json` by the guide's `topic`, or set one by hand with `photo: <key>` in front matter. Do not add new photos without recording the source in `CREDITS.md` and `photos.json`.
 - Outside links keep their bold clay style and company logo. Do not change that.
+
+## Guides page: city groups (Dec 2026)
+
+- `/guides/` groups guides by the front-matter `city`. Each city has a heading ("Duluth, GA") with an anchor id, and the "Jump to your city" dropdown at the top lists every group, cities A to Z and then "All of Atlanta & Gwinnett".
+- Both are generated from the guide files (`guideCityGroups` in `eleventy.config.js`). Never hand-edit the list. A new guide with a new `city` adds its own heading and dropdown entry.
+- Every new guide must have `city`. `check-page.mjs` fails a guide without it.
