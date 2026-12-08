@@ -4,5 +4,10 @@
   "base_branch": "main",
   "draft_branch_prefix": "draft/",
   "site_url": "https://getstoragesimply.com",
-  "notes": "approval_required=true: each night's page goes on draft/<slug> and is NOT merged. Billy approves in chat, then scripts/approve.sh <slug> merges it to main and publishes. Set to false (after the first week, with Billy's OK) and the nightly run merges its own page after the checks pass. See PUBLISHING.md."
+  "notes": "approval_required=true: each night's page goes on draft/<slug> and is NOT merged. Billy approves in chat, then scripts/approve.sh <slug> merges it to main and publishes. Set to false (after the first week, with Billy's OK) and the nightly run merges its own page after the checks pass. See PUBLISHING.md.",
+  "indexnow": {
+    "key": "396b077f3a17e26c0f714f9f57084dd4",
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "notes": "IndexNow tells Bing (and via Bing, DuckDuckGo and Yahoo) about new or changed pages. No account needed. The key is public: it is served at https://getstoragesimply.com/<key>.txt from src/<key>.txt. scripts/approve.sh pings the new guide, the homepage and /guides/ after a page goes live; a failed ping only warns. Manual full submit: node scripts/indexnow-ping.mjs"
+  }
 }

@@ -52,3 +52,9 @@ done
 home="$(curl -s -o /dev/null -w '%{http_code}' "${SITE_URL}/")"
 curl -s "${SITE_URL}/sitemap.xml" | grep -q "${URL_PATH}" || die "page is live but missing from the live sitemap.xml"
 echo "LIVE: ${SITE_URL}${URL_PATH} (HTTP $code, homepage HTTP $home, in sitemap)"
+
+# Optional: tell IndexNow (Bing, and through it DuckDuckGo and Yahoo) about the new guide,
+# the homepage and /guides/. Never fails the publish: any problem is only a warning.
+if node scripts/indexnow-ping.mjs "${SITE_URL}${URL_PATH}" "${SITE_URL}/" "${SITE_URL}/guides/"; then :; else
+  echo "WARNING: IndexNow ping did not succeed. The page is still live; nothing to fix for publishing."
+fi

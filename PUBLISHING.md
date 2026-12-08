@@ -29,7 +29,8 @@ cd /workspace/storage-site && git status --short   # must be clean; if not, stop
 | `publishing-config.json` | `approval_required` (true = drafts only) and `max_open_drafts`. |
 | `src/guides/<slug>.md` | One guide per file. Reference page: `src/guides/lawrenceville-ga-climate-controlled.md`. |
 | `src/_data/operators.json` | Company-wide policy notes with sources and `accessed` dates. Reuse and update. |
-| `scripts/` | `open-drafts.sh`, `start-page.sh`, `publish-draft.sh`, `approve.sh`, `reject.sh`, `check-page.mjs`, `backlog.mjs`. |
+| `scripts/` | `open-drafts.sh`, `start-page.sh`, `publish-draft.sh`, `approve.sh`, `reject.sh`, `check-page.mjs`, `backlog.mjs`, `indexnow-ping.mjs`. |
+| `src/<indexnow-key>.txt` | IndexNow key file, copied to the site root by `eleventy.config.js`. The key is in `publishing-config.json` under `indexnow.key`. Do not delete or rename it. |
 
 The `/guides/` index, the homepage "Latest guides" block, and `sitemap.xml` are generated from the guide files. A new guide shows up in all three automatically. You do not edit them.
 
@@ -247,6 +248,7 @@ Nights with nothing to do (drafts at the limit, backlog empty) get one short lin
   ```
 
   It rebases the branch on current `main`, rebuilds, re-runs the checks, moves the backlog item to the Published section with today's date and URL, fast-forward merges into `main`, pushes, deletes the branch, waits for the GitHub Pages deploy, and confirms the live URL returns HTTP 200 and is in the live sitemap. Report the live URL back.
+  After that it pings IndexNow with the new guide URL, the homepage and `/guides/` (see "IndexNow" below). A failed ping only prints a `WARNING:` line; the page is still published.
 - **Billy asks for changes:** `git checkout draft/<slug>`, edit, run `scripts/publish-draft.sh <slug>` again (it commits and pushes the update), and send the new summary.
 - **Billy rejects it:** `scripts/reject.sh <slug>` deletes the branch and the idea returns to the queue. Use `scripts/reject.sh <slug> --skip "reason"` to retire the idea instead.
 - **Billy approves several drafts:** approve oldest first, one `approve.sh` call each.
@@ -292,6 +294,16 @@ Order of attack: (1) rate-lock and rent-increase explainers (the moat), (2) the 
 | Privacy-friendly analytics (GoatCounter or Cloudflare Web Analytics), then update `/privacy/` | Right now there is no visitor data at all | Billy signs up; then the site adds the snippet |
 | Local mentions: Gwinnett Chamber resources page, local subreddits for Gwinnett towns, Nextdoor neighborhood posts, Facebook community groups. Post as a helpful neighbor with one specific, sourced finding, never as a link drop | Real local links and referral visits | Billy approves each post |
 | Backlink outreach: local moving blogs, relocation guides, HOA and church newsletters, journalists covering rent increases. Offer the dated rate-lock table as a source | Links from relevant local sites | Drafts only; Billy approves each email |
+
+## IndexNow (added December 7, 2026)
+
+IndexNow lets the site tell Bing (and through Bing, DuckDuckGo and Yahoo) about new or changed pages. It needs no account and no sign-in, so it works without Google Search Console.
+
+- **Key:** `publishing-config.json` → `indexnow.key`. The same key is a plain-text file at the site root: `src/<key>.txt`, served at `https://getstoragesimply.com/<key>.txt`. The key is public by design.
+- **Automatic:** `scripts/approve.sh <slug>` pings IndexNow after the page is confirmed live, with the new guide URL, the homepage and `/guides/`. If the ping fails, it prints `WARNING: IndexNow ping did not succeed.` and the publish still counts as done. Do not re-run `approve.sh` because of that warning.
+- **Manual full submit** (all URLs in the live sitemap): `node scripts/indexnow-ping.mjs`. For specific URLs: `node scripts/indexnow-ping.mjs /guides/<slug>/`. HTTP 200 or 202 means accepted.
+- **First full submit:** December 7, 2026, 14 sitemap URLs, HTTP 202 (accepted).
+- IndexNow does not reach Google. Google discovery still depends on Search Console or natural crawling.
 
 ## If something goes wrong
 
