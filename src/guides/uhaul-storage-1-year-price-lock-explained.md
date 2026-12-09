@@ -37,6 +37,7 @@ homeStats:
 related:
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent in Lawrenceville, and who can raise it." }
   - { title: "Public Storage can raise your rent: 30 days’ notice, no cap", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
+  - { title: "Extra Space storage rent increase: no lock, raises often in summer", url: "/guides/extra-space-rent-increases-explained/", line: "No rate lock, summer raises, and what prepaying does." }
   - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "Two Snellville U-Haul stores, and who else is nearby." }
 glance:
   caption: "U-Haul’s lock next to three big chains with Gwinnett stores, from each company’s own pages. Checked Dec 7, 2026."

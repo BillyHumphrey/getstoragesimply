@@ -50,6 +50,7 @@ related:
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent in Lawrenceville, and who can raise it." }
   - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "Five Public Storage stores, and what “climate-controlled” means at each brand." }
   - { title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same climate check for Lilburn." }
+  - { title: "Extra Space storage rent increase: no lock, raises often in summer", url: "/guides/extra-space-rent-increases-explained/", line: "No rate lock, summer raises, and what prepaying does." }
   - { title: "U-Haul storage price lock: 12 months, base rent only", url: "/guides/uhaul-storage-1-year-price-lock-explained/", line: "What U-Haul’s 12-month lock covers, and what it leaves out." }
 ---
 

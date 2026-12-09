@@ -165,15 +165,15 @@
   },
   "extra-space": {
     "name": "Extra Space Storage",
-    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while also noting that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks.",
-    "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. I did not find a published notice period.",
+    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while the same answer notes that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks. None of 11 Gwinnett facility pages checked December 8, 2026 mentioned a rate lock.",
+    "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. Its FAQ pages do not state a notice period. In replies dated November 2026 on its BBB complaints page, Extra Space quotes section 4 of its lease (rent, fees and charges may change at any time upon 30 days' notice) and says notices go by email or first-class mail; a Georgia lease was not seen, so the 30-day figure is unconfirmed for Georgia.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
-    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch. On December 7, 2026, the rate FAQ returned HTTP 403 to a standard web fetch and loaded through a plain command-line request.",
+    "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch. On December 7, 2026, the rate FAQ returned HTTP 403 to a standard web fetch and loaded through a plain command-line request. On December 8, 2026, the rate FAQ, lease FAQ, fees, promotions, first-month-free, past-due, size-change and current-customer FAQs, the terms of use, and all 11 Gwinnett facility pages listed in sources loaded normally to a plain command-line request (curl -A 'Mozilla/5.0'). The BBB complaints page returned HTTP 403 to that request and loaded through a standard web fetch.",
     "sources": [
       {
         "title": "Is My Price Guaranteed for As Long As I Rent? (Extra Space FAQ)",
         "url": "https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/",
-        "accessed": "2026-12-07"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Climate-Controlled Storage in Lawrenceville, GA",
@@ -183,27 +183,27 @@
       {
         "title": "Extra Space Storage at 840 Scenic Hwy, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000001157/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 98 Hurricane Shoals Rd NE, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000305/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 2040 Lawrenceville Hwy, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000518/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 2044 Old Norcross Rd, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000519/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 3564 Lawrenceville Hwy, Lawrenceville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/lawrenceville/1000000534/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Self Storage in Snellville, GA (Extra Space directory)",
@@ -213,27 +213,27 @@
       {
         "title": "Extra Space Storage at 2350 Ronald Reagan Pkwy, Snellville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/1000001488/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 3942 US-78, Snellville",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/snellville/500895/",
-        "accessed": "2026-12-02"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 2801 N Berkeley Lake Rd NW, Duluth",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000527/",
-        "accessed": "2026-12-03"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 1790 Peachtree Industrial Blvd, Duluth",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000528/",
-        "accessed": "2026-12-03"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage at 3357 Breckinridge Blvd, Duluth",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/duluth/1000000529/",
-        "accessed": "2026-12-03"
+        "accessed": "2026-12-08"
       },
       {
         "title": "Extra Space Storage \u2014 Suwanee directory",
@@ -241,12 +241,42 @@
         "accessed": "2026-12-05"
       },
       {
-        "title": "Extra Space Storage \u2014 3130 Peachtree Pkwy, Suwanee (blocked 2026-12-05)",
+        "title": "Extra Space Storage \u2014 3130 Peachtree Pkwy, Suwanee",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/suwanee/1000001014/",
-        "accessed": "2026-12-05"
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "What Are the Terms of a Lease? (Extra Space FAQ)",
+        "url": "https://www.extraspace.com/self-storage/faq/what-are-the-terms-of-a-lease/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "Are There Additional Fees Included With My Monthly Rate? (Extra Space FAQ)",
+        "url": "https://www.extraspace.com/self-storage/faq/are-there-additional-fees-included-with-my-monthly-rate/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "Does Extra Space Storage Offer Sales and Promotions? (Extra Space FAQ)",
+        "url": "https://www.extraspace.com/self-storage/faq/do-you-offer-self-storage-sales-and-promotions/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "Does Extra Space Storage Offer First Month Free Storage? (Extra Space FAQ)",
+        "url": "https://www.extraspace.com/self-storage/faq/does-extra-space-storage-offer-one-month-free-storage/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "Extra Space Terms of Use (revised Feb 3, 2026)",
+        "url": "https://www.extraspace.com/policies/terms/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "title": "Extra Space Management complaints (BBB) \u2014 Extra Space's own replies quoting its lease",
+        "url": "https://www.bbb.org/us/ut/cottonwood-heights/profile/storage-units/extra-space-management-inc-1166-4001764/complaints",
+        "accessed": "2026-12-08"
       }
     ],
-    "promoNote": "The 840 Scenic Hwy facility page, opened December 1, 2026, showed a 'Web Rate' beside a higher 'In Store' price for each available unit."
+    "promoNote": "On December 8, 2026, 11 Gwinnett facility pages (Lawrenceville, Snellville, Duluth, Suwanee) showed a 'Web Rate' below the 'In Store' price on every unit card: about 25-53% lower across 165 units (median 43%). Promotions such as first month free are for new customers only and do not cover taxes, insurance or admin fees."
   },
   "cubesmart": {
     "name": "CubeSmart",
