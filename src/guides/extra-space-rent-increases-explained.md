@@ -25,7 +25,7 @@ glance:
     - name: Extra Space
       src: https://www.extraspace.com/self-storage/faq/is-my-price-guaranteed-for-as-long-as-i-rent/
       lock: { tone: bad, mark: "✗", text: "None", note: "Prepay up to 6 months" }
-      notice: { tone: warn, mark: "?", text: "30 days, per its replies", note: "Not on its FAQ" }
+      notice: { tone: warn, mark: "?", text: "30 days, per lease quote", note: "Not on its FAQ; GA lease not seen" }
       gap: { tone: warn, mark: "↓", text: "~25–53% lower online", note: "11 Gwinnett pages" }
       fee: { tone: warn, mark: "$", text: "One-time setup fee", note: "Amount not shown" }
     - name: U-Haul
@@ -72,7 +72,7 @@ related:
 <ul class="tips">
 <li><strong>Budget for a raise.</strong> Nothing I found says how soon the first one can come.</li>
 <li><strong>Watch the spring and summer.</strong> Extra Space names summer as a common time for increases.</li>
-<li><strong>Find the “suggested rental rate” in your lease.</strong> Extra Space says that’s the market rate when you sign.</li>
+<li><strong>Find the “suggested rental rate” in your lease.</strong> In a complaint reply, Extra Space called it the market rate at signing.</li>
 <li><strong>Keep your email and mailing address current.</strong> Extra Space says rate notices go by email or first-class mail.</li>
 <li><strong>Want a fixed rate for a year?</strong> Of the four chains above, only U-Haul publishes a 12-month lock.</li>
 </ul>
@@ -82,7 +82,7 @@ related:
 <p class="next-step-sub">If I were renting, I’d take this list to the office. Get the answers in writing if your budget depends on them.</p>
 <ul class="checklist">
 <li><strong>Which rate goes in my lease?</strong> The web rate or the in-store price?</li>
-<li><strong>What is the suggested rental rate on my lease?</strong> That shows the gap a raise could close.</li>
+<li><strong>What is the suggested rental rate on my lease?</strong> Compare it with what I’ll actually pay.</li>
 <li><strong>If I prepay 6 months, is my rent locked for those months?</strong> Ask for it in writing.</li>
 <li><strong>When could my first raise come?</strong> The FAQ names no waiting period.</li>
 <li><strong>How much notice will I get, and how?</strong> Ask to see the notice section of your Georgia lease.</li>
@@ -93,7 +93,7 @@ related:
 
 ## The details
 
-Open any section. Every fact below comes from Extra Space’s own pages, checked December 8, 2026, unless a line says otherwise.
+Open any section. Every fact below comes from Extra Space’s own pages or its own public replies, checked December 8, 2026, unless a line says otherwise.
 
 <details class="fold">
 <summary>Extra Space’s rate policy, in its words</summary>
