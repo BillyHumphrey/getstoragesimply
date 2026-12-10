@@ -283,7 +283,7 @@ The site already ships the technical SEO (canonical, Open Graph and Twitter shar
 
 `BACKLOG.md` is ordered by this plan. Take the first item without a status, as step 1 says. The keyword phrases come from Google autocomplete (suggestqueries.google.com) on December 5, 2026. Autocomplete shows that people type a phrase. It does not give search volume, and none is claimed here. Competitors seen in web search that day: operator city pages for city queries; StorageCafe, UnitSight, StorageUnitCosts and Public Storage's own blog for "how much is a storage unit in Atlanta"; Avvo, StoragePUG and bill-tracker pages for Georgia rent-increase law; operator pages for rate-lock queries. None of them compares companies' rate-lock and notice policies side by side for Gwinnett. That gap is the site's lane.
 
-Order of attack: (1) rate-lock and rent-increase explainers (the moat), (2) the Georgia law page, (3) the Gwinnett hub page, (4) the next city pages, (5) cheap-storage and move-in-special angles.
+Order of attack: (1) rate-lock and rent-increase explainers (the moat), (2) the Georgia law page, (3) the Gwinnett hub page, (4) the next city pages, (5) cheap-storage and move-in-special angles. **Changed December 10, 2026:** Billy dropped the Georgia law page and asked for new city guides next, starting with Buford. Follow the order in `BACKLOG.md`.
 
 ### Off-page steps (Billy or a signed-in session; the nightly job never does these)
 
