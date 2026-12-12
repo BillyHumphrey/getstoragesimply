@@ -2,7 +2,6 @@
 
 Priority order for the next guides, ranked on December 5, 2026 for search (see “Keyword plan” in PUBLISHING.md). Items 16, 17, 18, 28, 7, 15 and 14 moved up. Items 31-37 were added. Item numbers did not change. The first published page is *Climate-controlled storage in Lawrenceville, GA* and is not repeated here. Each item is sized as one night of research and writing. On December 10, 2026, Billy asked for new city guides next, so the city pages moved to the top, starting with Buford; the Georgia law page (31) was dropped.
 
-7. **Climate-controlled storage in Buford, GA.** Include Lake Lanier-adjacent demand without turning the page into a lakes guide. **SEO:** keyword `climate controlled storage buford ga` (autocomplete confirmed; `storage units buford ga` and `storage facilities buford ga` also suggested). _[status: in-review · draft/climate-controlled-storage-buford-ga · 2026-12-11]_
 15. **Climate-controlled storage in Norcross, GA.** **SEO:** keyword `climate controlled storage norcross ga` (autocomplete confirmed).
 14. **Climate-controlled storage in Peachtree Corners, GA.** **SEO:** keyword `storage units peachtree corners ga`. Autocomplete shows people searching operators there by name (Midgard, Devon, CubeSmart), so cover those.
 36. **Storage units in Sugar Hill, GA: climate control and rate policy.** **SEO:** keyword `storage units sugar hill ga` (autocomplete shows Extra Space and Midgard queries for Sugar Hill, so cover both).
@@ -45,3 +44,4 @@ Item numbers are stable IDs. Never renumber. Status is a trailing marker on the 
 - 2026-12-06 — [Public Storage rate increases, explained](https://getstoragesimply.com/guides/public-storage-rent-increases-explained/) (backlog #17)
 - 2026-12-07 — [U-Haul’s 1-Year Price Lock, explained](https://getstoragesimply.com/guides/uhaul-storage-1-year-price-lock-explained/) (backlog #16)
 - 2026-12-09 — [Extra Space prepay and summer rate changes, explained](https://getstoragesimply.com/guides/extra-space-rent-increases-explained/) (backlog #18)
+- 2026-12-12 — [Climate-controlled storage in Buford, GA](https://getstoragesimply.com/guides/climate-controlled-storage-buford-ga/) (backlog #7)
