@@ -1,7 +1,7 @@
 {
   "public-storage": {
     "name": "Public Storage",
-    "rateLock": "No company-wide post-move-in rate lock found in Public Storage's policy pages as of December 6, 2026. On December 6, 2026, one Lawrenceville facility page (1395 Pleasant Hill Road) showed a banner reading \"Enjoy the same monthly rate for your first year.\" with no linked terms; what it covers is unconfirmed.",
+    "rateLock": "No company-wide post-move-in rate lock found in Public Storage's policy pages as of December 6, 2026. On December 6, 2026, one Lawrenceville facility page (1395 Pleasant Hill Road) showed a banner reading \"Enjoy the same monthly rate for your first year.\" with no linked terms; what it covers is unconfirmed. Neither Buford facility page opened December 11, 2026 showed a post-move-in lock; each page says you can lock in a price by reserving for free, which is a reservation, not a lease lock.",
     "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its rate-increase article (opened December 6, 2026) says there is no universal schedule and that timing and amount vary by account, unit and location; no cap is published. Its website terms say a reservation guarantees the price, not the availability of a specific unit, that promotions cover the rental fee only and are for new customers, and that online pricing applies only to online reservations and rentals. Facility pages opened December 6, 2026 listed a one-time $29 admin fee on new rentals.",
     "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, and its Duluth facility pages, opened December 3, 2026, say Public Storage does not guarantee temperature or humidity ranges, and that features vary by location and unit.",
     "sources": [
@@ -159,13 +159,28 @@
         "title": "Public Storage \u2014 2080 Briarcliff Road NE, Atlanta",
         "url": "https://www.publicstorage.com/self-storage-ga-atlanta/348.html",
         "accessed": "2026-12-06"
+      },
+      {
+        "title": "Climate Controlled Storage Units near Buford, GA (Public Storage)",
+        "url": "https://www.publicstorage.com/self-storage-ga-buford/climate-controlled-storage-units",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Public Storage \u2014 4266 Hamilton Mill Rd, Buford",
+        "url": "https://www.publicstorage.com/self-storage-ga-buford/6312.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Public Storage \u2014 2914 Buford Dr, Buford",
+        "url": "https://www.publicstorage.com/self-storage-ga-buford/7264.html",
+        "accessed": "2026-12-11"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
   },
   "extra-space": {
     "name": "Extra Space Storage",
-    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while the same answer notes that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks. None of 11 Gwinnett facility pages checked December 8, 2026 mentioned a rate lock.",
+    "rateLock": "No automatic post-move-in rate lock found. Extra Space's public FAQ says the original monthly rate is not guaranteed for the life of the rental and offers prepaying up to six months as a way to lock in the monthly rate, while the same answer notes that rates can increase from time to time due to operating costs. Confirm in writing what a prepayment locks. None of 11 Gwinnett facility pages checked December 8, 2026 mentioned a rate lock. None of 7 Buford facility pages checked December 11, 2026 mentioned a rate lock.",
     "rateIncrease": "Leases are month-to-month. The same FAQ says rates often increase in in-demand seasons such as summer, and that administrative charges and insurance costs can also affect monthly rates. Its FAQ pages do not state a notice period. In replies dated November 2026 on its BBB complaints page, Extra Space quotes section 4 of its lease (rent, fees and charges may change at any time upon 30 days' notice) and says notices go by email or first-class mail; a Georgia lease was not seen, so the 30-day figure is unconfirmed for Georgia.",
     "climateNote": "Extra Space's public materials describe climate-controlled units as typically maintained between 55\u00b0F and 80\u00b0F year-round. That is a typical range, not a lease guarantee unless the contract says so.",
     "verificationNote": "On December 1, 2026, Extra Space pages returned HTTP 403 to a plain command-line request but loaded through a standard web fetch. I read the rate FAQ, the Lawrenceville climate-controlled directory, and the facility pages for 98 Hurricane Shoals Rd NE, 840 Scenic Hwy, 2040 Lawrenceville Hwy, 2044 Old Norcross Rd, and 3564 Lawrenceville Hwy. I did not find a facility page for 875 Marathon Pkwy; that row uses the directory listing. On November 18, 2026, the same Extra Space site was blocked to my crawler. On December 2, 2026, Extra Space pages again returned HTTP 403 to a plain command-line request. The Snellville directory, the 2350 Ronald Reagan Pkwy and 3942 US-78 facility pages, and the rate FAQ loaded through a standard web fetch (the 3942 US-78 page timed out twice before loading). On December 3, 2026, the three Duluth facility pages (2801 N Berkeley Lake Rd NW, 1790 Peachtree Industrial Blvd, 3357 Breckinridge Blvd) loaded normally to a plain command-line request, then returned HTTP 403 to the site's automated link check later the same night. On December 5, 2026, the Suwanee facility page (3130 Peachtree Pkwy) returned HTTP 403 to both a command-line request and a standard web fetch. The Suwanee directory page and the rate FAQ loaded through a standard web fetch. On December 7, 2026, the rate FAQ returned HTTP 403 to a standard web fetch and loaded through a plain command-line request. On December 8, 2026, the rate FAQ, lease FAQ, fees, promotions, first-month-free, past-due, size-change and current-customer FAQs, the terms of use, and all 11 Gwinnett facility pages listed in sources loaded normally to a plain command-line request (curl -A 'Mozilla/5.0'). The BBB complaints page returned HTTP 403 to that request and loaded through a standard web fetch.",
@@ -274,6 +289,46 @@
         "title": "Extra Space Management complaints (BBB) \u2014 Extra Space's own replies quoting its lease",
         "url": "https://www.bbb.org/us/ut/cottonwood-heights/profile/storage-units/extra-space-management-inc-1166-4001764/complaints",
         "accessed": "2026-12-08"
+      },
+      {
+        "title": "Extra Space Storage \u2014 Buford directory",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 2283 Buford Dam Rd, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/6376/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 2920 Buford Dr, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/1000000988/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 4257 Buford Dr NE, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/1000000522/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 2050 Gravel Springs Rd, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/1000000714/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 4755 Nelson Brogdon Blvd NE, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/501849/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 4750 Nelson Brogdon Blvd, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/501855/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Extra Space Storage at 2787 Hamilton Mill Rd, Buford",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/buford/6090/",
+        "accessed": "2026-12-11"
       }
     ],
     "promoNote": "On December 8, 2026, 11 Gwinnett facility pages (Lawrenceville, Snellville, Duluth, Suwanee) showed a 'Web Rate' below the 'In Store' price on every unit card: about 25-53% lower across 165 units (median 43%). Promotions such as first month free are for new customers only and do not cover taxes, insurance or admin fees."
@@ -322,7 +377,7 @@
     "name": "U-Haul",
     "rateLock": "U-Haul advertises a 1-Year Price Lock on base monthly rent for the first 12 months at U-Haul owned-and-managed locations. It applies to new customers and to additional units rented by existing customers. It does not apply to optional add-ons such as SafeStor insurance or late-payment fees, and it does not cover U-Box containers. After 12 months, rent may increase with 30 days' notice by email and letter. Announced March 2, 2026, at more than 2,100 U-Haul-owned and -operated facilities in the U.S. and Canada; U-Haul's Tips article says it applies to base rent only. The FAQ ties it to owned-and-managed locations; whether independent storage affiliates honor it is unconfirmed as of December 7, 2026.",
     "rateIncrease": "During the first 12 months from the contract start date, U-Haul says the base monthly rental rate will not change, even if you pay month-to-month. After that, increases may occur with 30 days' notice.",
-    "climateNote": "U-Haul's Lawrenceville location pages say climate-controlled storage at those facilities keeps temperatures between 65\u00b0F and 85\u00b0F year-round, depending on the system.",
+    "climateNote": "U-Haul's Lawrenceville location pages say climate-controlled storage at those facilities keeps temperatures between 65\u00b0F and 85\u00b0F year-round, depending on the system. The Buford pages at 3804 and 3556 Buford Dr, opened December 11, 2026, list climate control and give the same 65\u00b0F to 85\u00b0F range. The Lake Lanier Islands page lists drive-up units only. All three Buford pages show the 1-Year Price Lock.",
     "sources": [
       {
         "title": "U-Haul 1-Year Price Lock",
@@ -368,6 +423,26 @@
         "title": "U-Haul Moving & Storage at Pleasant Hill Rd, Lawrenceville",
         "url": "https://www.uhaul.com/Locations/Self-Storage-near-Lawrenceville-GA-30044/863026/",
         "accessed": "2026-12-07"
+      },
+      {
+        "title": "U-Haul \u2014 Self-storage near Buford, GA (results)",
+        "url": "https://www.uhaul.com/Storage/Buford-GA/Results/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "U-Haul Moving & Storage at Buford Dr (3804 Buford Dr)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Buford-GA-30519/879033/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "U-Haul Moving & Storage at Mall of Georgia (3556 Buford Dr)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Buford-GA-30519/879075/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "U-Haul Moving & Storage at Lake Lanier Islands (6619 Lanier Islands Pkwy)",
+        "url": "https://www.uhaul.com/Locations/Self-Storage-near-Buford-GA-30518/863085/",
+        "accessed": "2026-12-11"
       }
     ],
     "promoNote": "U-Haul says its online and in-store storage prices are the same. It advertises one month of free storage with qualifying truck or trailer rentals at participating locations; when that applies, the price-lock page says the following 11 months are locked at the fixed rate."
@@ -409,13 +484,18 @@
   "mini-storage-depot": {
     "name": "Mini Storage Depot",
     "rateLock": "No publicly advertised rate lock found as of December 1, 2026.",
-    "rateIncrease": "The Lawrenceville location page advertises month-to-month rentals and states that introductory promotional pricing and specials are subject to change and availability, apply to new customers only, and do not apply to protection plans, administrative fees, or other fees. Refer to the rental agreement for details.",
-    "climateNote": "The Lawrenceville location lists temperature-controlled storage among its facility features.",
+    "rateIncrease": "The Lawrenceville location page advertises month-to-month rentals and states that introductory promotional pricing and specials are subject to change and availability, apply to new customers only, and do not apply to protection plans, administrative fees, or other fees. Refer to the rental agreement for details. The Buford page, opened December 11, 2026, carries the same promotional-pricing note (introductory pricing and specials are subject to change and availability) and lists month-to-month rentals. No rate lock or notice period found.",
+    "climateNote": "The Lawrenceville location lists temperature-controlled storage among its facility features. The Buford (944 Gainesville Hwy) page, opened December 11, 2026, lists temperature-controlled units that it says stay within 40\u00b0F to 80\u00b0F year-round. That is a page claim, not a lease promise.",
     "sources": [
       {
         "title": "Mini Storage Depot \u2013 Lawrenceville (4025 Sugarloaf Parkway)",
         "url": "https://www.ministoragedepot.com/storage-locations/ga/lawrenceville/4025-sugarloaf-pkwy/",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Mini Storage Depot \u2013 Buford (944 Gainesville Hwy)",
+        "url": "https://www.ministoragedepot.com/storage-locations/ga/buford/944-gainesville-hwy/",
+        "accessed": "2026-12-11"
       }
     ],
     "promoNote": "The Lawrenceville page, opened December 1, 2026, advertised up to 50% off select units under its introductory promotional pricing terms."
@@ -477,7 +557,7 @@
     "name": "Compass Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
     "rateIncrease": "Compass's FAQ says each lease is month-to-month. Its website terms say online pricing, introductory rates and other offers are subject to change, and that pricing is not guaranteed until the rental is completed and accepted. I did not find a published notice period for rent increases.",
-    "climateNote": "The Duluth (Sullivan Drive) page lists climate-controlled units. Neither that page nor the company FAQ publishes a temperature range.",
+    "climateNote": "The Duluth (Sullivan Drive) page lists climate-controlled units. Neither that page nor the company FAQ publishes a temperature range. The Buford Sparta Way page, opened December 11, 2026, lists climate-controlled units and says they hold a stable temperature year-round, with no range given. The Buford Commerce Drive page's feature list, opened the same day, does not list climate control.",
     "sources": [
       {
         "title": "Compass Self Storage \u2013 Sullivan Drive, Duluth",
@@ -493,6 +573,16 @@
         "title": "Compass Self Storage Terms and Conditions",
         "url": "https://www.compassselfstorage.com/terms-and-conditions/",
         "accessed": "2026-12-03"
+      },
+      {
+        "title": "Compass Self Storage \u2013 Sparta Way, Buford",
+        "url": "https://www.compassselfstorage.com/self-storage/ga/buford/2240-sparta-way/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "title": "Compass Self Storage \u2013 Commerce Drive, Buford",
+        "url": "https://www.compassselfstorage.com/self-storage/ga/buford/commerce/",
+        "accessed": "2026-12-11"
       }
     ]
   },

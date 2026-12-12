@@ -61,6 +61,7 @@ related:
   - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check, just down Peachtree Industrial." }
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
   - { title: "Climate-controlled storage in Lawrenceville, GA: who locks your rent", url: "/guides/climate-controlled-storage-lawrenceville-ga/", line: "The same check for Lawrenceville." }
+  - { title: "Climate-controlled storage in Buford, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-buford-ga/", line: "The same check, just north in Buford." }
 facilities:
   - name: Public Storage — Old Peachtree Rd NE
     operator: public-storage
