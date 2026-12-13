@@ -74,6 +74,7 @@ related:
   - { title: "Climate-controlled storage in Snellville, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-snellville-ga/", line: "The same check, just down the road." }
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
   - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
+  - { title: "Climate-controlled storage in Norcross, GA: who locks your rent", url: "/guides/climate-controlled-storage-norcross-ga/", line: "The same check, one town west in Norcross." }
 facilities:
   - name: U-Haul Moving & Storage of Lilburn
     operator: uhaul
