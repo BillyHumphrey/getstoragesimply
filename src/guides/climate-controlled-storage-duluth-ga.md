@@ -71,6 +71,7 @@ related:
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
   - { title: "Climate-controlled storage in Suwanee, GA: who locks your rent", url: "/guides/climate-controlled-storage-suwanee-ga/", line: "The same check for Suwanee." }
   - { title: "Climate-controlled storage in Norcross, GA: who locks your rent", url: "/guides/climate-controlled-storage-norcross-ga/", line: "The same check, just down Peachtree Industrial in Norcross." }
+  - { title: "Climate-controlled storage in Peachtree Corners, GA: only Ark says it won’t raise your rent", url: "/guides/climate-controlled-storage-peachtree-corners-ga/", line: "The same check, just down Peachtree Industrial in Peachtree Corners." }
 facilities:
   - name: Public Storage — Buford Highway
     operator: public-storage

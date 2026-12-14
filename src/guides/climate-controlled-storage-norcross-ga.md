@@ -88,6 +88,7 @@ related:
   - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check, just up Peachtree Industrial in Duluth." }
   - { title: "Climate-controlled storage in Lilburn, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-lilburn-ga/", line: "The same check, one town east." }
   - { title: "U-Haul storage price lock: 12 months, base rent only", url: "/guides/uhaul-storage-1-year-price-lock-explained/", line: "What the 12-month lock covers, and what it doesn’t." }
+  - { title: "Climate-controlled storage in Peachtree Corners, GA: only Ark says it won’t raise your rent", url: "/guides/climate-controlled-storage-peachtree-corners-ga/", line: "The same check, just up the road in Peachtree Corners." }
 facilities:
   - name: Ark Self Storage — Beaver Ruin
     operator: ark

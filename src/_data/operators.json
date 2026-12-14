@@ -1,9 +1,9 @@
 {
   "public-storage": {
     "name": "Public Storage",
-    "rateLock": "No company-wide post-move-in rate lock found in Public Storage's policy pages as of December 6, 2026. On December 6, 2026, one Lawrenceville facility page (1395 Pleasant Hill Road) showed a banner reading \"Enjoy the same monthly rate for your first year.\" with no linked terms; what it covers is unconfirmed. Neither Buford facility page opened December 11, 2026 showed a post-move-in lock; each page says you can lock in a price by reserving for free, which is a reservation, not a lease lock. None of the eight Norcross facility pages opened December 12, 2026 showed a post-move-in lock or a first-year rate banner.",
+    "rateLock": "No company-wide post-move-in rate lock found in Public Storage's policy pages as of December 6, 2026. On December 6, 2026, one Lawrenceville facility page (1395 Pleasant Hill Road) showed a banner reading \"Enjoy the same monthly rate for your first year.\" with no linked terms; what it covers is unconfirmed. Neither Buford facility page opened December 11, 2026 showed a post-move-in lock; each page says you can lock in a price by reserving for free, which is a reservation, not a lease lock. None of the eight Norcross facility pages opened December 12, 2026 showed a post-move-in lock or a first-year rate banner. The Peachtree Corners facility page (3265 Holcomb Bridge Road) opened December 13, 2026 showed no post-move-in lock or first-year rate banner.",
     "rateIncrease": "Leases are month-to-month. Public Storage's pricing FAQ says rates may change and that customers receive at least 30 days' advance notice by email or mail. Its rate-increase article (opened December 6, 2026) says there is no universal schedule and that timing and amount vary by account, unit and location; no cap is published. Its website terms say a reservation guarantees the price, not the availability of a specific unit, that promotions cover the rental fee only and are for new customers, and that online pricing applies only to online reservations and rentals. Facility pages opened December 6, 2026 listed a one-time $29 admin fee on new rentals.",
-    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, and its Duluth facility pages, opened December 3, 2026, say Public Storage does not guarantee temperature or humidity ranges, and that features vary by location and unit. Its Norcross climate page, opened December 12, 2026, names 1755 Indian Trail Rd, 3055 Jones Mill Road, 5460 Peachtree Industrial Bl, 4473 Jimmy Carter Blvd and 1 Western Hills Ct; the 4473 Jimmy Carter Blvd page repeats that Public Storage does not guarantee temperature or humidity ranges. The 5010 and 6289 Jimmy Carter Blvd and 6770 Dawson Blvd pages did not list climate-controlled storage.",
+    "climateNote": "Climate-controlled units are offered at some locations, not all. Confirm the unit type before you sign. Its Lilburn facility pages, opened December 4, 2026, and its Duluth facility pages, opened December 3, 2026, say Public Storage does not guarantee temperature or humidity ranges, and that features vary by location and unit. Its Norcross climate page, opened December 12, 2026, names 1755 Indian Trail Rd, 3055 Jones Mill Road, 5460 Peachtree Industrial Bl, 4473 Jimmy Carter Blvd and 1 Western Hills Ct; the 4473 Jimmy Carter Blvd page repeats that Public Storage does not guarantee temperature or humidity ranges. The 5010 and 6289 Jimmy Carter Blvd and 6770 Dawson Blvd pages did not list climate-controlled storage. The Peachtree Corners page (3265 Holcomb Bridge Road), opened December 13, 2026, lists climate-controlled units and repeats that Public Storage does not guarantee temperature or humidity ranges. It shows a Vehicle Units filter, but I could not confirm a specific vehicle unit at that site.",
     "sources": [
       {
         "title": "How does pricing work with Public Storage?",
@@ -219,6 +219,16 @@
         "title": "Public Storage \u2014 6289 Jimmy Carter Blvd, Norcross",
         "url": "https://www.publicstorage.com/self-storage-ga-norcross/599.html",
         "accessed": "2026-12-12"
+      },
+      {
+        "title": "Public Storage \u2014 3265 Holcomb Bridge Road, Peachtree Corners",
+        "url": "https://www.publicstorage.com/self-storage-ga-peachtree-corners/586.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "title": "Public Storage \u2014 Self storage near Peachtree Corners, GA",
+        "url": "https://www.publicstorage.com/self-storage-ga-peachtree-corners",
+        "accessed": "2026-12-13"
       }
     ],
     "promoNote": "Lawrenceville facility pages opened December 1, 2026, labeled many unit prices as a 'Web Only Offer' shown beside a higher in-store rent, and advertised a first-month rent promotion where available. Public Storage's promotion terms say promotions apply only to the rental fee, are for new customers only, are not available on transfers or additional spaces, and that a reservation guarantees the price but not unit availability. New rentals were subject to a one-time administrative fee."
@@ -438,10 +448,20 @@
         "title": "CubeSmart \u2014 3766 Holcomb Bridge Rd, Norcross",
         "url": "https://www.cubesmart.com/georgia-self-storage/norcross-self-storage/2280.html",
         "accessed": "2026-12-12"
+      },
+      {
+        "title": "CubeSmart \u2014 3345 Medlock Bridge Rd, Peachtree Corners",
+        "url": "https://www.cubesmart.com/georgia-self-storage/peachtree-corners-self-storage/409.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "title": "CubeSmart \u2014 5180 Peachtree Industrial Blvd, Peachtree Corners",
+        "url": "https://www.cubesmart.com/georgia-self-storage/peachtree-corners-self-storage/2698.html",
+        "accessed": "2026-12-13"
       }
     ],
     "promoNote": "CubeSmart's FAQ says a first-month-free offer waives the first month only; the admin fee and insurance or protection-plan fee still apply. The 814 Buford Dr facility page, opened December 1, 2026, showed an online price beside a higher in-store price for each listed unit, with offers such as first month free and 40% off.",
-    "verificationNote": "On December 3, 2026, the Duluth facility page (3494 Gwinnett Place Dr) returned HTTP 403 to a plain command-line request and was read through a standard web fetch. On December 5, 2026, both Suwanee facility pages (3495 Lawrenceville Suwanee Rd and 105 Old Peachtree Rd NW) returned HTTP 403 to a plain command-line request and were read through a standard web fetch. On December 12, 2026, both Norcross facility pages loaded to a command-line request sent with a browser user agent and an Accept header. Each lists climate-controlled units and says temperature and humidity in any space, including climate-controlled spaces, may vary."
+    "verificationNote": "On December 3, 2026, the Duluth facility page (3494 Gwinnett Place Dr) returned HTTP 403 to a plain command-line request and was read through a standard web fetch. On December 5, 2026, both Suwanee facility pages (3495 Lawrenceville Suwanee Rd and 105 Old Peachtree Rd NW) returned HTTP 403 to a plain command-line request and were read through a standard web fetch. On December 12, 2026, both Norcross facility pages loaded to a command-line request sent with a browser user agent and an Accept header. Each lists climate-controlled units and says temperature and humidity in any space, including climate-controlled spaces, may vary. On December 13, 2026, both Peachtree Corners facility pages (3345 Medlock Bridge Rd and 5180 Peachtree Industrial Blvd) returned HTTP 403 to a command-line request, including one with a browser user agent, and were read through a standard web fetch. Each lists climate-controlled units. Neither page shows a temperature range."
   },
   "uhaul": {
     "name": "U-Haul",
@@ -669,13 +689,23 @@
   "devon": {
     "name": "Devon Self Storage",
     "rateLock": "No publicly advertised rate lock found as of December 3, 2026.",
-    "rateIncrease": "The Duluth page says rentals are month-to-month only, with a 30-day minimum and three days' notice to move out. Its promotion terms say discounts apply only to monthly rent, not to taxes, admin fees or insurance. I did not find a published notice period for rent increases.",
-    "climateNote": "Climate control is not in the Duluth (3280 Peachtree Industrial Blvd) location's feature list as of December 3, 2026. It appears only as a site-wide storage type in the footer.",
+    "rateIncrease": "The Duluth page says rentals are month-to-month only, with a 30-day minimum and three days' notice to move out. Its promotion terms say discounts apply only to monthly rent, not to taxes, admin fees or insurance. I did not find a published notice period for rent increases. Devon's FAQ, opened December 13, 2026, says units rent month to month and asks for at least 3 days' written notice to move out. It does not say how much notice you get before a rent increase.",
+    "climateNote": "Climate control is not in the Duluth (3280 Peachtree Industrial Blvd) location's feature list as of December 3, 2026. It appears only as a site-wide storage type in the footer. The Peachtree Corners page (3120 Medlock Bridge Road), opened December 13, 2026, lists climate-controlled space and says the units are kept at a steady set of temperatures year-round, with no range given.",
     "sources": [
       {
         "title": "Devon Self Storage \u2014 Duluth, 3280 Peachtree Industrial Blvd",
         "url": "https://www.devonselfstorage.com/storage-locations/ga/duluth/3280-peachtree-industrial-blvd",
         "accessed": "2026-12-03"
+      },
+      {
+        "title": "Devon Self Storage \u2014 3120 Medlock Bridge Road, Peachtree Corners",
+        "url": "https://www.devonselfstorage.com/storage-locations/ga/peachtree-corners/3120-medlock-bridge-road",
+        "accessed": "2026-12-13"
+      },
+      {
+        "title": "Devon Self Storage FAQ",
+        "url": "https://www.devonselfstorage.com/faqs/",
+        "accessed": "2026-12-13"
       }
     ]
   },
@@ -707,7 +737,7 @@
     "name": "Ark Self Storage",
     "rateLock": "Ark's no-rate-hike page, opened December 12, 2026, says the monthly rate you sign up at is the rate you keep for as long as you stay, that it is written into the lease, and that the policy applies at every Ark location in Georgia, including Norcross and Beaver Ruin. The page is written for the Savannah facility. The Beaver Ruin page lists 'Locked-In Rates'. The lease itself was not seen. The same page says promotional pricing ends and you then pay the full listed monthly rate; if you leave and return, you re-enter at current pricing.",
     "rateIncrease": "Company says rates do not rise while you stay continuously. Rentals are month-to-month (features page and Peachtree Corners FAQ). No notice period is published, because the company says it does not raise rates.",
-    "climateNote": "Both Norcross-area pages (1410 Beaver Ruin Road and 6305 Atlantic Blvd) list climate-controlled units in 5x5 to 10x20 sizes. No temperature range is published. On December 12, 2026, every climate size at 6305 Atlantic Blvd showed 'Call for availability'.",
+    "climateNote": "Both Norcross-area pages (1410 Beaver Ruin Road and 6305 Atlantic Blvd) list climate-controlled units in 5x5 to 10x20 sizes. No temperature range is published. On December 12, 2026, every climate size at 6305 Atlantic Blvd showed 'Call for availability'. On December 13, 2026, the Atlantic Blvd page again listed climate units in 5x5 to 10x20 sizes, all marked 'Call for availability', and an FAQ listing outdoor parking for cars, trucks, SUVs and work vehicles.",
     "promoNote": "On December 12, 2026, the Beaver Ruin page advertised 50% off the first three months plus a free lock, and the Atlantic Blvd page 50% off the first three months, both with 'restrictions apply'. The no-rate-hike page says Ark charges no admin fees and no deposit.",
     "sources": [
       {
@@ -723,7 +753,7 @@
       {
         "title": "Ark Self Storage \u2014 Peachtree Corners, 6305 Atlantic Blvd, Norcross",
         "url": "https://www.arkselfstorage.net/peachtree-corners/",
-        "accessed": "2026-12-12"
+        "accessed": "2026-12-13"
       },
       {
         "title": "Ark Self Storage \u2014 Locations",
@@ -741,12 +771,36 @@
     "name": "Peachtree Corners Self Storage (U-Haul affiliate)",
     "rateLock": "No rate lock shown on its U-Haul affiliate page as of December 12, 2026. U-Haul's 1-Year Price Lock is tied to U-Haul owned-and-managed locations; the page says affiliates are independently owned and run.",
     "rateIncrease": "No notice period published on the affiliate page. The page lists short- and long-term rentals.",
-    "climateNote": "The affiliate page's boilerplate says the facility keeps 65 to 85 degrees, but every unit listed on December 12, 2026 was marked 'No Climate'. Treated as unconfirmed.",
+    "climateNote": "The affiliate page's boilerplate says the facility keeps 65 to 85 degrees, but every unit listed on December 12, 2026 was marked 'No Climate'. Treated as unconfirmed. Re-checked December 13, 2026: still every unit listed 'No Climate'. The page lists vehicle storage.",
     "sources": [
       {
         "title": "Peachtree Corners Self Storage, LLC \u2014 2991 Cole Ct, Norcross (U-Haul affiliate page)",
         "url": "https://www.uhaul.com/Locations/Self-Storage-near-Norcross-GA-30071/1027725/",
-        "accessed": "2026-12-12"
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  "midgard": {
+    "name": "Midgard Self Storage",
+    "rateLock": "No rate lock found as of December 13, 2026. Its FAQ says rental rates may be adjusted periodically based on local market conditions and operating costs.",
+    "rateIncrease": "Leases are month-to-month with a 30-day written notice to move out. Midgard's FAQ says rates may be adjusted periodically for market conditions and operating costs. A shorter FAQ page says there will be notice before the rent is raised, but neither page gives a notice period.",
+    "climateNote": "The Peachtree Corners page (7112 Peachtree Industrial Blvd), opened December 13, 2026, lists climate-controlled units and says they maintain a steady temperature and humidity. No temperature or humidity range is given.",
+    "promoNote": "The Peachtree Corners page, opened December 13, 2026, advertised a web sale with a free second month and no admin fee. Promotions are time-limited; read the lease for what happens after.",
+    "sources": [
+      {
+        "title": "Midgard Self Storage \u2014 7112 Peachtree Industrial Blvd, Peachtree Corners",
+        "url": "https://www.midgardselfstorage.com/georgia/peachtree-corners/peachtree-industrial-blvd",
+        "accessed": "2026-12-13"
+      },
+      {
+        "title": "Midgard Self Storage FAQ",
+        "url": "https://www.midgardselfstorage.com/faq",
+        "accessed": "2026-12-13"
+      },
+      {
+        "title": "Midgard Self Storage express FAQ",
+        "url": "https://www.midgardselfstorage.com/express-faq",
+        "accessed": "2026-12-13"
       }
     ]
   }
