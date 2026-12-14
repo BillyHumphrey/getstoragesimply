@@ -308,7 +308,7 @@ Open any section. Every fact below comes from the operators’ own pages, checke
 <div class="fold-body">
 <ul>
 <li>Pages read on Dec 13, 2026 (America/New_York). This may not be every storage facility in Peachtree Corners.</li>
-<li>Both CubeSmart pages returned HTTP 403 to my command-line request. I read them through a standard web fetch instead. The site’s automated link check also got a 403 on the CubeSmart Peachtree Industrial Blvd page and on Extra Space’s Georgia sitemap, which are blocked to crawlers. The sitemap opened for me by command line on December 13, 2026.</li>
+<li>Both CubeSmart pages returned HTTP 403 to my command-line request. I read them through a standard web fetch instead. The site’s automated link check also got a 403 on the CubeSmart FAQ and facility pages and on Extra Space’s Georgia sitemap, so those are blocked to crawlers. The sitemap opened for me by command line on December 13, 2026.</li>
 <li>Ark’s Atlantic Blvd and the Cole Ct facility carry Norcross mailing addresses. They also appear in my Norcross guide.</li>
 <li>If a manager tells you something different from a page linked here, trust the lease in front of you.</li>
 </ul>
