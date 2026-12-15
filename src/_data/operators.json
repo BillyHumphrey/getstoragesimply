@@ -399,6 +399,11 @@
         "title": "Extra Space Storage \u2014 5094 Singleton Rd, Norcross",
         "url": "https://www.extraspace.com/storage/facilities/us/georgia/norcross/3689/",
         "accessed": "2026-12-12"
+      },
+      {
+        "title": "Extra Space Storage \u2014 6002 Cumming Hwy, Sugar Hill",
+        "url": "https://www.extraspace.com/storage/facilities/us/georgia/sugar_hill/6702/",
+        "accessed": "2026-12-14"
       }
     ],
     "promoNote": "On December 8, 2026, 11 Gwinnett facility pages (Lawrenceville, Snellville, Duluth, Suwanee) showed a 'Web Rate' below the 'In Store' price on every unit card: about 25-53% lower across 165 units (median 43%). Promotions such as first month free are for new customers only and do not cover taxes, insurance or admin fees."
@@ -795,12 +800,41 @@
       {
         "title": "Midgard Self Storage FAQ",
         "url": "https://www.midgardselfstorage.com/faq",
-        "accessed": "2026-12-13"
+        "accessed": "2026-12-14"
       },
       {
         "title": "Midgard Self Storage express FAQ",
         "url": "https://www.midgardselfstorage.com/express-faq",
-        "accessed": "2026-12-13"
+        "accessed": "2026-12-14"
+      },
+      {
+        "title": "Midgard Self Storage \u2014 130 Peachtree Industrial Blvd, Sugar Hill",
+        "url": "https://www.midgardselfstorage.com/georgia/sugar-hill/peachtree-industrial-blvd",
+        "accessed": "2026-12-14"
+      }
+    ]
+  },
+  "universal-storage-group": {
+    "name": "Universal Storage Group (Sugar Hill Self Storage)",
+    "rateLock": "No rate lock found as of December 14, 2026. The Sugar Hill (613 Buford Highway) page offers month-to-month leasing and says pricing is subject to change.",
+    "rateIncrease": "I did not find a published notice period for rent increases on the Sugar Hill page or the company FAQ. The page's promotion terms say rent goes to the standard monthly rate when a promotion ends. The FAQ asks for 5 days' verbal notice to move out and says there are no rent refunds.",
+    "climateNote": "The Sugar Hill page lists climate-controlled units. It does not publish a temperature or humidity range.",
+    "promoNote": "On December 14, 2026, the Sugar Hill page showed holiday deals ending 12/27 on select units and said a one-time $30 administrative fee is due at move-in, and that insurance is required.",
+    "sources": [
+      {
+        "title": "Universal Storage Group \u2014 Sugar Hill Self Storage, 613 Buford Highway",
+        "url": "https://www.universalstoragegroup.com/locations/georgia/sugar-hill/sugar-hill-self-storage-613-buford-highway",
+        "accessed": "2026-12-14"
+      },
+      {
+        "title": "Universal Storage Group \u2014 FAQ",
+        "url": "https://www.universalstoragegroup.com/faq",
+        "accessed": "2026-12-14"
+      },
+      {
+        "title": "Sugar Hill Self Storage \u2014 home page",
+        "url": "https://www.sugarhillselfstorage.com/",
+        "accessed": "2026-12-14"
       }
     ]
   }

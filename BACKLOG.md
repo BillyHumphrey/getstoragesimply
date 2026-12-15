@@ -2,7 +2,7 @@
 
 Priority order for the next guides, ranked on December 5, 2026 for search (see “Keyword plan” in PUBLISHING.md). Items 16, 17, 18, 28, 7, 15 and 14 moved up. Items 31-37 were added. Item numbers did not change. The first published page is *Climate-controlled storage in Lawrenceville, GA* and is not repeated here. Each item is sized as one night of research and writing. On December 10, 2026, Billy asked for new city guides next, so the city pages moved to the top, starting with Buford; the Georgia law page (31) was dropped.
 
-36. **Storage units in Sugar Hill, GA: climate control and rate policy.** **SEO:** keyword `storage units sugar hill ga` (autocomplete shows Extra Space and Midgard queries for Sugar Hill, so cover both).
+36. **Storage units in Sugar Hill, GA: climate control and rate policy.** **SEO:** keyword `storage units sugar hill ga` (autocomplete shows Extra Space and Midgard queries for Sugar Hill, so cover both). _[status: in-review · draft/storage-units-sugar-hill-ga · 2026-12-14]_
 8. **Climate-controlled storage in Dacula, GA.** **SEO:** keyword `storage units dacula ga` (autocomplete confirmed).
 9. **Climate-controlled storage in Grayson, GA.** **SEO:** keyword `storage units grayson ga` (autocomplete confirmed).
 19. **Climate-controlled storage in Johns Creek, GA.**

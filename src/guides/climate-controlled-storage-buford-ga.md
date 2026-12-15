@@ -67,6 +67,7 @@ related:
   - { title: "Climate-controlled storage in Suwanee, GA: who locks your rent", url: "/guides/climate-controlled-storage-suwanee-ga/", line: "The same check, one town south." }
   - { title: "Rate locks in Lawrenceville, GA: only U‑Haul locks your rent", url: "/guides/rate-locks-intro-rates-lawrenceville-ga/", line: "Who locks your rent, and who can raise it." }
   - { title: "U-Haul storage price lock: 12 months, base rent only", url: "/guides/uhaul-storage-1-year-price-lock-explained/", line: "What the 12-month lock covers, and what it doesn’t." }
+  - { title: "Storage units in Sugar Hill, GA: who locks your rent", url: "/guides/storage-units-sugar-hill-ga/", line: "The same check, right next door in Sugar Hill." }
 facilities:
   - name: Extra Space — Buford Dam Rd
     operator: extra-space
