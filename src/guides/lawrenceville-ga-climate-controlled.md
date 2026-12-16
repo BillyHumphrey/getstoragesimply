@@ -20,6 +20,7 @@ related:
   - { title: "Climate-controlled storage in Duluth, GA: who locks your rent", url: "/guides/climate-controlled-storage-duluth-ga/", line: "The same check for Duluth." }
   - { title: "Public Storage can raise your rent: 30 days’ notice, no cap", url: "/guides/public-storage-rent-increases-explained/", line: "The 30-day notice, no published cap, and what to ask." }
   - { title: "Climate-controlled storage in Buford, GA: only U‑Haul locks your rent", url: "/guides/climate-controlled-storage-buford-ga/", line: "The same check, for Buford, the next town north." }
+  - { title: "Climate-controlled storage units in Dacula, GA: who locks your rent", url: "/guides/climate-controlled-storage-dacula-ga/", line: "The same check for Dacula, one town east." }
 answer: "Every Lawrenceville operator I checked lists climate-controlled or temperature-controlled units. Published ranges run from about 55°F to 85°F, and only one store lists humidity control."
 quickTake:
   - "<strong>Ranges are not the same.</strong> CubeSmart and Extra Space publish 55–80°F. U-Haul publishes 65–85°F. Space Shop describes about 60°F in winter and 80°F in summer. Public Storage and Mini Storage Depot publish no range."
